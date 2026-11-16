@@ -1,0 +1,6 @@
+/home/pritam/Projects/project-rsbvp/cpp-backend/build/CMakeFiles/StudifyANN.dir
+/home/pritam/Projects/project-rsbvp/cpp-backend/build/CMakeFiles/ann_runner.dir
+/home/pritam/Projects/project-rsbvp/cpp-backend/build/CMakeFiles/test_ann.dir
+/home/pritam/Projects/project-rsbvp/cpp-backend/build/CMakeFiles/test.dir
+/home/pritam/Projects/project-rsbvp/cpp-backend/build/CMakeFiles/edit_cache.dir
+/home/pritam/Projects/project-rsbvp/cpp-backend/build/CMakeFiles/rebuild_cache.dir

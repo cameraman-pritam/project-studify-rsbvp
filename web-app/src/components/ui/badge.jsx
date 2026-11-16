@@ -1,0 +1,34 @@
+import React from "react"
+import { cva } from "class-variance-authority"
+import { cn } from "@/lib/utils"
+
+const badgeVariants = cva(
+  "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2",
+  {
+    variants: {
+      variant: {
+        default:
+          "border-transparent bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+        secondary:
+          "border-transparent bg-slate-800 text-slate-300 border-slate-700",
+        destructive:
+          "border-transparent bg-rose-500/15 text-rose-400 border-rose-500/30",
+        warning:
+          "border-transparent bg-amber-500/15 text-amber-400 border-amber-500/30",
+        outline:
+          "text-slate-300 border-slate-700",
+        glow:
+          "border-emerald-500/40 bg-emerald-950/60 text-emerald-300 shadow-[0_0_12px_rgba(16,185,129,0.2)]",
+      },
+    },
+    defaultVariants: {
+      variant: "default",
+    },
+  }
+)
+
+export function Badge({ className, variant, ...props }) {
+  return (
+    <div className={cn(badgeVariants({ variant }), className)} {...props} />
+  )
+}

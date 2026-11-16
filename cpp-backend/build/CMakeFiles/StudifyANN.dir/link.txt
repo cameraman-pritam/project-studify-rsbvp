@@ -1,0 +1,2 @@
+/usr/sbin/ar qc libStudifyANN.a CMakeFiles/StudifyANN.dir/src/Matrix.cpp.o CMakeFiles/StudifyANN.dir/src/Activations.cpp.o CMakeFiles/StudifyANN.dir/src/Initializer.cpp.o CMakeFiles/StudifyANN.dir/src/Loss.cpp.o CMakeFiles/StudifyANN.dir/src/Layer.cpp.o CMakeFiles/StudifyANN.dir/src/NeuralNetwork.cpp.o CMakeFiles/StudifyANN.dir/src/Dataset.cpp.o CMakeFiles/StudifyANN.dir/src/Evaluator.cpp.o
+/usr/sbin/ranlib libStudifyANN.a
