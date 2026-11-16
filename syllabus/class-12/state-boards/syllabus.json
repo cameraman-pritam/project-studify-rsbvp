@@ -1,0 +1,34 @@
+{
+  "category": "State Boards (Class 12 / HSC / Intermediate)",
+  "boardsIncluded": ["Maharashtra HSC (MSBSHSE)", "UP Board Intermediate", "Tamil Nadu Higher Secondary (HSC)"],
+  "stream": "Science (PCM / PCB)",
+  "curriculumOverview": {
+    "physics": [
+      "Rotational Dynamics, Mechanical Properties of Fluids, Kinetic Theory of Gases and Radiation",
+      "Thermodynamics, Oscillations, Superposition of Waves",
+      "Wave Optics, Electrostatics, Current Electricity, Magnetic Fields due to Electric Current",
+      "Magnetic Materials, Electromagnetic Induction, AC Circuits",
+      "Dual Nature of Radiation and Matter, Structure of Atoms and Nuclei, Semiconductor Devices"
+    ],
+    "chemistry": [
+      "Solid State, Solutions, Ionic Equilibria, Chemical Thermodynamics",
+      "Electrochemistry, Chemical Kinetics, Elements of Groups 16, 17 and 18",
+      "Transition and Inner Transition Elements, Coordination Compounds",
+      "Halogen Derivatives, Alcohols, Phenols and Ethers, Aldehydes, Ketones and Carboxylic Acids",
+      "Amines, Biomolecules, Introduction to Polymer Chemistry, Green Chemistry and Nanochemistry"
+    ],
+    "mathematics": [
+      "Mathematical Logic, Matrices, Trigonometric Functions",
+      "Pair of Straight Lines, Vectors, Three Dimensional Geometry, Linear Programming",
+      "Differentiation, Applications of Derivatives, Indefinite Integration, Definite Integration",
+      "Application of Definite Integration, Differential Equations, Probability Distributions, Binomial Distribution"
+    ],
+    "biology": [
+      "Reproduction in Lower and Higher Plants, Reproduction in Lower and Higher Animals",
+      "Inheritance and Variation, Molecular Basis of Inheritance, Origin and Evolution of Life",
+      "Plant Water Relation, Plant Growth and Mineral Nutrition, Respiration and Circulation",
+      "Control and Coordination, Human Health and Diseases, Enhancement of Food Production",
+      "Biotechnology, Organisms and Populations, Ecosystems and Energy Flow, Biodiversity and Conservation"
+    ]
+  }
+}

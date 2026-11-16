@@ -1,0 +1,146 @@
+{
+  "exam": "JEE Main",
+  "conductingBody": "National Testing Agency (NTA)",
+  "purpose": "Admission to NITs, IIITs, CFTIs and eligibility for JEE Advanced",
+  "structure": {
+    "paper1": {
+      "sections": ["Physics", "Chemistry", "Mathematics"],
+      "marks": 300,
+      "questionsTotal": 90,
+      "questionsToAttempt": 75,
+      "markingScheme": "+4 for correct, -1 for incorrect"
+    }
+  },
+  "subjects": {
+    "physics": {
+      "units": [
+        {
+          "unitNumber": 1,
+          "title": "Physics and Measurement",
+          "topics": ["Units of measurement", "System of units (SI)", "Fundamental and derived units", "Least count", "Significant figures", "Errors in measurement", "Dimensions of Physics quantities", "Dimensional analysis and its applications"]
+        },
+        {
+          "unitNumber": 2,
+          "title": "Kinematics",
+          "topics": ["Frame of reference", "Motion in a straight line", "Position-time graph", "Speed and velocity", "Uniform and non-uniform motion", "Average speed and instantaneous velocity", "Uniformly accelerated motion", "Velocity-time and position-time graphs", "Relations for uniformly accelerated motion", "Scalars and Vectors", "Vector Addition and Subtraction", "Scalar and Vector products", "Unit Vector", "Resolution of a Vector", "Relative Velocity", "Motion in a plane", "Projectile Motion", "Uniform Circular Motion"]
+        },
+        {
+          "unitNumber": 3,
+          "title": "Laws of Motion",
+          "topics": ["Force and inertia", "Newton's first law of motion", "Momentum", "Newton's second law of motion", "Impulses", "Newton's third law of motion", "Law of conservation of linear momentum and its applications", "Equilibrium of concurrent forces", "Static and Kinetic friction", "Laws of friction", "Rolling friction", "Dynamics of uniform circular motion: centripetal force and its applications", "Vehicle on a level circular road", "Vehicle on a banked road"]
+        },
+        {
+          "unitNumber": 4,
+          "title": "Work, Energy, and Power",
+          "topics": ["Work done by a constant force and a variable force", "Kinetic and potential energies", "Work-energy theorem", "Power", "Potential energy of a spring", "Conservation of mechanical energy", "Conservative and non-conservative forces", "Motion in a vertical circle", "Elastic and inelastic collisions in one and two dimensions"]
+        },
+        {
+          "unitNumber": 5,
+          "title": "Rotational Motion",
+          "topics": ["Centre of mass of a two-particle system", "Centre of mass of a rigid body", "Basic concepts of rotational motion", "Moment of a force", "Torque", "Angular momentum", "Conservation of angular momentum and its applications", "Moment of inertia", "Radius of gyration", "Values of moments of inertia for simple geometrical objects", "Parallel and perpendicular axes theorems and their applications", "Equilibrium of rigid bodies", "Rigid body rotation and equations of rotational motion", "Comparison of linear and rotational motions"]
+        },
+        {
+          "unitNumber": 6,
+          "title": "Gravitation",
+          "topics": ["The universal law of gravitation", "Acceleration due to gravity and its variation with altitude and depth", "Kepler's law of planetary motion", "Gravitational potential energy", "Gravitational potential", "Escape velocity", "Motion of a satellite", "Orbital velocity", "Time period and energy of satellite"]
+        },
+        {
+          "unitNumber": 7,
+          "title": "Properties of Solids and Liquids",
+          "topics": ["Elastic behaviour", "Stress-strain relationship", "Hooke's Law", "Young's modulus", "Bulk modulus", "Modulus of rigidity", "Pressure due to a fluid column", "Pascal's law and its applications", "Effect of gravity on fluid pressure", "Viscosity", "Stokes' law", "Terminal velocity", "Streamline and turbulent flow", "Critical velocity", "Bernoulli's principle and its applications", "Surface energy and surface tension", "Angle of contact", "Excess of pressure across a curved surface", "Application of surface tension: drops, bubbles, and capillary rise", "Heat, temperature, thermal expansion", "Specific heat capacity", "Calorimetry", "Change of state, latent heat", "Heat transfer: conduction, convection, and radiation"]
+        },
+        {
+          "unitNumber": 8,
+          "title": "Thermodynamics",
+          "topics": ["Thermal equilibrium", "Zeroth law of thermodynamics", "Concept of temperature", "Heat, work, and internal energy", "First law of thermodynamics", "Isothermal and adiabatic processes", "Second law of thermodynamics", "Reversible and irreversible processes"]
+        },
+        {
+          "unitNumber": 9,
+          "title": "Kinetic Theory of Gases",
+          "topics": ["Equation of state of a perfect gas", "Work done on compressing a gas", "Kinetic theory of gases: assumptions", "Concept of pressure", "Kinetic interpretation of temperature", "RMS speed of gas molecules", "Degrees of freedom", "Law of equipartition of energy and applications to specific heat capacities of gases", "Mean free path", "Avogadro's number"]
+        },
+        {
+          "unitNumber": 10,
+          "title": "Oscillations and Waves",
+          "topics": ["Periodic motion: period, frequency, displacement as a function of time", "Periodic functions", "Simple harmonic motion (S.H.M.) and its equation", "Phase", "Oscillations of a spring: restoring force and force constant", "Energy in S.H.M.: Kinetic and potential energies", "Simple pendulum: derivation of expression for its time period", "Wave motion: Longitudinal and transverse waves", "Speed of travelling wave", "Displacement relation for a progressive wave", "Principle of superposition of waves", "Reflection of waves", "Standing waves in strings and organ pipes", "Fundamental mode and harmonics", "Beats"]
+        },
+        {
+          "unitNumber": 11,
+          "title": "Electrostatics",
+          "topics": ["Electric charges: Conservation of charge", "Coulomb's law forces between two point charges", "Forces between multiple charges", "Superposition principle and continuous charge distribution", "Electric field: Electric field due to a point charge", "Electric field lines", "Electric dipole", "Electric field due to a dipole", "Torque on a dipole in a uniform electric field", "Electric flux", "Gauss's law and its applications to calculate field due to infinitely long uniformly charged straight wire, uniformly charged infinite plane sheet, and uniformly charged thin spherical shell", "Electric potential and its calculation for a point charge, electric dipole and system of charges", "Potential difference", "Equipotential surfaces", "Electrical potential energy of a system of two point charges and of electric dipole in an electrostatic field", "Conductors and insulators", "Dielectrics and electric polarization", "Capacitors and capacitances", "Combination of capacitors in series and parallel", "Capacitance of a parallel plate capacitor with and without dielectric medium between the plates", "Energy stored in a capacitor"]
+        },
+        {
+          "unitNumber": 12,
+          "title": "Current Electricity",
+          "topics": ["Electric current", "Drift velocity", "Mobility and their relation with electric current", "Ohm's law", "Electrical resistance", "V-I characteristics of ohmic and non-ohmic conductors", "Electrical energy and power", "Electrical resistivity and conductivity", "Series and parallel combinations of resistors", "Temperature dependence of resistance", "Internal resistance, potential difference and emf of a cell", "Combination of cells in series and parallel", "Kirchhoff's laws and their applications", "Wheatstone bridge", "Metre Bridge"]
+        },
+        {
+          "unitNumber": 13,
+          "title": "Magnetic Effects of Current and Magnetism",
+          "topics": ["Biot-Savart law and its application to current carrying circular loop", "Ampere's law and its applications to infinitely long current carrying straight wire and solenoid", "Force on a moving charge in uniform magnetic and electric fields", "Force on a current-carrying conductor in a uniform magnetic field", "Forces between two parallel current-carrying conductors-definition of ampere", "Torque experienced by a current loop in a uniform magnetic field", "Moving coil galvanometer, its sensitivity, and conversion to ammeter and voltmeter", "Current loop as a magnetic dipole and its magnetic dipole moment", "Bar magnet as an equivalent solenoid", "Magnetic field lines", "Magnetic field intensity due to a magnetic dipole along its axis and perpendicular to its axis", "Torque on a bar magnet in a uniform magnetic field", "Para-, dia- and ferromagnetic substances with examples", "Effect of temperature on magnetic properties"]
+        },
+        {
+          "unitNumber": 14,
+          "title": "Electromagnetic Induction and Alternating Currents",
+          "topics": ["Electromagnetic induction: Faraday's law", "Induced emf and current", "Lenz's Law", "Eddy currents", "Self and mutual inductance", "Alternating currents, peak and RMS value of alternating current/voltage", "Reactance and impedance", "LCR series circuit", "Resonance", "Quality factor", "Power in AC circuits", "Wattless current", "AC generator and transformer"]
+        },
+        {
+          "unitNumber": 15,
+          "title": "Optics",
+          "topics": ["Reflection of light, spherical mirrors, mirror formula", "Refraction of light at plane and spherical surfaces", "Thin lens formula and lens maker formula", "Total internal reflection and its applications", "Magnification", "Power of a Lens", "Combination of thin lenses in contact", "Refraction of light through a prism", "Microscope and Astronomical Telescope and their magnifying powers", "Wave optics: wavefront and Huygens' principle", "Laws of reflection and refraction using Huygens' principle", "Interference: Young's double-slit experiment and expression for fringe width", "Coherent sources and sustained interference of light", "Diffraction due to a single slit, width of central maximum", "Polarization: plane-polarized light, Brewster's law, uses of plane-polarized light and Polaroid"]
+        },
+        {
+          "unitNumber": 16,
+          "title": "Modern Physics & Dual Nature",
+          "topics": ["Dual nature of radiation", "Photoelectric effect", "Hertz and Lenard's observations", "Einstein's photoelectric equation", "Particle nature of light", "Matter waves-wave nature of particle", "de Broglie relation", "Alpha-particle scattering experiment", "Rutherford's model of atom", "Bohr model, energy levels, hydrogen spectrum", "Composition and size of nucleus", "Atomic masses", "Mass-energy relation, mass defect", "Binding energy per nucleon and its variation with mass number", "Nuclear fission and fusion", "Semiconductors: Intrinsic and extrinsic semiconductors", "p-n junction diode, I-V characteristics in forward and reverse bias", "Zener diode as voltage regulator", "Logic gates (OR, AND, NOT, NAND, NOR)"]
+        }
+      ]
+    },
+    "chemistry": {
+      "physical": [
+        "Some Basic Concepts in Chemistry",
+        "Atomic Structure",
+        "Chemical Bonding and Molecular Structure",
+        "Chemical Thermodynamics",
+        "Solutions",
+        "Equilibrium (Chemical & Ionic)",
+        "Redox Reactions and Electrochemistry",
+        "Chemical Kinetics"
+      ],
+      "inorganic": [
+        "Classification of Elements and Periodicity in Properties",
+        "p-Block Elements",
+        "d- and f-Block Elements",
+        "Coordination Compounds"
+      ],
+      "organic": [
+        "Purification and Characterisation of Organic Compounds",
+        "Some Basic Principles of Organic Chemistry (GOC)",
+        "Hydrocarbons (Alkanes, Alkenes, Alkynes, Aromatic)",
+        "Organic Compounds Containing Halogens (Haloalkanes & Haloarenes)",
+        "Organic Compounds Containing Oxygen (Alcohols, Phenols, Ethers, Aldehydes, Ketones, Carboxylic Acids)",
+        "Organic Compounds Containing Nitrogen (Amines, Diazonium Salts)",
+        "Biomolecules (Carbohydrates, Proteins, Nucleic Acids, Enzymes, Vitamins)",
+        "Principles Related to Practical Chemistry"
+      ]
+    },
+    "mathematics": {
+      "units": [
+        "Sets, Relations, and Functions",
+        "Complex Numbers and Quadratic Equations",
+        "Matrices and Determinants",
+        "Permutations and Combinations",
+        "Binomial Theorem and Its Simple Applications",
+        "Sequence and Series",
+        "Limit, Continuity, and Differentiability",
+        "Integral Calculus",
+        "Differential Equations",
+        "Coordinate Geometry (Straight Lines, Circles, Conic Sections)",
+        "Three-Dimensional Geometry",
+        "Vector Algebra",
+        "Statistics and Probability",
+        "Trigonometry"
+      ]
+    }
+  }
+}

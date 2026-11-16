@@ -1,0 +1,73 @@
+{
+  "board": "CBSE",
+  "grade": 12,
+  "level": "Senior School Certificate Examination (Class XII)",
+  "subjects": [
+    {
+      "id": "cbse-12-physics",
+      "name": "Physics",
+      "code": "042",
+      "theoryMarks": 70,
+      "practicalMarks": 30,
+      "units": [
+        { "unit": 1, "name": "Electrostatics", "weightage": 8, "chapters": ["Electric Charges and Fields", "Electrostatic Potential and Capacitance"] },
+        { "unit": 2, "name": "Current Electricity", "weightage": 8, "chapters": ["Current Electricity"] },
+        { "unit": 3, "name": "Magnetic Effects of Current and Magnetism", "weightage": 9, "chapters": ["Moving Charges and Magnetism", "Magnetism and Matter"] },
+        { "unit": 4, "name": "Electromagnetic Induction and Alternating Currents", "weightage": 8, "chapters": ["Electromagnetic Induction", "Alternating Current"] },
+        { "unit": 5, "name": "Electromagnetic Waves", "weightage": 3, "chapters": ["Electromagnetic Waves"] },
+        { "unit": 6, "name": "Optics", "weightage": 14, "chapters": ["Ray Optics and Optical Instruments", "Wave Optics"] },
+        { "unit": 7, "name": "Dual Nature of Radiation and Matter", "weightage": 5, "chapters": ["Dual Nature of Radiation and Matter"] },
+        { "unit": 8, "name": "Atoms and Nuclei", "weightage": 8, "chapters": ["Atoms", "Nuclei"] },
+        { "unit": 9, "name": "Electronic Devices", "weightage": 7, "chapters": ["Semiconductor Electronics: Materials, Devices and Simple Circuits"] }
+      ]
+    },
+    {
+      "id": "cbse-12-chemistry",
+      "name": "Chemistry",
+      "code": "043",
+      "theoryMarks": 70,
+      "practicalMarks": 30,
+      "units": [
+        { "unit": 1, "name": "Solutions", "weightage": 7 },
+        { "unit": 2, "name": "Electrochemistry", "weightage": 9 },
+        { "unit": 3, "name": "Chemical Kinetics", "weightage": 7 },
+        { "unit": 4, "name": "d -and f-Block Elements", "weightage": 7 },
+        { "unit": 5, "name": "Coordination Compounds", "weightage": 7 },
+        { "unit": 6, "name": "Haloalkanes and Haloarenes", "weightage": 6 },
+        { "unit": 7, "name": "Alcohols, Phenols and Ethers", "weightage": 6 },
+        { "unit": 8, "name": "Aldehydes, Ketones and Carboxylic Acids", "weightage": 8 },
+        { "unit": 9, "name": "Amines", "weightage": 6 },
+        { "unit": 10, "name": "Biomolecules", "weightage": 7 }
+      ]
+    },
+    {
+      "id": "cbse-12-maths",
+      "name": "Mathematics",
+      "code": "041",
+      "theoryMarks": 80,
+      "internalMarks": 20,
+      "units": [
+        { "unit": 1, "name": "Relations and Functions", "weightage": 8, "chapters": ["Relations and Functions", "Inverse Trigonometric Functions"] },
+        { "unit": 2, "name": "Algebra", "weightage": 10, "chapters": ["Matrices", "Determinants"] },
+        { "unit": 3, "name": "Calculus", "weightage": 35, "chapters": ["Continuity and Differentiability", "Applications of Derivatives", "Integrals", "Applications of the Integrals", "Differential Equations"] },
+        { "unit": 4, "name": "Vectors and Three-Dimensional Geometry", "weightage": 14, "chapters": ["Vectors", "Three-Dimensional Geometry"] },
+        { "unit": 5, "name": "Linear Programming", "weightage": 5, "chapters": ["Linear Programming"] },
+        { "unit": 6, "name": "Probability", "weightage": 8, "chapters": ["Probability (Bayes' Theorem & Distributions)"] }
+      ]
+    },
+    {
+      "id": "cbse-12-biology",
+      "name": "Biology",
+      "code": "044",
+      "theoryMarks": 70,
+      "practicalMarks": 30,
+      "units": [
+        { "unit": 1, "name": "Reproduction", "weightage": 16, "chapters": ["Sexual Reproduction in Flowering Plants", "Human Reproduction", "Reproductive Health"] },
+        { "unit": 2, "name": "Genetics and Evolution", "weightage": 20, "chapters": ["Principles of Inheritance and Variation", "Molecular Basis of Inheritance", "Evolution"] },
+        { "unit": 3, "name": "Biology and Human Welfare", "weightage": 12, "chapters": ["Human Health and Diseases", "Microbes in Human Welfare"] },
+        { "unit": 4, "name": "Biotechnology and its Applications", "weightage": 12, "chapters": ["Biotechnology - Principles and Processes", "Biotechnology and its Applications"] },
+        { "unit": 5, "name": "Ecology and Environment", "weightage": 10, "chapters": ["Organisms and Populations", "Ecosystem", "Biodiversity and its Conservation"] }
+      ]
+    }
+  ]
+}

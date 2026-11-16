@@ -1,0 +1,116 @@
+{
+  "catalogVersion": "1.0.0",
+  "project": "Project Studify",
+  "description": "Comprehensive, standardized syllabus catalog for competitive entrance examinations and secondary/senior secondary school boards across India.",
+  "tracks": [
+    {
+      "id": "jee-main",
+      "name": "JEE (Main)",
+      "category": "Engineering",
+      "conductingBody": "National Testing Agency (NTA)",
+      "catalogFile": "competitive/jee-main/syllabus.json",
+      "subjects": ["Physics", "Chemistry", "Mathematics"],
+      "totalUnits": 30
+    },
+    {
+      "id": "jee-advanced",
+      "name": "JEE (Advanced)",
+      "category": "Engineering",
+      "conductingBody": "Joint Admission Board (IITs)",
+      "catalogFile": "competitive/jee-advanced/syllabus.json",
+      "subjects": ["Physics", "Chemistry", "Mathematics"],
+      "totalUnits": 32
+    },
+    {
+      "id": "neet-ug",
+      "name": "NEET (UG)",
+      "category": "Medical",
+      "conductingBody": "National Testing Agency (NTA) & NMC",
+      "catalogFile": "competitive/neet-ug/syllabus.json",
+      "subjects": ["Physics", "Chemistry", "Botany", "Zoology"],
+      "totalUnits": 38
+    },
+    {
+      "id": "upsc-cse",
+      "name": "UPSC Civil Services Examination",
+      "category": "Civil Services",
+      "conductingBody": "Union Public Service Commission (UPSC)",
+      "catalogFile": "competitive/upsc-cse/syllabus.json",
+      "subjects": ["General Studies I-IV", "CSAT", "Essay"],
+      "totalUnits": 45
+    },
+    {
+      "id": "upsc-nda",
+      "name": "UPSC National Defence Academy (NDA & NA)",
+      "category": "Defence",
+      "conductingBody": "Union Public Service Commission (UPSC)",
+      "catalogFile": "competitive/upsc-nda/syllabus.json",
+      "subjects": ["Mathematics", "General Ability Test (English & General Knowledge)"],
+      "totalUnits": 18
+    },
+    {
+      "id": "cbse-class-10",
+      "name": "CBSE Class 10 Board",
+      "category": "Secondary Education",
+      "conductingBody": "Central Board of Secondary Education (CBSE)",
+      "catalogFile": "class-10/cbse/syllabus.json",
+      "subjects": ["Mathematics", "Science", "Social Science"],
+      "totalUnits": 19
+    },
+    {
+      "id": "icse-class-10",
+      "name": "ICSE Class 10 Board",
+      "category": "Secondary Education",
+      "conductingBody": "Council for the Indian School Certificate Examinations (CISCE)",
+      "catalogFile": "class-10/icse/syllabus.json",
+      "subjects": ["Mathematics", "Physics", "Chemistry", "Biology"],
+      "totalUnits": 24
+    },
+    {
+      "id": "state-class-10",
+      "name": "State Boards Class 10 (SSC)",
+      "category": "Secondary Education",
+      "conductingBody": "State Education Boards (Maharashtra, UP, Karnataka, TN)",
+      "catalogFile": "class-10/state-boards/syllabus.json",
+      "subjects": ["Mathematics", "Science", "Social Science"],
+      "totalUnits": 22
+    },
+    {
+      "id": "cbse-class-12",
+      "name": "CBSE Class 12 Board",
+      "category": "Senior Secondary Education",
+      "conductingBody": "Central Board of Secondary Education (CBSE)",
+      "catalogFile": "class-12/cbse/syllabus.json",
+      "subjects": ["Physics", "Chemistry", "Mathematics", "Biology"],
+      "totalUnits": 31
+    },
+    {
+      "id": "isc-class-12",
+      "name": "ISC Class 12 Board",
+      "category": "Senior Secondary Education",
+      "conductingBody": "Council for the Indian School Certificate Examinations (CISCE)",
+      "catalogFile": "class-12/isc/syllabus.json",
+      "subjects": ["Mathematics", "Physics", "Chemistry"],
+      "totalUnits": 28
+    },
+    {
+      "id": "state-class-12",
+      "name": "State Boards Class 12 (HSC / Intermediate)",
+      "category": "Senior Secondary Education",
+      "conductingBody": "State Education Boards (Maharashtra, UP, TN)",
+      "catalogFile": "class-12/state-boards/syllabus.json",
+      "subjects": ["Physics", "Chemistry", "Mathematics", "Biology"],
+      "totalUnits": 26
+    }
+  ],
+  "downloadedOfficialPdfs": [
+    "pdfs/cbse-class10-science.pdf",
+    "pdfs/cbse-class10-maths.pdf",
+    "pdfs/cbse-class10-social-science.pdf",
+    "pdfs/cbse-class12-physics.pdf",
+    "pdfs/cbse-class12-chemistry.pdf",
+    "pdfs/cbse-class12-maths.pdf",
+    "pdfs/cbse-class12-biology.pdf",
+    "pdfs/cbse-class12-cs.pdf"
+  ]
+}
