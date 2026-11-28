@@ -1,1 +1,0 @@
-/usr/sbin/c++ -Wl,--dependency-file=CMakeFiles/ann_runner.dir/link.d CMakeFiles/ann_runner.dir/apps/main.cpp.o -o ann_runner  libStudifyANN.a

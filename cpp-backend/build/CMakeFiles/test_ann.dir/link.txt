@@ -1,1 +1,0 @@
-/usr/sbin/c++ -Wl,--dependency-file=CMakeFiles/test_ann.dir/link.d CMakeFiles/test_ann.dir/tests/test_ann.cpp.o -o test_ann  libStudifyANN.a
