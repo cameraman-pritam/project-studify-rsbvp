@@ -1,0 +1,6 @@
+{
+  "catppuccin-theme-settings@@catppuccin-theme-accents": "ctp-accent-maroon",
+  "catppuccin-font-styles@@ctp-bold": "var(--ctp-teal)",
+  "catppuccin-font-styles@@ctp-italic": "var(--ctp-maroon)",
+  "catppuccin-font-styles@@ctp-strikethrough": "var(--ctp-subtext0)"
+}

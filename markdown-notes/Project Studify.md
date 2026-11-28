@@ -13,7 +13,7 @@ Instead of treating a syllabus as a static PDF or relying on cloud-dependent AI 
 
 ---
 
-## 2. Problem Statement & Societal Impact
+## 2. Problem Statement & Soscietal Impact
 * **The Student Crisis:** Students face rigid, linear school curriculums and unstructured semester syllabus. Traditional study plans assume uniform learning speeds, leading to severe cramming, high anxiety, and unaddressed foundational learning gaps.
 * **The Cloud-Privacy Dilemma:** Existing digital study planners require uploading personal coursework, academic performance records, and study habits to external third-party cloud servers.
 * **The Solution:** A local-first sentinel application that diagnoses root conceptual gaps, generates its own localized daily practice problems (DPP), and automatically constructs a personalized, adaptive time-blocked schedule without compromising user privacy or requiring active internet connectivity.
