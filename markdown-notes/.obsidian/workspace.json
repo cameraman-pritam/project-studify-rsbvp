@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Project Studify.md",
+                "file": "Frontend Architecture & State Machine.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Project Studify"
+              "title": "Frontend Architecture & State Machine"
             }
           }
         ]
@@ -190,11 +190,12 @@
   },
   "active": "19b714820c2abd85",
   "lastOpenFiles": [
-    "Frontend Architecture & State Machine.md",
-    "Crow Backend API Specification.md",
     "ANN Training Datasets & Evaluation Pipeline.md",
     "Algorithms.md",
     "RSBVP Science Exhibition Guide & Poster Points.md",
-    "Project Studify.md"
+    "Project Studify.md",
+    "Crow Backend API Specification.md",
+    "Frontend Architecture & State Machine.md",
+    "temp.md"
   ]
 }

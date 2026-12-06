@@ -40,11 +40,15 @@ The C++ ANN typically operates as a lightweight, quantized Multi-Layer Perceptro
 * **Labels:** Detailed semantic alignment (*Correct*, *Partially Correct*, *Contradictory*)
 * **Why it fits Studify:** 100% focused on basic physics and electrical circuits—directly matches Class 10/11 Physics and JEE/NEET foundational modules.
 
-#### 4. EngSAF (Engineering Short Answer Feedback)
+#### 4. EngSAF (Engineering Short Answer Feedback) 
 * **Source:** ArXiv / AIEd Research Repositories (2024)
 * **Domain:** Engineering mechanics, physics, applied mathematics
 * **Content:** Thousands of student answers with reference solutions, point scores, and annotated error types
 * **Why it fits Studify:** Captures formula-based reasoning and multi-step STEM explanations.
+
+#### Dataset used: Quora Question pairs
+- **Content:** Questions by users on quora
+- **Usage:** To match student answers with generated base answers
 
 ---
 

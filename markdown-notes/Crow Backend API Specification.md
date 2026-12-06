@@ -1,4 +1,4 @@
-# Crow Backend API Specification (C++ 20 / Crow.cpp)
+# Crow Backend API Specification (C++ 23 / Crow.cpp)
 **Project Studify** (RSBVP 2026–27)
 
 ## 1. Overview
