@@ -1,53 +1,71 @@
-#include <torch/torch.h>
-#include <iostream>
-using namespace std;
-
-struct AnswerComparatorImpl : public torch::nn::Module {
-    torch::nn::Linear fc1{nullptr}, fc2{nullptr}, fc3{nullptr};
-
-    AnswerComparatorImpl(int64_t input_dim) {
-        // Define layers: Input -> 128 -> 64 -> 1 (Similarity Score)
-        fc1 = register_module("fc1", torch::nn::Linear(input_dim, 128));
-        fc2 = register_module("fc2", torch::nn::Linear(128, 64));
-        fc3 = register_module("fc3", torch::nn::Linear(64, 1));
-    }
-
-    torch::Tensor forward(torch::Tensor x) {
-        x = torch::relu(fc1(x));
-        x = torch::relu(fc2(x));
-        x = torch::sigmoid(fc3(x)); // Sigmoid constrains output between 0 and 1
-        return x;
-    }
-};
-TORCH_MODULE(AnswerComparator);
+#include "answer_grader_ann.hpp"
+#include <crow.h>
+#include <mutex>
+#include <string>
 
 int main() {
-    // Set device to CPU
-    torch::Device device(torch::kCPU);
-    std::cout << "Running on CPU.\n";
+  crow::SimpleApp app;
 
-    // Suppose each answer is embedded into a 300-dimensional vector (e.g., Word2Vec/FastText).
-    // Concatenating student_vector (300) + base_vector (300) = 600 input features.
-    int64_t embedding_dim = 300;
-    int64_t input_dim = embedding_dim * 2; 
+  grader::AnswerGraderNet model(grader::kNumFeatures, 64);
+  float lr = 0.002f;
+  const std::string model_file = "grader_model.bin";
 
-    // Initialize model
-    AnswerComparator model(input_dim);
-    model->to(device);
+  if (!grader::loadGraderBinary(model, model_file, lr)) {
+    std::cerr << "[WARN] No " << model_file
+              << " found yet; running with untrained weights.\n";
+  }
+  model->eval();
 
-    // Create dummy input: batch size of 1, 600 features
-    // In practice, you would populate these with your text embedding vectors.
-    torch::Tensor student_embed = torch::randn({1, embedding_dim});
-    torch::Tensor base_embed = torch::randn({1, embedding_dim});
-    
-    // Concatenate student and base embeddings along dimension 1
-    torch::Tensor combined_input = torch::cat({student_embed, base_embed}, 1).to(device);
+  std::mutex infer_mutex;
 
-    // Forward pass to get similarity score
-    model->eval();
-    torch::Tensor score = model->forward(combined_input);
+  CROW_ROUTE(app, "/grade")
+      .methods(crow::HTTPMethod::POST,
+               crow::HTTPMethod::OPTIONS)([&](const crow::request &req) {
+        crow::response res;
+        res.add_header("Access-Control-Allow-Origin", "*");
+        res.add_header("Access-Control-Allow-Methods", "POST, OPTIONS");
+        res.add_header("Access-Control-Allow-Headers", "Content-Type");
 
-    std::cout << "Predicted Answer Similarity Score: " << score.item<float>() << std::endl;
+        if (req.method == crow::HTTPMethod::OPTIONS) {
+          res.code = 204;
+          return res;
+        }
 
-    return 0;
+        auto body = crow::json::load(req.body);
+        if (!body || !body.has("reference_answer") ||
+            !body.has("student_answer")) {
+          res.code = 400;
+          res.write(
+              R"({"error":"Expected JSON with reference_answer and student_answer"})");
+          return res;
+        }
+
+        std::string ref_ans = body["reference_answer"].s();
+        std::string stu_ans = body["student_answer"].s();
+
+        auto feats = grader::extractPairFeatures(ref_ans, stu_ans);
+        float score_0_1 = 0.0f;
+
+        {
+          std::lock_guard<std::mutex> lock(infer_mutex);
+          torch::NoGradGuard no_grad;
+          torch::Tensor x =
+              torch::from_blob(feats.data(), {1, grader::kNumFeatures},
+                               torch::kFloat32)
+                  .clone();
+          score_0_1 = model->forward(x).item<float>();
+        }
+
+        crow::json::wvalue out;
+        out["similarity"] = score_0_1;
+        out["score_100"] = score_0_1 * 100.0f;
+
+        res.code = 200;
+        res.add_header("Content-Type", "application/json");
+        res.write(out.dump());
+        return res;
+      });
+
+  app.port(8080).multithreaded().run();
+  return 0;
 }
