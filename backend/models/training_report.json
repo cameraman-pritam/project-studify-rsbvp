@@ -1,0 +1,210 @@
+{
+  "architecture": {
+    "activations": [
+      "GELU",
+      "SiLU",
+      "SiLU",
+      "Sigmoid"
+    ],
+    "input_dim": 16,
+    "layers": [
+      16,
+      64,
+      32,
+      16,
+      1
+    ],
+    "output_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "checkpoint": {
+    "best_path": "backend/models/grader_model.bin",
+    "best_val_loss": 0.03182610496878624,
+    "latest_path": "backend/models/grader_model.bin.latest.bin",
+    "optimizer_path": "backend/models/grader_model.bin.opt.pt"
+  },
+  "dataset": {
+    "conflicting_label_groups": 3,
+    "dataset_root": "backend/datasets/MohlerASAG",
+    "duplicate_pairs_merged": 163,
+    "files_loaded": [
+      "backend/datasets/MohlerASAG/csv/raw-ce-00001.csv",
+      "backend/datasets/MohlerASAG/csv/raw-oe-00001.csv"
+    ],
+    "files_skipped": [
+      {
+        "file": "annotations-00001.csv",
+        "reason": "Node alignment annotations without answer-pair scores"
+      },
+      {
+        "file": "cleaned-ce-00001.csv",
+        "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+      },
+      {
+        "file": "cleaned-oe-00001.csv",
+        "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+      },
+      {
+        "file": "parsed-ce-00001.csv",
+        "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+      },
+      {
+        "file": "parsed-oe-00001.csv",
+        "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+      }
+    ],
+    "malformed_rows": 0,
+    "missing_or_empty_rows": 0,
+    "splits": {
+      "leakage_check_passed": true,
+      "test_groups": 13,
+      "test_samples": 353,
+      "train_groups": 61,
+      "train_samples": 1614,
+      "val_groups": 13,
+      "val_samples": 312
+    },
+    "target_distribution": {
+      "bins_0_20_40_60_80_100": [
+        22,
+        64,
+        219,
+        350,
+        1624
+      ],
+      "max": 1.0,
+      "mean": 0.8319639563560486,
+      "min": 0.0,
+      "negative_lt_0_60": 305,
+      "positive_ge_0_60": 1974,
+      "std": 0.22021223604679108
+    },
+    "total_rows_scanned": 2442,
+    "unique_question_groups": 87,
+    "unique_samples": 2279,
+    "valid_raw_rows": 2442
+  },
+  "dataset_version": "MohlerASAG-raw-dedup-v1",
+  "feature_version": 2,
+  "hyperparameters": {
+    "batch_size": 64,
+    "best_epoch": 36,
+    "device": "cpu",
+    "early_stop_patience": 20,
+    "early_stopped": true,
+    "epochs_completed": 56,
+    "initial_lr": 0.0020000000949949026,
+    "loss_function": "mse",
+    "lr_schedule": "CosineAnnealing",
+    "max_epochs": 150,
+    "optimizer": "AdamW",
+    "seed": 42,
+    "weight_decay": 0.001
+  },
+  "known_limitations": [
+    "MohlerASAG has 2,442 raw student responses across 87 computer science data-structures questions; generalization outside short technical answers is limited.",
+    "Score distribution is skewed toward high grades (mean ~0.838 on [0,1]); high similarity score measures lexical/structural alignment and does not guarantee factual correctness.",
+    "Engineered pair features do not use contextual word embeddings or neural transformers, keeping inference lightweight and deterministic in C++."
+  ],
+  "metrics": {
+    "cross_validation": {
+      "folds": 5,
+      "mean_mae": 0.15181264390221122,
+      "mean_pearson_r": 0.5317143071921755,
+      "mean_rmse": 0.19522806504939447,
+      "mean_roc_auc": 0.7907939189782569,
+      "mean_spearman_rho": 0.5019585002441573
+    },
+    "test": {
+      "accuracy": 0.8611898016997167,
+      "confusion_matrix": {
+        "fn": 21,
+        "fp": 28,
+        "tn": 8,
+        "tp": 296
+      },
+      "count": 353,
+      "f1": 0.923556942277691,
+      "mae_0_1": 0.15641880976748535,
+      "mae_0_5": 0.7820940488374267,
+      "mse_0_1": 0.03894677713603042,
+      "pearson_r": 0.3918303845723637,
+      "precision": 0.9135802469135802,
+      "prediction_range": {
+        "max": 0.9953064322471619,
+        "mean": 0.7969892220017593,
+        "min": 0.08468300104141235,
+        "non_finite": 0,
+        "target_mean": 0.8458923507935603
+      },
+      "recall": 0.9337539432176656,
+      "rmse_0_1": 0.19734937835227762,
+      "rmse_0_5": 0.9867468917613881,
+      "roc_auc": 0.7713810024535577,
+      "spearman_rho": 0.34313772564850126,
+      "threshold": 0.6
+    },
+    "train": {
+      "accuracy": 0.8444857496902106,
+      "confusion_matrix": {
+        "fn": 111,
+        "fp": 140,
+        "tn": 76,
+        "tp": 1287
+      },
+      "count": 1614,
+      "f1": 0.9111504424778761,
+      "mae_0_1": 0.14478056545252768,
+      "mae_0_5": 0.7239028272626384,
+      "mse_0_1": 0.03623683213536147,
+      "pearson_r": 0.5754030277631043,
+      "precision": 0.9018920812894183,
+      "prediction_range": {
+        "max": 0.9959413409233093,
+        "mean": 0.78112779475767,
+        "min": 0.04956527426838875,
+        "non_finite": 0,
+        "target_mean": 0.8311932043044319
+      },
+      "recall": 0.9206008583690987,
+      "rmse_0_1": 0.1903597439989912,
+      "rmse_0_5": 0.951798719994956,
+      "roc_auc": 0.7962052270439252,
+      "spearman_rho": 0.569018226151683,
+      "threshold": 0.6
+    },
+    "validation": {
+      "accuracy": 0.8397435897435898,
+      "confusion_matrix": {
+        "fn": 12,
+        "fp": 38,
+        "tn": 15,
+        "tp": 247
+      },
+      "count": 312,
+      "f1": 0.9080882352941176,
+      "mae_0_1": 0.13536009369179225,
+      "mae_0_5": 0.6768004684589612,
+      "mse_0_1": 0.03182610555505462,
+      "pearson_r": 0.6725464006377821,
+      "precision": 0.8666666666666667,
+      "prediction_range": {
+        "max": 0.9954761862754822,
+        "mean": 0.8026200266889273,
+        "min": 0.08555643260478973,
+        "non_finite": 0,
+        "target_mean": 0.8201923068994895
+      },
+      "recall": 0.9536679536679536,
+      "rmse_0_1": 0.17839872632688447,
+      "rmse_0_5": 0.8919936316344224,
+      "roc_auc": 0.8349967217891746,
+      "spearman_rho": 0.5768653150143161,
+      "threshold": 0.6
+    }
+  },
+  "model_version": "studify-asag-ann-v2.0",
+  "training_duration_seconds": 0.588160451
+}

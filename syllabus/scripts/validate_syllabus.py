@@ -71,6 +71,7 @@ def validate_file(filepath, validator):
         "circular_prereqs": 0,
         "marks_inconsistencies": 0,
         "forbidden_fields": 0,
+        "broken_source_refs": 0,
     }
 
     try:
@@ -137,6 +138,26 @@ def validate_file(filepath, validator):
     prereq_map = {}
 
     stats["source_references"] += len(meta.get("source_documents", []))
+    doc_ids = set()
+    for sd in meta.get("source_documents", []):
+        did = sd.get("document_id")
+        if did:
+            doc_ids.add(did)
+        url = sd.get("url") or ""
+        if not (url.startswith("http://") or url.startswith("https://")):
+            issues.append(f"Invalid or missing source_document URL for '{did}': {url!r}")
+            stats["broken_source_refs"] += 1
+
+    def check_srefs(refs, loc):
+        for idx, sr in enumerate(refs or []):
+            did = sr.get("document_id")
+            if did not in doc_ids:
+                issues.append(f"source_references[{idx}] at {loc} references unknown document_id '{did}'")
+                stats["broken_source_refs"] += 1
+            url = sr.get("url") or ""
+            if not (url.startswith("http://") or url.startswith("https://")):
+                issues.append(f"source_references[{idx}] at {loc} has invalid URL {url!r}")
+                stats["broken_source_refs"] += 1
 
     for subj in data.get("subjects", []):
         stats["subjects"] += 1
@@ -146,6 +167,7 @@ def validate_file(filepath, validator):
             stats["duplicate_ids"] += 1
         seen_ids.add(sid)
         stats["source_references"] += len(subj.get("source_references", []))
+        check_srefs(subj.get("source_references", []), sid)
 
         # Check chapter-level weightage sum doesn't exceed subject/metadata total
         ch_marks_sum = 0.0
@@ -158,6 +180,7 @@ def validate_file(filepath, validator):
                 stats["duplicate_ids"] += 1
             seen_ids.add(cid)
             stats["source_references"] += len(ch.get("source_references", []))
+            check_srefs(ch.get("source_references", []), cid)
 
             imp = ch.get("importance")
             if isinstance(imp, dict) and isinstance(imp.get("exam_weightage"), dict):
@@ -174,6 +197,7 @@ def validate_file(filepath, validator):
                     stats["duplicate_ids"] += 1
                 seen_ids.add(tid)
                 stats["source_references"] += len(top.get("source_references", []))
+                check_srefs(top.get("source_references", []), tid)
 
                 for con in top.get("concepts", []):
                     stats["concepts"] += 1
@@ -185,6 +209,7 @@ def validate_file(filepath, validator):
                     concept_ids.add(con_id)
                     prereq_map[con_id] = con.get("prerequisites", [])
                     stats["source_references"] += len(con.get("source_references", []))
+                    check_srefs(con.get("source_references", []), con_id)
 
         # Optional sanity check on chapter exam weightage total vs theory_marks/total_marks
         if has_ch_marks and subj.get("theory_marks") is not None:
@@ -212,6 +237,19 @@ def validate_file(filepath, validator):
     return issues, stats
 
 
+EXPECTED_ACTIVE_BOARDS = ("CBSE", "CISCE")
+EXPECTED_CLASS_FILES = {
+    **{
+        f"class-{c:02d}": ["english.json", "mathematics.json", "science.json", "social-science.json"]
+        for c in range(6, 11)
+    },
+    **{
+        f"class-{c:02d}": ["chemistry.json", "computer-science.json", "english.json", "mathematics.json", "physics.json"]
+        for c in range(11, 13)
+    },
+}
+
+
 def main():
     root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
     schema_path = os.path.join(root, "schema", "syllabus.schema.json")
@@ -220,13 +258,21 @@ def main():
 
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
 
-    files = sorted(
-        glob.glob(os.path.join(root, "*", "class-*", "*.json"))
-    )
+    files = []
+    for board in EXPECTED_ACTIVE_BOARDS:
+        files.extend(sorted(glob.glob(os.path.join(root, board, "class-*", "*.json"))))
 
     totals = defaultdict(int)
     per_board = defaultdict(lambda: defaultdict(int))
     all_issues = {}
+    missing_expected = []
+
+    for board in EXPECTED_ACTIVE_BOARDS:
+        for cls_dir, fnames in EXPECTED_CLASS_FILES.items():
+            for fn in fnames:
+                expected_fp = os.path.join(root, board, cls_dir, fn)
+                if not os.path.isfile(expected_fp):
+                    missing_expected.append(os.path.relpath(expected_fp, root))
 
     for fp in files:
         rel = os.path.relpath(fp, root)
@@ -241,12 +287,16 @@ def main():
             all_issues[rel] = issues
 
     summary = {
+        "active_boards": list(EXPECTED_ACTIVE_BOARDS),
+        "excluded_boards": ["UTTAR-PRADESH", "WEST-BENGAL"],
+        "expected_files_per_board": 30,
+        "missing_expected_files": missing_expected,
         "totals": dict(totals),
         "per_board": {b: dict(s) for b, s in sorted(per_board.items())},
         "files_with_issues": all_issues,
     }
     print(json.dumps(summary, indent=2))
-    if all_issues:
+    if all_issues or missing_expected:
         sys.exit(1)
 
 

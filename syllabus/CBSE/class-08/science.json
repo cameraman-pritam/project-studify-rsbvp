@@ -1,0 +1,1015 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class08-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 8,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class08-science-curiosity-2026-27",
+        "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class08-science-curiosity-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Curiosity: Textbook of Science for Grade 8 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class08-science",
+      "name": "Science (Curiosity)",
+      "canonical_subject": "Science",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class08-science-curiosity-2026-27",
+          "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class08-science-exploring-the-investigative-world-of-science",
+          "name": "Exploring the Investigative World of Science",
+          "chapter_number": "Chapter 1",
+          "component_type": "theory",
+          "discipline": "Nature of Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-exploring-the-investigative-world-of-science-scientific-method-and-inquiry",
+              "name": "Scientific Method and Inquiry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-exploring-the-investigative-world-of-science-scientific-method-and-inquiry-designing-investigations-hypotheses-and",
+                  "name": "Designing Investigations, Hypotheses, and Scientific Temper",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Formulate investigative questions and understand experimental design."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-the-invisible-living-world-beyond-our-naked-eye",
+          "name": "The Invisible Living World: Beyond Our Naked Eye",
+          "chapter_number": "Chapter 2",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-the-invisible-living-world-beyond-our-naked-eye-microorganisms-and-cell-basics",
+              "name": "Microorganisms and Cell Basics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-the-invisible-living-world-beyond-our-naked-eye-microorganisms-and-cell-basics-cell-structure-overview-and-microsc",
+                  "name": "Cell Structure Overview and Microscopes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Observe cells and microorganisms using magnification."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-the-invisible-living-world-beyond-our-naked-eye-microorganisms-and-cell-basics-bacteria-fungi-protozoa-algae-virus",
+                  "name": "Bacteria, Fungi, Protozoa, Algae, Viruses: Beneficial and Harmful Roles",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-the-invisible-living-world-beyond-our-naked-eye-microorganisms-and-cell-basics-cell-structure-overview-and-microsc"
+                  ],
+                  "learning_objectives": [
+                    "Explain fermentation, nitrogen fixation, food spoilage, and microbial diseases."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-health-the-ultimate-treasure",
+          "name": "Health: The Ultimate Treasure",
+          "chapter_number": "Chapter 3",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-health-the-ultimate-treasure-communicable-and-non-communicable-diseases-immunity",
+              "name": "Communicable and Non-Communicable Diseases, Immunity",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-health-the-ultimate-treasure-communicable-and-non-communicable-diseases-immunity-dimensions-of-health-and-disease",
+                  "name": "Dimensions of Health and Disease Prevention",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-the-invisible-living-world-beyond-our-naked-eye-microorganisms-and-cell-basics-cell-structure-overview-and-microsc"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish infectious and lifestyle diseases and transmission modes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-health-the-ultimate-treasure-communicable-and-non-communicable-diseases-immunity-vaccination-antibiotics-and-publi",
+                  "name": "Vaccination, Antibiotics, and Public Health",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-health-the-ultimate-treasure-communicable-and-non-communicable-diseases-immunity-dimensions-of-health-and-disease"
+                  ],
+                  "learning_objectives": [
+                    "Explain how vaccines build immunity and rational use of antibiotics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-electricity-magnetic-and-heating-effects",
+          "name": "Electricity: Magnetic and Heating Effects",
+          "chapter_number": "Chapter 4",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-electricity-magnetic-and-heating-effects-effects-of-electric-current",
+              "name": "Effects of Electric Current",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-electricity-magnetic-and-heating-effects-effects-of-electric-current-heating-effect-of-current-and-applications",
+                  "name": "Heating Effect of Current and Applications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain Joule heating in appliances and safety fuses."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-electricity-magnetic-and-heating-effects-effects-of-electric-current-magnetic-effect-of-current-electromagnets-and",
+                  "name": "Magnetic Effect of Current, Electromagnets, and Electric Bell",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Construct and explain electromagnets and Oersted's observation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-exploring-forces",
+          "name": "Exploring Forces",
+          "chapter_number": "Chapter 5",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-exploring-forces-forces-and-interactions",
+              "name": "Forces and Interactions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-exploring-forces-forces-and-interactions-contact-forces-muscular-friction-and-non-contact-forces-magnetic-electros",
+                  "name": "Contact Forces (Muscular, Friction) and Non-Contact Forces (Magnetic, Electrostatic, Gravitational)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify forces and analyse balanced vs unbalanced effects."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-exploring-forces-forces-and-interactions-friction-causes-advantages-disadvantages-and-reduction",
+                  "name": "Friction: Causes, Advantages, Disadvantages, and Reduction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-exploring-forces-forces-and-interactions-contact-forces-muscular-friction-and-non-contact-forces-magnetic-electros"
+                  ],
+                  "learning_objectives": [
+                    "Explain factors affecting friction and methods to increase or reduce friction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-pressure-winds-storms-and-cyclones",
+          "name": "Pressure, Winds, Storms, and Cyclones",
+          "chapter_number": "Chapter 6",
+          "component_type": "theory",
+          "discipline": "Physics / Earth Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-pressure-winds-storms-and-cyclones-pressure-in-solids-liquids-and-gases",
+              "name": "Pressure in Solids, Liquids, and Gases",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-pressure-winds-storms-and-cyclones-pressure-in-solids-liquids-and-gases-pressure-force-area-and-fluid-pressure",
+                  "name": "Pressure = Force / Area and Fluid Pressure",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-exploring-forces-forces-and-interactions-contact-forces-muscular-friction-and-non-contact-forces-magnetic-electros"
+                  ],
+                  "learning_objectives": [
+                    "Calculate pressure and demonstrate atmospheric and liquid pressure."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-pressure-winds-storms-and-cyclones-pressure-in-solids-liquids-and-gases-wind-generation-thunderstorms-and-cyclones",
+                  "name": "Wind Generation, Thunderstorms, and Cyclones",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-pressure-winds-storms-and-cyclones-pressure-in-solids-liquids-and-gases-pressure-force-area-and-fluid-pressure"
+                  ],
+                  "learning_objectives": [
+                    "Explain how pressure differences drive winds and tropical cyclones, plus safety measures."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-particulate-nature-of-matter",
+          "name": "Particulate Nature of Matter",
+          "chapter_number": "Chapter 7",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-particulate-nature-of-matter-particle-model-of-matter",
+              "name": "Particle Model of Matter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-particulate-nature-of-matter-particle-model-of-matter-particles-interparticle-spaces-and-attraction-in-solids-liqu",
+                  "name": "Particles, Interparticle Spaces, and Attraction in Solids, Liquids, Gases",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain compressibility, diffusion, and states of matter using the particle model."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures",
+          "name": "Nature of Matter: Elements, Compounds, and Mixtures",
+          "chapter_number": "Chapter 8",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures-pure-substances-and-mixtures",
+              "name": "Pure Substances and Mixtures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures-pure-substances-and-mixtures-elements-and-compounds",
+                  "name": "Elements and Compounds",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-particulate-nature-of-matter-particle-model-of-matter-particles-interparticle-spaces-and-attraction-in-solids-liqu"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish elements and compounds based on fixed composition and properties."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures-pure-substances-and-mixtures-homogeneous-and-heterogeneous-mixtur",
+                  "name": "Homogeneous and Heterogeneous Mixtures",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures-pure-substances-and-mixtures-elements-and-compounds"
+                  ],
+                  "learning_objectives": [
+                    "Differentiate mixtures from compounds and classify types of mixtures."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-the-amazing-world-of-solutes-solvents-and-solutions",
+          "name": "The Amazing World of Solutes, Solvents, and Solutions",
+          "chapter_number": "Chapter 9",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-the-amazing-world-of-solutes-solvents-and-solutions-solutions-and-solubility",
+              "name": "Solutions and Solubility",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-the-amazing-world-of-solutes-solvents-and-solutions-solutions-and-solubility-solute-solvent-saturated-and-unsatura",
+                  "name": "Solute, Solvent, Saturated and Unsaturated Solutions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures-pure-substances-and-mixtures-elements-and-compounds"
+                  ],
+                  "learning_objectives": [
+                    "Prepare solutions and explain saturation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-the-amazing-world-of-solutes-solvents-and-solutions-solutions-and-solubility-factors-affecting-solubility-and-conc",
+                  "name": "Factors Affecting Solubility and Concentration Ideas",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-nature-of-matter-elements-compounds-and-mixtures-pure-substances-and-mixtures-elements-and-compounds"
+                  ],
+                  "learning_objectives": [
+                    "Investigate effect of temperature and particle size on dissolution."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-light-mirrors-and-lenses",
+          "name": "Light: Mirrors and Lenses",
+          "chapter_number": "Chapter 10",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-light-mirrors-and-lenses-curved-mirrors-and-lenses",
+              "name": "Curved Mirrors and Lenses",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-light-mirrors-and-lenses-curved-mirrors-and-lenses-laws-of-reflection-and-spherical-mirrors-concave-and-convex",
+                  "name": "Laws of Reflection and Spherical Mirrors (Concave and Convex)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace image formation by concave and convex mirrors and list their uses."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-light-mirrors-and-lenses-curved-mirrors-and-lenses-refraction-convex-and-concave-lenses-and-dispersion",
+                  "name": "Refraction, Convex and Concave Lenses, and Dispersion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-science-light-mirrors-and-lenses-curved-mirrors-and-lenses-laws-of-reflection-and-spherical-mirrors-concave-and-convex"
+                  ],
+                  "learning_objectives": [
+                    "Compare converging and diverging lenses and explain white light dispersion."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-keeping-time-with-the-skies",
+          "name": "Keeping Time with the Skies",
+          "chapter_number": "Chapter 11",
+          "component_type": "theory",
+          "discipline": "Astronomy / Earth Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-keeping-time-with-the-skies-astronomical-timekeeping-and-calendars",
+              "name": "Astronomical Timekeeping and Calendars",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-keeping-time-with-the-skies-astronomical-timekeeping-and-calendars-apparent-motion-of-sun-moon-and-stars-lunar-and",
+                  "name": "Apparent Motion of Sun, Moon, and Stars; Lunar and Solar Calendars",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Relate celestial cycles to days, months, seasons, and traditional Indian calendars."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-how-nature-works-in-harmony",
+          "name": "How Nature Works in Harmony",
+          "chapter_number": "Chapter 12",
+          "component_type": "theory",
+          "discipline": "Biology / Ecology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-how-nature-works-in-harmony-ecosystems-and-ecological-balance",
+              "name": "Ecosystems and Ecological Balance",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-how-nature-works-in-harmony-ecosystems-and-ecological-balance-biotic-and-abiotic-components-food-chains-and-food-w",
+                  "name": "Biotic and Abiotic Components, Food Chains, and Food Webs",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse energy flow and interdependence within ecosystems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-science-how-nature-works-in-harmony-ecosystems-and-ecological-balance-biodiversity-conservation-and-ecosystem-resilience",
+                  "name": "Biodiversity Conservation and Ecosystem Resilience",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate human impact on habitats and conservation strategies."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-science-our-home-earth-a-unique-life-sustaining-planet",
+          "name": "Our Home: Earth, a Unique Life Sustaining Planet",
+          "chapter_number": "Chapter 13",
+          "component_type": "theory",
+          "discipline": "Earth Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-science-our-home-earth-a-unique-life-sustaining-planet-planetary-habitability-and-earth-systems",
+              "name": "Planetary Habitability and Earth Systems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-science-our-home-earth-a-unique-life-sustaining-planet-planetary-habitability-and-earth-systems-conditions-supporting-life",
+                  "name": "Conditions Supporting Life on Earth (Atmosphere, Water, Magnetic Field, Distance from Sun)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain why Earth sustains life and how human stewardship protects planetary boundaries."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

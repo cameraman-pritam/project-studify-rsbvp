@@ -1,0 +1,950 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class12-chemistry-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Senior School Certificate Examination (AISSCE)",
+    "language": "English",
+    "subject_code": "043",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination",
+          "component_type": "theory",
+          "marks": 70,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Practical: Volumetric (8), Salt Analysis (8), Content-Based (6), Project (4), Class Record & Viva (4)",
+          "component_type": "practical",
+          "marks": 30
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-chemistry-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-chemistry-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Chemistry Part I & II Class XII (NCERT)",
+        "Manual of Microscale Chemistry Laboratory Kit (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class12-chemistry",
+      "name": "Chemistry",
+      "canonical_subject": "Chemistry",
+      "subject_code": "043",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-chemistry-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class12-chemistry-solutions",
+          "name": "Solutions",
+          "chapter_number": "Unit 1",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Solutions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "Solutions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-solutions-liquid-solutions-colligative-properties",
+              "name": "Liquid Solutions & Colligative Properties",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Solutions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-solutions-liquid-solutions-colligative-properties-concentration-terms-henry-s-law-raoult-s-law-ideal-non-ideal-s",
+                  "name": "Concentration Terms, Henry's Law, Raoult's Law, Ideal/Non-Ideal Solutions, Colligative Properties, van't Hoff Factor",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Calculate molar mass from colligative properties and abnormal van't Hoff factor."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Solutions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-electrochemistry",
+          "name": "Electrochemistry",
+          "chapter_number": "Unit 2",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 9,
+              "total_exam_marks": 70,
+              "weightage_percent": 12.86,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Electrochemistry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "Electrochemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-electrochemistry-galvanic-cells-conductance-electrolysis",
+              "name": "Galvanic Cells, Conductance & Electrolysis",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Electrochemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-electrochemistry-galvanic-cells-conductance-electrolysis-galvanic-cells-nernst-equation-gibbs-energy-molar-condu",
+                  "name": "Galvanic Cells, Nernst Equation, Gibbs Energy, Molar Conductivity, Kohlrausch Law, Electrolytic Cells, Batteries, Fuel Cells, Corrosion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-chemistry-solutions-liquid-solutions-colligative-properties-concentration-terms-henry-s-law-raoult-s-law-ideal-non-ideal-s"
+                  ],
+                  "learning_objectives": [
+                    "Apply Nernst equation and Kohlrausch's law."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Electrochemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-chemical-kinetics",
+          "name": "Chemical Kinetics",
+          "chapter_number": "Unit 3",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Chemical Kinetics",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "Chemical Kinetics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-chemical-kinetics-reaction-rates-integrated-laws-collision-theory",
+              "name": "Reaction Rates, Integrated Laws & Collision Theory",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Chemical Kinetics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-chemical-kinetics-reaction-rates-integrated-laws-collision-theory-rate-law-order-molecularity-zero-first-order-i",
+                  "name": "Rate Law, Order & Molecularity, Zero & First Order Integrated Equations, Half-Life, Arrhenius Equation, Collision Theory",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute rate constants, half-lives, and activation energy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Chemical Kinetics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-d-and-f-block-elements",
+          "name": "d- and f-Block Elements",
+          "chapter_number": "Unit 4",
+          "component_type": "theory",
+          "discipline": "Inorganic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "d- and f-Block Elements",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "d- and f-Block Elements",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-d-and-f-block-elements-transition-elements-lanthanoids-actinoids",
+              "name": "Transition Elements, Lanthanoids & Actinoids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "d- and f-Block Elements",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-d-and-f-block-elements-transition-elements-lanthanoids-actinoids-electronic-configuration-general-d-block-trends",
+                  "name": "Electronic Configuration, General d-Block Trends, K2Cr2O7 & KMnO4, Lanthanoid Contraction, Actinoids",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain variable oxidation states, coloured ions, and lanthanoid contraction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "d- and f-Block Elements",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-coordination-compounds",
+          "name": "Coordination Compounds",
+          "chapter_number": "Unit 5",
+          "component_type": "theory",
+          "discipline": "Inorganic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Coordination Compounds",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "Coordination Compounds",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-coordination-compounds-werner-s-theory-nomenclature-isomerism-cft",
+              "name": "Werner's Theory, Nomenclature, Isomerism & CFT",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Coordination Compounds",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-coordination-compounds-werner-s-theory-nomenclature-isomerism-cft-werner-s-theory-iupac-naming-structural-stereo",
+                  "name": "Werner's Theory, IUPAC Naming, Structural & Stereoisomerism, VBT, Crystal Field Theory, Metal Carbonyls",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Name coordination complexes and predict hybridisation/magnetic behaviour."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Coordination Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-haloalkanes-and-haloarenes",
+          "name": "Haloalkanes and Haloarenes",
+          "chapter_number": "Unit 6",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 70,
+              "weightage_percent": 8.57,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Haloalkanes and Haloarenes",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Haloalkanes and Haloarenes",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-haloalkanes-and-haloarenes-c-x-bond-sn1-sn2-haloarene-reactions",
+              "name": "C-X Bond, SN1/SN2 & Haloarene Reactions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Haloalkanes and Haloarenes",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-haloalkanes-and-haloarenes-c-x-bond-sn1-sn2-haloarene-reactions-nomenclature-sn1-sn2-mechanisms-optical-activity",
+                  "name": "Nomenclature, SN1/SN2 Mechanisms, Optical Activity, Preparation & Reactions of Haloalkanes/Haloarenes, Polyhalogen Compounds",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish SN1 and SN2 mechanisms and stereochemical outcomes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Haloalkanes and Haloarenes",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-alcohols-phenols-and-ethers",
+          "name": "Alcohols, Phenols and Ethers",
+          "chapter_number": "Unit 7",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 70,
+              "weightage_percent": 8.57,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Alcohols, Phenols and Ethers",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Alcohols, Phenols and Ethers",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-alcohols-phenols-and-ethers-properties-acidity-reactions",
+              "name": "Properties, Acidity & Reactions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Alcohols, Phenols and Ethers",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-alcohols-phenols-and-ethers-properties-acidity-reactions-classification-nomenclature-preparation-acidity-of-phen",
+                  "name": "Classification, Nomenclature, Preparation, Acidity of Phenols, Lucas/Dehydration/Kolbe/Reimer-Tiemann Reactions, Ethers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-chemistry-haloalkanes-and-haloarenes-c-x-bond-sn1-sn2-haloarene-reactions-nomenclature-sn1-sn2-mechanisms-optical-activity"
+                  ],
+                  "learning_objectives": [
+                    "Compare acidity and nucleophilic substitution/electrophilic reactions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Alcohols, Phenols and Ethers",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-aldehydes-ketones-and-carboxylic-acids",
+          "name": "Aldehydes, Ketones and Carboxylic Acids",
+          "chapter_number": "Unit 8",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 8,
+              "total_exam_marks": 70,
+              "weightage_percent": 11.43,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Aldehydes, Ketones and Carboxylic Acids",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Aldehydes, Ketones and Carboxylic Acids",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-aldehydes-ketones-and-carboxylic-acids-carbonyl-carboxyl-functional-groups",
+              "name": "Carbonyl & Carboxyl Functional Groups",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Aldehydes, Ketones and Carboxylic Acids",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-aldehydes-ketones-and-carboxylic-acids-carbonyl-carboxyl-functional-groups-nomenclature-nucleophilic-addition-al",
+                  "name": "Nomenclature, Nucleophilic Addition, Aldol, Cannizzaro, Oxidation/Reduction, Acidity of Carboxylic Acids & Derivatives",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-chemistry-haloalkanes-and-haloarenes-c-x-bond-sn1-sn2-haloarene-reactions-nomenclature-sn1-sn2-mechanisms-optical-activity"
+                  ],
+                  "learning_objectives": [
+                    "Explain carbonyl reactivity, named reactions, and substituent effects on acidity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Aldehydes, Ketones and Carboxylic Acids",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-amines",
+          "name": "Amines",
+          "chapter_number": "Unit 9",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 70,
+              "weightage_percent": 8.57,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Amines",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Amines",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-amines-amines-diazonium-salts",
+              "name": "Amines & Diazonium Salts",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Amines",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-amines-amines-diazonium-salts-classification-basicity-gabriel-hoffmann-carbylamine-reactions-diazonium-salt-synt",
+                  "name": "Classification, Basicity, Gabriel/Hoffmann/Carbylamine Reactions, Diazonium Salt Synthesis & Coupling Reactions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-chemistry-haloalkanes-and-haloarenes-c-x-bond-sn1-sn2-haloarene-reactions-nomenclature-sn1-sn2-mechanisms-optical-activity"
+                  ],
+                  "learning_objectives": [
+                    "Compare basic strength of amines and apply diazonium salts in synthesis."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Amines",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-biomolecules",
+          "name": "Biomolecules",
+          "chapter_number": "Unit 10",
+          "component_type": "theory",
+          "discipline": "Biochemistry / Organic",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Biomolecules",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Biomolecules",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-biomolecules-carbohydrates-proteins-enzymes-vitamins-nucleic-acids-hormones",
+              "name": "Carbohydrates, Proteins, Enzymes, Vitamins, Nucleic Acids & Hormones",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Biomolecules",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-biomolecules-carbohydrates-proteins-enzymes-vitamins-nucleic-acids-hormones-monosaccharides-disaccharides-polysa",
+                  "name": "Monosaccharides/Disaccharides/Polysaccharides, Amino Acids & Protein Structure, Enzymes, Vitamins, DNA/RNA, Hormones",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify biomolecules and relate structure to biological function."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Biomolecules",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-chemistry-formative-bridge-topics-class-xii-laboratory-syllabus-30-marks",
+          "name": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+          "chapter_number": "Formative-Only Topics & Practicals",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-chemistry-formative-bridge-topics-class-xii-laboratory-syllabus-30-marks-formative-only-topics-p-9",
+              "name": "Formative-Only Topics (p.9)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-formative-bridge-topics-class-xii-laboratory-syllabus-30-marks-formative-only-topics-p-9-surface-chemistry-metal",
+                  "name": "Surface Chemistry, Metallurgy (Isolation of Elements), Polymers, Chemistry in Everyday Life — Formative Only",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Reinforce applied chemistry concepts formatively without year-end Board exam load."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ],
+              "extensions": {
+                "assessment_scope": "formative_only"
+              }
+            },
+            {
+              "id": "cbse-class12-chemistry-formative-bridge-topics-class-xii-laboratory-syllabus-30-marks-practical-syllabus-a-k-investigatory-projects-pp",
+              "name": "Practical Syllabus (A-K & Investigatory Projects, pp.10-12)",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 10,
+                  "section": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-chemistry-formative-bridge-topics-class-xii-laboratory-syllabus-30-marks-practical-syllabus-a-k-investigatory-projects-pp-surface-chemistr",
+                  "name": "Surface Chemistry Sols & Dialysis (A), Chemical Kinetics (B), Thermochemistry (C), Electrochemistry (D), Chromatography (E)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Conduct kinetics, enthalpy, EMF, and Rf experiments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 10,
+                      "section": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-chemistry-formative-bridge-topics-class-xii-laboratory-syllabus-30-marks-practical-syllabus-a-k-investigatory-projects-pp-inorganic-organi",
+                  "name": "Inorganic & Organic Preparations (F, G), Functional Group Tests (H), Foodstuff Tests (I), KMnO4 Redox Titrations (J), Salt Analysis (K), and Investigatory Project",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform redox volumetric titrations, organic tests, and qualitative salt analysis."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 10,
+                      "section": "Formative Bridge Topics & Class XII Laboratory Syllabus (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

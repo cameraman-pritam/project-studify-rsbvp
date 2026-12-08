@@ -1,0 +1,672 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class11-computer-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2026",
+    "examination": "Senior Secondary Stage Annual Examination (Class XI)",
+    "language": "English",
+    "subject_code": "083",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Theory Examination",
+          "component_type": "theory",
+          "marks": 70,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Practical: Lab Test (12), Report File >=20 Python programs (7), Viva (3), Project (8)",
+          "component_type": "practical",
+          "marks": 30
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-computer-science-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-computer-science-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "programming_language": "Python",
+      "ncert_textbooks": [
+        "Computer Science Textbook for Class XI (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class11-computer-science",
+      "name": "Computer Science",
+      "canonical_subject": "Computer Science",
+      "subject_code": "083",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-computer-science-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class11-computer-science-computer-systems-and-organisation",
+          "name": "Computer Systems and Organisation",
+          "chapter_number": "Unit 1",
+          "component_type": "theory",
+          "discipline": "Computer Systems",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 70,
+              "weightage_percent": 14.29,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 1,
+                  "section": "Computer Systems and Organisation",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 1,
+              "section": "Computer Systems and Organisation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-computer-science-computer-systems-and-organisation-computer-organisation-software-os",
+              "name": "Computer Organisation, Software & OS",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 1,
+                  "section": "Computer Systems and Organisation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-computer-systems-and-organisation-computer-organisation-software-os-basic-computer-organisation-cpu-prima",
+                  "name": "Basic Computer Organisation (CPU, Primary/Cache/Secondary Memory, Units bit to PB)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain hardware components and memory hierarchy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 1,
+                      "section": "Computer Systems and Organisation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computer-systems-and-organisation-computer-organisation-software-os-system-application-software-translato",
+                  "name": "System/Application Software, Translators (Assembler, Compiler, Interpreter) & OS Functions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computer-systems-and-organisation-computer-organisation-software-os-basic-computer-organisation-cpu-prima"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish system software, translators, and OS interfaces."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 1,
+                      "section": "Computer Systems and Organisation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-computer-science-computer-systems-and-organisation-boolean-logic-number-systems-encoding",
+              "name": "Boolean Logic, Number Systems & Encoding",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 1,
+                  "section": "Computer Systems and Organisation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-computer-systems-and-organisation-boolean-logic-number-systems-encoding-boolean-gates-not-and-or-nand-nor",
+                  "name": "Boolean Gates (NOT, AND, OR, NAND, NOR, XOR), Truth Tables, De Morgan's Laws & Logic Circuits",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computer-systems-and-organisation-computer-organisation-software-os-basic-computer-organisation-cpu-prima"
+                  ],
+                  "learning_objectives": [
+                    "Verify logic gates and simplify expressions with De Morgan's laws."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 1,
+                      "section": "Computer Systems and Organisation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computer-systems-and-organisation-boolean-logic-number-systems-encoding-number-systems-binary-octal-decim",
+                  "name": "Number Systems (Binary, Octal, Decimal, Hexadecimal) & Encoding Schemes (ASCII, ISCII, UTF-8, UTF-32)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computer-systems-and-organisation-computer-organisation-software-os-basic-computer-organisation-cpu-prima"
+                  ],
+                  "learning_objectives": [
+                    "Convert across number bases and explain character encodings."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 1,
+                      "section": "Computer Systems and Organisation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-computer-science-computational-thinking-and-programming-i",
+          "name": "Computational Thinking and Programming - I",
+          "chapter_number": "Unit 2",
+          "component_type": "theory",
+          "discipline": "Programming (Python)",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 45,
+              "total_exam_marks": 70,
+              "weightage_percent": 64.29,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Computational Thinking and Programming - I",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 2,
+              "section": "Computational Thinking and Programming - I",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-problem-solving-python-fundamentals",
+              "name": "Problem Solving & Python Fundamentals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Computational Thinking and Programming - I",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-problem-solving-python-fundamentals-problem-solving-steps-flowch",
+                  "name": "Problem Solving Steps, Flowcharts, Pseudocode, Decomposition",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Represent algorithms using flowcharts and pseudocode."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-problem-solving-python-fundamentals-python-basics-interactive-sc",
+                  "name": "Python Basics: Interactive/Script Modes, Tokens, Variables (l-value/r-value), Data Types, Operators, Type Conversion, Errors",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-problem-solving-python-fundamentals-problem-solving-steps-flowch"
+                  ],
+                  "learning_objectives": [
+                    "Write Python expressions and handle syntax, logical, and runtime errors."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control",
+              "name": "Flow of Control",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Computational Thinking and Programming - I",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-conditional-statements-if-if-else-if-elif-else",
+                  "name": "Conditional Statements (if, if-else, if-elif-else)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-problem-solving-python-fundamentals-python-basics-interactive-sc"
+                  ],
+                  "learning_objectives": [
+                    "Implement branching logic using indentation and conditions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-iterative-statements-for-range-while-nested-loop",
+                  "name": "Iterative Statements (for, range(), while, nested loops, break, continue)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-conditional-statements-if-if-else-if-elif-else"
+                  ],
+                  "learning_objectives": [
+                    "Write iterative loops for patterns, series summation, and factorials."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-python-strings-lists-tuples-dictionaries-modules",
+              "name": "Python Strings, Lists, Tuples, Dictionaries & Modules",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Computational Thinking and Programming - I",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-python-strings-lists-tuples-dictionaries-modules-strings-operatio",
+                  "name": "Strings: Operations, Slicing, Traversal, and Built-in Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-iterative-statements-for-range-while-nested-loop"
+                  ],
+                  "learning_objectives": [
+                    "Manipulate strings using built-in string methods."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-python-strings-lists-tuples-dictionaries-modules-lists-indexing-s",
+                  "name": "Lists: Indexing, Slicing, Nested Lists, Methods, Linear Search & Frequency Counting",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-iterative-statements-for-range-while-nested-loop"
+                  ],
+                  "learning_objectives": [
+                    "Implement list processing, searching, and statistical calculations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-python-strings-lists-tuples-dictionaries-modules-tuples-immutabil",
+                  "name": "Tuples: Immutability, Indexing, Slicing, Tuple Assignment & Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-iterative-statements-for-range-while-nested-loop"
+                  ],
+                  "learning_objectives": [
+                    "Use tuples and tuple unpacking."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-python-strings-lists-tuples-dictionaries-modules-dictionaries-key",
+                  "name": "Dictionaries: Key-Value Mapping, Mutability, Traversal & Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-iterative-statements-for-range-while-nested-loop"
+                  ],
+                  "learning_objectives": [
+                    "Build frequency maps and structured dictionary records."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-computational-thinking-and-programming-i-python-strings-lists-tuples-dictionaries-modules-python-modules-m",
+                  "name": "Python Modules: math, random, and statistics",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-problem-solving-python-fundamentals-python-basics-interactive-sc"
+                  ],
+                  "learning_objectives": [
+                    "Import and apply standard library functions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Computational Thinking and Programming - I",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-computer-science-society-law-and-ethics",
+          "name": "Society, Law and Ethics",
+          "chapter_number": "Unit 3",
+          "component_type": "theory",
+          "discipline": "Society, Law and Ethics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 15,
+              "total_exam_marks": 70,
+              "weightage_percent": 21.43,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Society, Law and Ethics",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Society, Law and Ethics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-computer-science-society-law-and-ethics-digital-citizenship-ipr-cyber-safety-it-act",
+              "name": "Digital Citizenship, IPR, Cyber Safety & IT Act",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Society, Law and Ethics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-society-law-and-ethics-digital-citizenship-ipr-cyber-safety-it-act-digital-footprints-net-etiquettes-inte",
+                  "name": "Digital Footprints, Net Etiquettes, Intellectual Property Rights & Open Source Licenses (CC, GPL, Apache)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish copyright, patent, trademark, plagiarism, and open-source licensing."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Society, Law and Ethics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-computer-science-society-law-and-ethics-digital-citizenship-ipr-cyber-safety-it-act-cyber-crime-cyber-safety-malware-e-was",
+                  "name": "Cyber Crime, Cyber Safety, Malware, E-Waste Management, IT Act & Accessibility/Gender Inclusion",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify cyber threats, safe browsing, and ethical e-waste disposal."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Society, Law and Ethics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-computer-science-python-programming-lab-report-file-20-programs-project-viva-30-marks",
+          "name": "Python Programming Lab, Report File (20+ Programs), Project & Viva (30 Marks)",
+          "chapter_number": "Practical",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Python Programming Lab, Report File (20+ Programs), Project & Viva (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-computer-science-python-programming-lab-report-file-20-programs-project-viva-30-marks-lab-test-12-report-file-7-viva-3-pro",
+              "name": "Lab Test (12), Report File (7), Viva (3) & Project (8)",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 4,
+                  "section": "Python Programming Lab, Report File (20+ Programs), Project & Viva (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-computer-science-python-programming-lab-report-file-20-programs-project-viva-30-marks-lab-test-12-report-file-7-viva-3-pro-minimum-20-pytho",
+                  "name": "Minimum 20 Python Practical Programs (Series, Primes, Palindromes, Patterns, Strings, Lists, Tuples, Dictionaries) & Project",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class11-computer-science-computational-thinking-and-programming-i-flow-of-control-iterative-statements-for-range-while-nested-loop"
+                  ],
+                  "learning_objectives": [
+                    "Design, code, document, and demonstrate Python programs and a comprehensive class project."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Python Programming Lab, Report File (20+ Programs), Project & Viva (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "programming_language": "Python"
+      }
+    }
+  ]
+}

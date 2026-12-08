@@ -1,0 +1,1517 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class10-social-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ICSE 2027",
+    "publication_year": "2025",
+    "examination": "ICSE (Indian Certificate of Secondary Education)",
+    "language": "English",
+    "subject_code": "50",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 200,
+    "theory_marks": 160,
+    "practical_marks": 0,
+    "internal_assessment_marks": 40,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "H.C.G. Paper 1: History & Civics (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 project IA."
+        },
+        {
+          "name": "H.C.G. Paper 2: Geography (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 project IA."
+        }
+      ],
+      "passing_criteria": "ICSE Group I Compulsory subject (H.C.G.); average of Paper 1 & Paper 2 reported on certificate.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "icse-2027-history-civics",
+        "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2027-history-civics.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "icse-2027-geography",
+        "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2027-geography.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "ICSE Social Science is conducted as H.C.G. (50): Paper 1 History & Civics and Paper 2 Geography (each 100 marks, averaged out of 100).",
+    "extensions": {
+      "cisce_stage": "ICSE (Classes IX-X)",
+      "cisce_group": "Group I (Compulsory)",
+      "split_paper": "H.C.G. Paper 1 (History & Civics) & Paper 2 (Geography)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class10-history-civics",
+      "name": "H.C.G. Paper 1: History & Civics",
+      "canonical_subject": "Social Science",
+      "subject_code": "50-P1",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2027-history-civics",
+          "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+          "page": 6,
+          "section": "H.C.G. Paper 1: History & Civics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class10-history-civics-the-union-legislature",
+          "name": "The Union Legislature",
+          "chapter_number": "Civics 1",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 6,
+              "section": "The Union Legislature",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-the-union-legislature-parliament-lok-sabha-rajya-sabha",
+              "name": "Parliament: Lok Sabha & Rajya Sabha",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 6,
+                  "section": "The Union Legislature",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-union-legislature-parliament-lok-sabha-rajya-sabha-federal-setup-lok-sabha-rajya-sabha-composition-pro",
+                  "name": "Federal Setup, Lok Sabha & Rajya Sabha Composition, Procedures, Speaker & Bills",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze Parliamentary powers and exclusive house powers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Union Legislature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-history-civics-the-union-executive",
+          "name": "The Union Executive",
+          "chapter_number": "Civics 2",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 6,
+              "section": "The Union Executive",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-the-union-executive-president-vice-president-prime-minister-cabinet",
+              "name": "President, Vice-President, Prime Minister & Cabinet",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 6,
+                  "section": "The Union Executive",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-union-executive-president-vice-president-prime-minister-cabinet-president-s-election-impeachment-emerg",
+                  "name": "President's Election, Impeachment & Emergency Powers; Vice-President",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-union-legislature-parliament-lok-sabha-rajya-sabha-federal-setup-lok-sabha-rajya-sabha-composition-pro"
+                  ],
+                  "learning_objectives": [
+                    "Analyze Electoral College and national/financial/state emergencies"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Union Executive",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-the-union-executive-president-vice-president-prime-minister-cabinet-prime-minister-council-of-ministers-vs",
+                  "name": "Prime Minister, Council of Ministers vs Cabinet & Collective Responsibility",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-union-legislature-parliament-lok-sabha-rajya-sabha-federal-setup-lok-sabha-rajya-sabha-composition-pro"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish Cabinet from Council of Ministers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Union Executive",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-history-civics-the-judiciary",
+          "name": "The Judiciary",
+          "chapter_number": "Civics 3",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 6,
+              "section": "The Judiciary",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-the-judiciary-supreme-court-high-courts-subordinate-courts",
+              "name": "Supreme Court, High Courts & Subordinate Courts",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 6,
+                  "section": "The Judiciary",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-judiciary-supreme-court-high-courts-subordinate-courts-supreme-court-high-courts-jurisdiction-judicial",
+                  "name": "Supreme Court & High Courts: Jurisdiction, Judicial Review, Court of Record & Writs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-union-legislature-parliament-lok-sabha-rajya-sabha-federal-setup-lok-sabha-rajya-sabha-composition-pro"
+                  ],
+                  "learning_objectives": [
+                    "Explain independence of judiciary"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Judiciary",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-the-judiciary-supreme-court-high-courts-subordinate-courts-subordinate-courts-civil-vs-sessions-lok-adalat",
+                  "name": "Subordinate Courts (Civil vs Sessions) & Lok Adalats",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-judiciary-supreme-court-high-courts-subordinate-courts-supreme-court-high-courts-jurisdiction-judicial"
+                  ],
+                  "learning_objectives": [
+                    "State advantages of Lok Adalats"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Judiciary",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917",
+          "name": "The Indian National Movement (1857 - 1917)",
+          "chapter_number": "History 1",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 6,
+              "section": "The Indian National Movement (1857 - 1917)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation",
+              "name": "1857 Uprising, Rise of Nationalism & INC Formation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 6,
+                  "section": "The Indian National Movement (1857 - 1917)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe",
+                  "name": "First War of Independence (1857) Causes & Queen Victoria's Proclamation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine administrative and army changes"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Indian National Movement (1857 - 1917)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-growth-of-nationali",
+                  "name": "Growth of Nationalism, Socio-Religious Reformers, Press & INC Foundation (1885)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe"
+                  ],
+                  "learning_objectives": [
+                    "Study contributions of Roy, Phule, Dayananda, Vivekananda"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Indian National Movement (1857 - 1917)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917-early-assertive-nationalists-partition-of-bengal-lucknow-pact",
+              "name": "Early & Assertive Nationalists, Partition of Bengal & Lucknow Pact",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "The Indian National Movement (1857 - 1917)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917-early-assertive-nationalists-partition-of-bengal-lucknow-pact-early-nationalis",
+                  "name": "Early Nationalists (Naoroji, Banerjee, Gokhale) vs Assertive Nationalists (Lal-Bal-Pal)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe"
+                  ],
+                  "learning_objectives": [
+                    "Analyze Partition of Bengal & Surat Split 1907"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "The Indian National Movement (1857 - 1917)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-the-indian-national-movement-1857-1917-early-assertive-nationalists-partition-of-bengal-lucknow-pact-formation-of-mus",
+                  "name": "Formation of Muslim League (1906) & Lucknow Pact (1916)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe"
+                  ],
+                  "learning_objectives": [
+                    "Explain significance of Congress-League unity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "The Indian National Movement (1857 - 1917)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-history-civics-mass-phase-of-the-national-movement-1915-1947",
+          "name": "Mass Phase of the National Movement (1915 - 1947)",
+          "chapter_number": "History 2",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 7,
+              "section": "Mass Phase of the National Movement (1915 - 1947)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-mass-phase-of-the-national-movement-1915-1947-gandhian-movements-subhas-chandra-bose",
+              "name": "Gandhian Movements & Subhas Chandra Bose",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "Mass Phase of the National Movement (1915 - 1947)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-mass-phase-of-the-national-movement-1915-1947-gandhian-movements-subhas-chandra-bose-non-cooperation-civil",
+                  "name": "Non-Cooperation, Civil Disobedience (Dandi March, Gandhi-Irwin) & Quit India Movement",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe"
+                  ],
+                  "learning_objectives": [
+                    "Examine Rowlatt Act, Jallianwala Bagh, Chauri Chaura, Cripps Mission"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "Mass Phase of the National Movement (1915 - 1947)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-mass-phase-of-the-national-movement-1915-1947-gandhian-movements-subhas-chandra-bose-forward-bloc-indian-n",
+                  "name": "Forward Bloc & Indian National Army (Subhas Chandra Bose)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe"
+                  ],
+                  "learning_objectives": [
+                    "Identify objectives and contributions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "Mass Phase of the National Movement (1915 - 1947)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-history-civics-mass-phase-of-the-national-movement-1915-1947-independence-and-partition-of-india",
+              "name": "Independence and Partition of India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "Mass Phase of the National Movement (1915 - 1947)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-mass-phase-of-the-national-movement-1915-1947-independence-and-partition-of-india-cabinet-mission-plan-mou",
+                  "name": "Cabinet Mission Plan, Mountbatten Plan & Indian Independence Act (1947)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-indian-national-movement-1857-1917-1857-uprising-rise-of-nationalism-inc-formation-first-war-of-indepe"
+                  ],
+                  "learning_objectives": [
+                    "Summarize main clauses"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "Mass Phase of the National Movement (1915 - 1947)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-history-civics-the-contemporary-world",
+          "name": "The Contemporary World",
+          "chapter_number": "History 3",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 7,
+              "section": "The Contemporary World",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-the-contemporary-world-world-wars-rise-of-dictatorships",
+              "name": "World Wars & Rise of Dictatorships",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "The Contemporary World",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-contemporary-world-world-wars-rise-of-dictatorships-first-world-war-causes-treaty-of-versailles-league",
+                  "name": "First World War: Causes, Treaty of Versailles & League of Nations",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze European alliances and Sarajevo crisis"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "The Contemporary World",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-the-contemporary-world-world-wars-rise-of-dictatorships-rise-of-fascism-italy-and-nazism-germany-second-wo",
+                  "name": "Rise of Fascism (Italy) and Nazism (Germany) & Second World War + Cold War",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-history-civics-the-contemporary-world-world-wars-rise-of-dictatorships-first-world-war-causes-treaty-of-versailles-league"
+                  ],
+                  "learning_objectives": [
+                    "Connect appeasement, Poland invasion, Pearl Harbour, Hiroshima, NATO/Warsaw"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "The Contemporary World",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-history-civics-the-contemporary-world-united-nations-non-aligned-movement",
+              "name": "United Nations & Non-Aligned Movement",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "The Contemporary World",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-the-contemporary-world-united-nations-non-aligned-movement-un-objectives-general-assembly-security-council",
+                  "name": "UN Objectives, General Assembly, Security Council, ICJ, UNICEF/WHO/UNESCO & Human Rights",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand composition and functions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "The Contemporary World",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-history-civics-the-contemporary-world-united-nations-non-aligned-movement-non-aligned-movement-nam-panchsheel",
+                  "name": "Non-Aligned Movement (NAM) & Panchsheel",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify NAM architects and Nehru's role"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 7,
+                      "section": "The Contemporary World",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-history-civics-internal-assessment-history-civics-project",
+          "name": "Internal Assessment (History & Civics Project)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "Internal Assessment (History & Civics Project)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2027-history-civics",
+              "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+              "page": 7,
+              "section": "Internal Assessment (History & Civics Project)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-history-civics-internal-assessment-history-civics-project-one-project-assignment",
+              "name": "One Project/Assignment",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-history-civics",
+                  "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                  "page": 7,
+                  "section": "Internal Assessment (History & Civics Project)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-history-civics-internal-assessment-history-civics-project-one-project-assignment-syllabus-aligned-research-project-20-mar",
+                  "name": "Syllabus-Aligned Research Project (20 Marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Assessed independently by Subject Teacher (10) & External Examiner (10)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-history-civics",
+                      "document_title": "ICSE 2027 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf",
+                      "page": 8,
+                      "section": "Internal Assessment (History & Civics Project)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "H.C.G. Paper 1: History & Civics",
+        "cisce_group": "Group I (Compulsory)"
+      }
+    },
+    {
+      "id": "cisce-class10-geography",
+      "name": "H.C.G. Paper 2: Geography",
+      "canonical_subject": "Social Science",
+      "subject_code": "50-P2",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2027-geography",
+          "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+          "page": 8,
+          "section": "H.C.G. Paper 2: Geography",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class10-geography-interpretation-of-topographical-maps",
+          "name": "Interpretation of Topographical Maps",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 8,
+              "section": "Interpretation of Topographical Maps",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-interpretation-of-topographical-maps-grid-reference-contours-scale-drainage-settlements",
+              "name": "Grid Reference, Contours, Scale & Drainage/Settlements",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 8,
+                  "section": "Interpretation of Topographical Maps",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-interpretation-of-topographical-maps-grid-reference-contours-scale-drainage-settlements-4-6-figure-grid-referen",
+                  "name": "4/6-Figure Grid References, Contours, Scale (RF/Statement/Linear) & Toposheet Features",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Calculate direct distances and full-grid areas"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 8,
+                      "section": "Interpretation of Topographical Maps",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-map-of-india",
+          "name": "Map of India",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 8,
+              "section": "Map of India",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-map-of-india-outline-map-of-india-marking-identification",
+              "name": "Outline Map of India Marking & Identification",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 8,
+                  "section": "Map of India",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-map-of-india-outline-map-of-india-marking-identification-mountains-plateaus-plains-rivers-water-bodies-monsoons",
+                  "name": "Mountains/Plateaus/Plains, Rivers, Water Bodies, Monsoons, Minerals, Soils, Cities & Population",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cisce-class10-geography-interpretation-of-topographical-maps-grid-reference-contours-scale-drainage-settlements-4-6-figure-grid-referen"
+                  ],
+                  "learning_objectives": [
+                    "Mark 6 and identify 4 map features accurately"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 8,
+                      "section": "Map of India",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-climate",
+          "name": "Climate",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Climate",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-climate-climate-of-india-monsoon-mechanism",
+              "name": "Climate of India & Monsoon Mechanism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Climate",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-climate-climate-of-india-monsoon-mechanism-temperature-rainfall-factors-himalayas-jet-streams-el-nino-four-indi",
+                  "name": "Temperature/Rainfall Factors (Himalayas, Jet Streams, El Nino) & Four Indian Seasons",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret Indian climate data tables"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Climate",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-soil-resources",
+          "name": "Soil Resources",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Soil Resources",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-soil-resources-indian-soils-erosion-conservation",
+              "name": "Indian Soils, Erosion & Conservation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Soil Resources",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-soil-resources-indian-soils-erosion-conservation-alluvial-black-red-laterite-soils-erosion-causes-conservation",
+                  "name": "Alluvial, Black, Red & Laterite Soils; Erosion Causes & Conservation Methods",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Correlate soil composition with crops"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Soil Resources",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-natural-vegetation",
+          "name": "Natural Vegetation",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Natural Vegetation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-natural-vegetation-forest-types-conservation",
+              "name": "Forest Types & Conservation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Natural Vegetation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-natural-vegetation-forest-types-conservation-tropical-evergreen-deciduous-desert-littoral-mountain-forests-agro",
+                  "name": "Tropical Evergreen, Deciduous, Desert, Littoral & Mountain Forests; Agroforestry",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-geography-climate-climate-of-india-monsoon-mechanism-temperature-rainfall-factors-himalayas-jet-streams-el-nino-four-indi"
+                  ],
+                  "learning_objectives": [
+                    "Explain Van Mahotsav and social forestry"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Natural Vegetation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-water-resources",
+          "name": "Water Resources",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Water Resources",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-water-resources-rainwater-harvesting-irrigation-methods",
+              "name": "Rainwater Harvesting & Irrigation Methods",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Water Resources",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-water-resources-rainwater-harvesting-irrigation-methods-surface-ground-water-conservation-wells-tube-wells-tank",
+                  "name": "Surface/Ground Water Conservation, Wells, Tube Wells, Tanks, Canal, Drip & Sprinkler Irrigation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare traditional and modern irrigation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Water Resources",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-mineral-and-energy-resources",
+          "name": "Mineral and Energy Resources",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Mineral and Energy Resources",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-mineral-and-energy-resources-minerals-conventional-non-conventional-energy",
+              "name": "Minerals, Conventional & Non-Conventional Energy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Mineral and Energy Resources",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-mineral-and-energy-resources-minerals-conventional-non-conventional-energy-iron-ore-mn-cu-bauxite-coal-petroleu",
+                  "name": "Iron Ore, Mn, Cu, Bauxite; Coal, Petroleum, Natural Gas; Bhakra Nangal & Hirakud Hydel Projects",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Include Solar, Wind, Tidal, Geothermal, Nuclear & Biogas"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Mineral and Energy Resources",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-agriculture",
+          "name": "Agriculture",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Agriculture",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-agriculture-farming-types-seasons-major-crops",
+              "name": "Farming Types, Seasons & Major Crops",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Agriculture",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-agriculture-farming-types-seasons-major-crops-green-revolution-subsistence-commercial-farming-kharif-rabi-zayad",
+                  "name": "Green Revolution, Subsistence/Commercial Farming & Kharif/Rabi/Zayad Crops",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-geography-climate-climate-of-india-monsoon-mechanism-temperature-rainfall-factors-himalayas-jet-streams-el-nino-four-indi"
+                  ],
+                  "learning_objectives": [
+                    "Study rice, wheat, millets, pulses, sugarcane, oilseeds, cotton, jute, tea"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Agriculture",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-manufacturing-industries",
+          "name": "Manufacturing Industries",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Manufacturing Industries",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-manufacturing-industries-agro-based-mineral-based-industries",
+              "name": "Agro-Based & Mineral-Based Industries",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 9,
+                  "section": "Manufacturing Industries",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-manufacturing-industries-agro-based-mineral-based-industries-sugar-cotton-silk-textiles-iron-steel-tata-steel-r",
+                  "name": "Sugar, Cotton/Silk Textiles; Iron-Steel (Tata Steel, Rourkela, Visakhapatnam), Petrochemicals & Electronics",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify public/private and scale"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 9,
+                      "section": "Manufacturing Industries",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-transport",
+          "name": "Transport",
+          "chapter_number": "10",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 9,
+              "section": "Transport",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-transport-roadways-railways-airways-waterways",
+              "name": "Roadways, Railways, Airways & Waterways",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 10,
+                  "section": "Transport",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-transport-roadways-railways-airways-waterways-expressways-golden-quadrilateral-nsew-corridor-rail-air-inland-co",
+                  "name": "Expressways, Golden Quadrilateral, NSEW Corridor, Rail, Air & Inland/Coastal Waterways",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare advantages and disadvantages"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 10,
+                      "section": "Transport",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-waste-management",
+          "name": "Waste Management",
+          "chapter_number": "11",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 10,
+              "section": "Waste Management",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-waste-management-impact-disposal-three-rs",
+              "name": "Impact, Disposal & Three Rs",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 10,
+                  "section": "Waste Management",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-waste-management-impact-disposal-three-rs-global-warming-acid-rain-eutrophication-biomagnification-safe-disposa",
+                  "name": "Global Warming, Acid Rain, Eutrophication, Biomagnification & Safe Disposal (Segregation/Dumping/Composting)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply Reduce, Reuse, Recycle strategies"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 10,
+                      "section": "Waste Management",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-geography-internal-assessment-geography-project-report",
+          "name": "Internal Assessment (Geography Project Report)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 10,
+                  "section": "Internal Assessment (Geography Project Report)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2027-geography",
+              "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+              "page": 10,
+              "section": "Internal Assessment (Geography Project Report)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-geography-internal-assessment-geography-project-report-local-regional-geography-field-project",
+              "name": "Local/Regional Geography Field Project",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-geography",
+                  "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                  "page": 10,
+                  "section": "Internal Assessment (Geography Project Report)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-geography-internal-assessment-geography-project-report-local-regional-geography-field-project-project-report-on-land-use",
+                  "name": "Project Report on Land Use, Market Survey, Wildlife, Tourism, Transport or Waste Treatment (20 Marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Assessed independently by Subject Teacher (10) & External Examiner (10)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-geography",
+                      "document_title": "ICSE 2027 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf",
+                      "page": 10,
+                      "section": "Internal Assessment (Geography Project Report)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "H.C.G. Paper 2: Geography",
+        "cisce_group": "Group I (Compulsory)"
+      }
+    }
+  ]
+}

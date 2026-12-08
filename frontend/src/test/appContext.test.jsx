@@ -1,74 +1,112 @@
 import React from "react"
-import { describe, it, expect } from "vitest"
-import { render, screen, act } from "@testing-library/react"
+import { describe, it, expect, vi, beforeEach } from "vitest"
+import { render, screen, waitFor } from "@testing-library/react"
 import { AppProvider, useApp } from "@/context/AppContext"
 
 function TestConsumer() {
-  const { profile, timeline, markTaskToggle, simulateMissedDay } = useApp()
-  const firstDay = timeline.timelineDays[0]
-  const firstTask = firstDay.tasks[0]
-
+  const { profile, backendStatus, schedule, isLoading } = useApp()
   return (
     <div>
+      <span data-testid="loading">{isLoading ? "yes" : "no"}</span>
+      <span data-testid="connected">{backendStatus.connected ? "yes" : "no"}</span>
       <span data-testid="student-name">{profile.name}</span>
-      <span data-testid="target-exam">{profile.targetExam}</span>
-      <span data-testid="task-status">
-        {firstTask ? (firstTask.completed ? "done" : "pending") : "no-tasks"}
-      </span>
-      <button
-        data-testid="toggle-task-btn"
-        onClick={() => firstTask && markTaskToggle(firstDay.dayNumber, firstTask.id)}
-      >
-        Toggle
-      </button>
-      <button
-        data-testid="simulate-missed-btn"
-        onClick={() => simulateMissedDay(1)}
-      >
-        Miss Day
-      </button>
-      <span data-testid="calibration-version">{timeline.calibrationVersion || 1}</span>
+      <span data-testid="schedule-version">{schedule?.version ?? "none"}</span>
     </div>
   )
 }
 
-describe("AppContext State Machine", () => {
-  it("provides student profile and allows task completion toggle", async () => {
-    render(
-      <AppProvider>
-        <TestConsumer />
-      </AppProvider>
-    )
-
-    expect(screen.getByTestId("student-name")).toHaveTextContent("Aarav Sharma")
-    expect(screen.getByTestId("target-exam")).toHaveTextContent("jee")
-
-    const toggleBtn = screen.getByTestId("toggle-task-btn")
-    const initialStatus = screen.getByTestId("task-status").textContent
-
-    act(() => {
-      toggleBtn.click()
-    })
-
-    const newStatus = screen.getByTestId("task-status").textContent
-    expect(newStatus).not.toBe(initialStatus)
+describe("AppContext Backend Integration", () => {
+  beforeEach(() => {
+    vi.restoreAllMocks()
   })
 
-  it("increments calibration version on simulate missed day", () => {
+  it("loads profile and schedule from mocked Crow backend", async () => {
+    globalThis.fetch = vi.fn((url) => {
+      const u = String(url)
+      if (u.endsWith("/health")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({
+            status: "healthy",
+            server_ready: true,
+            ann_ready: true,
+            scheduling_engine_ready: true,
+            database_ready: true,
+            syllabi_loaded: 64,
+          }),
+        })
+      }
+      if (u.endsWith("/answers/status")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ ready: true, model_version: "studify-asag-ann-v2.0" }),
+        })
+      }
+      if (u.endsWith("/syllabi")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ syllabi: [{ id: "jee", name: "JEE", concept_count: 10 }] }),
+        })
+      }
+      if (u.includes("/knowledge-state")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ concepts: [] }),
+        })
+      }
+      if (u.includes("/progress")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ overall_mastery: 0.5, subjects: [] }),
+        })
+      }
+      if (u.includes("/schedules/history")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ versions: [] }),
+        })
+      }
+      if (u.includes("/schedules/current")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({
+            schedule_id: "sched-1",
+            version: 3,
+            days: [],
+            feasibility: { is_feasible: true, feasibility_ratio: 1, shortfall_hours: 0 },
+          }),
+        })
+      }
+      return Promise.resolve({
+        ok: true,
+        headers: new Headers({ "content-type": "application/json" }),
+        json: async () => ({
+          student_id: "student-default",
+          name: "Aarav Sharma",
+          target_syllabus_id: "jee",
+          availability: { planning_days: 30, default_daily_hours: 6 },
+        }),
+      })
+    })
+
     render(
       <AppProvider>
         <TestConsumer />
       </AppProvider>
     )
 
-    const initialVersion = Number(screen.getByTestId("calibration-version").textContent)
-    const missBtn = screen.getByTestId("simulate-missed-btn")
-
-    act(() => {
-      missBtn.click()
+    await waitFor(() => {
+      expect(screen.getByTestId("loading")).toHaveTextContent("no")
     })
-
-    const newVersion = Number(screen.getByTestId("calibration-version").textContent)
-    expect(newVersion).toBeGreaterThan(initialVersion)
+    expect(screen.getByTestId("connected")).toHaveTextContent("yes")
+    expect(screen.getByTestId("student-name")).toHaveTextContent("Aarav Sharma")
+    expect(screen.getByTestId("schedule-version")).toHaveTextContent("3")
   })
 })

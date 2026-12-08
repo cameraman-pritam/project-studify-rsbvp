@@ -1,0 +1,808 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class11-mathematics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2028 (Class XI Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "860",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": 0,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I: Theory (3 hours)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "Sum of unit marks equals 80."
+        },
+        {
+          "name": "Paper II: Project Work (Two Projects)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "Evaluated by Teacher and Visiting Examiner (in Class XII)."
+        }
+      ],
+      "passing_criteria": "ISC elective Mathematics (860); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2028-mathematics",
+        "document_title": "ISC 2028 Mathematics (860) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2028-mathematics.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class11-mathematics",
+      "name": "Mathematics (860)",
+      "canonical_subject": "Mathematics",
+      "subject_code": "860",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2028-mathematics",
+          "document_title": "ISC 2028 Mathematics (860) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+          "page": 4,
+          "section": "Mathematics (860)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class11-mathematics-sets-and-functions",
+          "name": "Sets and Functions",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 18,
+              "total_exam_marks": 80,
+              "weightage_percent": 22.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 5,
+                  "section": "Sets and Functions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-mathematics",
+              "document_title": "ISC 2028 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+              "page": 5,
+              "section": "Sets and Functions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-mathematics-sets-and-functions-sets-relations-functions",
+              "name": "Sets, Relations & Functions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 5,
+                  "section": "Sets and Functions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-sets-and-functions-sets-relations-functions-sets-subsets-power-set-intervals-venn-diagrams-complements",
+                  "name": "Sets, Subsets, Power Set, Intervals, Venn Diagrams & Complements",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply De Morgan's and complement laws"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 5,
+                      "section": "Sets and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-sets-and-functions-sets-relations-functions-cartesian-product-relations-functions-standard-graphs",
+                  "name": "Cartesian Product, Relations, Functions & Standard Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-sets-and-functions-sets-relations-functions-sets-subsets-power-set-intervals-venn-diagrams-complements"
+                  ],
+                  "learning_objectives": [
+                    "Identify domain/range of modulus, signum, greatest integer, exp, log functions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 5,
+                      "section": "Sets and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-mathematics-sets-and-functions-trigonometric-functions",
+              "name": "Trigonometric Functions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 5,
+                  "section": "Sets and Functions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-sets-and-functions-trigonometric-functions-radians-s-r-theta-unit-circle-domain-range-graphs-compound-multipl",
+                  "name": "Radians (S=r*theta), Unit Circle, Domain/Range, Graphs & Compound/Multiple/Transformation Identities",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-sets-and-functions-sets-relations-functions-sets-subsets-power-set-intervals-venn-diagrams-complements"
+                  ],
+                  "learning_objectives": [
+                    "Apply sin(x+-y), cos(x+-y), sin2x/3x, sum-to-product formulae"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 5,
+                      "section": "Sets and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 26,
+              "total_exam_marks": 80,
+              "weightage_percent": 32.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 6,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-mathematics",
+              "document_title": "ISC 2028 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+              "page": 6,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-mathematics-algebra-complex-numbers-quadratic-equations",
+              "name": "Complex Numbers & Quadratic Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 6,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-algebra-complex-numbers-quadratic-equations-complex-numbers-argand-plane-modulus-argument-square-root-cube-ro",
+                  "name": "Complex Numbers: Argand Plane, Modulus, Argument, Square Root & Cube Roots of Unity",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform complex arithmetic and polar form"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 6,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-algebra-complex-numbers-quadratic-equations-quadratic-equations-nature-of-roots-common-roots-graphs-method-of",
+                  "name": "Quadratic Equations, Nature of Roots, Common Roots, Graphs & Method-of-Intervals Inequalities",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-algebra-complex-numbers-quadratic-equations-complex-numbers-argand-plane-modulus-argument-square-root-cube-ro"
+                  ],
+                  "learning_objectives": [
+                    "Solve rational quadratic inequalities"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 6,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-mathematics-algebra-permutations-combinations-binomial-theorem-sequences",
+              "name": "Permutations, Combinations, Binomial Theorem & Sequences",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 7,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-algebra-permutations-combinations-binomial-theorem-sequences-permutations-restricted-repeated-circular-combin",
+                  "name": "Permutations (Restricted, Repeated, Circular) & Combinations (nPr, nCr)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve counting problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 7,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-algebra-permutations-combinations-binomial-theorem-sequences-binomial-theorem-for-positive-integral-index-pas",
+                  "name": "Binomial Theorem for Positive Integral Index, Pascal's Triangle & General/Middle Term",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-algebra-permutations-combinations-binomial-theorem-sequences-permutations-restricted-repeated-circular-combin"
+                  ],
+                  "learning_objectives": [
+                    "Compute general binomial coefficients"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 7,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-algebra-permutations-combinations-binomial-theorem-sequences-arithmetic-geometric-progressions-am-gm-relation",
+                  "name": "Arithmetic & Geometric Progressions, AM-GM Relation & Special Sums (sum n, n^2, n^3)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-algebra-complex-numbers-quadratic-equations-complex-numbers-argand-plane-modulus-argument-square-root-cube-ro"
+                  ],
+                  "learning_objectives": [
+                    "Sum infinite GP (|r|<1) and difference method"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 7,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-mathematics-coordinate-geometry",
+          "name": "Coordinate Geometry",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 8,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-mathematics",
+              "document_title": "ISC 2028 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+              "page": 8,
+              "section": "Coordinate Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-mathematics-coordinate-geometry-straight-lines-circles",
+              "name": "Straight Lines & Circles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 8,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-coordinate-geometry-straight-lines-circles-shifting-origin-line-forms-distance-point-line-angle-bisectors-fam",
+                  "name": "Shifting Origin, Line Forms, Distance Point-Line, Angle Bisectors & Family of Lines",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve locus problems and orthocentre/incentre"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-coordinate-geometry-straight-lines-circles-circles-standard-diameter-general-parametric-forms-axis-intercepts",
+                  "name": "Circles: Standard, Diameter, General, Parametric Forms & Axis Intercepts",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-coordinate-geometry-straight-lines-circles-shifting-origin-line-forms-distance-point-line-angle-bisectors-fam"
+                  ],
+                  "learning_objectives": [
+                    "Find circle equations and relative positions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-mathematics-coordinate-geometry-conic-sections-intro-to-3d-geometry",
+              "name": "Conic Sections & Intro to 3D Geometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 9,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-coordinate-geometry-conic-sections-intro-to-3d-geometry-parabola-ellipse-hyperbola-standard-equations-foci-di",
+                  "name": "Parabola, Ellipse & Hyperbola (Standard Equations, Foci, Directrix, Latus Rectum, Eccentricity)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-coordinate-geometry-straight-lines-circles-shifting-origin-line-forms-distance-point-line-angle-bisectors-fam"
+                  ],
+                  "learning_objectives": [
+                    "Use focal properties SP=ePL and SP+-S'P=2a"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-coordinate-geometry-conic-sections-intro-to-3d-geometry-3d-coordinates-distance-formula-section-formula-in-sp",
+                  "name": "3D Coordinates, Distance Formula & Section Formula in Space",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-coordinate-geometry-straight-lines-circles-shifting-origin-line-forms-distance-point-line-angle-bisectors-fam"
+                  ],
+                  "learning_objectives": [
+                    "Extend 2D formulas to R^3"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-mathematics-calculus",
+          "name": "Calculus",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 8,
+              "total_exam_marks": 80,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 10,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-mathematics",
+              "document_title": "ISC 2028 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+              "page": 10,
+              "section": "Calculus",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-mathematics-calculus-limits-and-derivatives",
+              "name": "Limits and Derivatives",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 10,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-calculus-limits-and-derivatives-existence-of-limits-lhl-rhl-standard-algebraic-trig-exp-log-limits-indetermin",
+                  "name": "Existence of Limits (LHL/RHL), Standard Algebraic/Trig/Exp/Log Limits & Indeterminate Forms",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate limits rigorously"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-calculus-limits-and-derivatives-derivative-from-first-principles-sum-product-quotient-rules-algebraic-trig-de",
+                  "name": "Derivative from First Principles, Sum/Product/Quotient Rules & Algebraic/Trig Derivatives",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-calculus-limits-and-derivatives-existence-of-limits-lhl-rhl-standard-algebraic-trig-exp-log-limits-indetermin"
+                  ],
+                  "learning_objectives": [
+                    "Relate derivative to tangent slope"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-mathematics-statistics-and-probability",
+          "name": "Statistics and Probability",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 8,
+              "total_exam_marks": 80,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 11,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-mathematics",
+              "document_title": "ISC 2028 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+              "page": 11,
+              "section": "Statistics and Probability",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-mathematics-statistics-and-probability-dispersion-axiomatic-probability",
+              "name": "Dispersion & Axiomatic Probability",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 11,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-statistics-and-probability-dispersion-axiomatic-probability-mean-deviation-variance-standard-deviation-direct",
+                  "name": "Mean Deviation, Variance, Standard Deviation (Direct/Shortcut/Step-Deviation) & Combined Mean/SD",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Quantify statistical dispersion"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 11,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-mathematics-statistics-and-probability-dispersion-axiomatic-probability-random-experiments-sample-space-axiomatic-probabi",
+                  "name": "Random Experiments, Sample Space, Axiomatic Probability & Addition Theorem",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-mathematics-algebra-permutations-combinations-binomial-theorem-sequences-permutations-restricted-repeated-circular-combin"
+                  ],
+                  "learning_objectives": [
+                    "Analyze mutually exclusive and exhaustive events"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 11,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-mathematics-paper-ii-project-work-two-projects",
+          "name": "Paper II: Project Work (Two Projects)",
+          "chapter_number": "II",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 11,
+                  "section": "Paper II: Project Work (Two Projects)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-mathematics",
+              "document_title": "ISC 2028 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+              "page": 11,
+              "section": "Paper II: Project Work (Two Projects)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-mathematics-paper-ii-project-work-two-projects-two-mathematical-projects-10-marks-each",
+              "name": "Two Mathematical Projects (10 Marks Each)",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-mathematics",
+                  "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                  "page": 11,
+                  "section": "Paper II: Project Work (Two Projects)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-mathematics-paper-ii-project-work-two-projects-two-mathematical-projects-10-marks-each-set-venn-trig-graphs-argand-plane",
+                  "name": "Set/Venn, Trig Graphs, Argand Plane, Quadratic Max/Min, Pascal Triangle, Conics & Probability Trees",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Format 1m + Content 4m + Findings 2m + Viva 3m per project"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-mathematics",
+                      "document_title": "ISC 2028 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/17.-Mathematics.pdf",
+                      "page": 11,
+                      "section": "Paper II: Project Work (Two Projects)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

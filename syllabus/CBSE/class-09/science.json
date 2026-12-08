@@ -1,0 +1,1061 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class09-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2026",
+    "examination": "Secondary Stage Phase I Annual Examination (Class IX)",
+    "language": "English",
+    "subject_code": "086",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Annual Written Theory Examination",
+          "component_type": "theory",
+          "marks": 80,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Multiple Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Portfolio",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Subject Enrichment (Practical Work)",
+          "component_type": "practical",
+          "marks": 5
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class09-science-2026-27",
+        "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+        "local_path": "syllabus/sources/CBSE/class-09-science-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CBSE also offers an optional 'Science at Advanced Level (Class IX, 2026-27)' (ScienceAd_SecP1_2026-27.pdf) alongside this common syllabus.",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "optional_advanced_track_available": true,
+      "optional_advanced_source": "syllabus/sources/CBSE/class-09-science-adv-2026-27.pdf"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class09-science",
+      "name": "Science",
+      "canonical_subject": "Science",
+      "subject_code": "086",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class09-science-2026-27",
+          "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class09-science-world-of-living",
+          "name": "World of Living",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 27,
+              "total_exam_marks": 80,
+              "weightage_percent": 33.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 4,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 50,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 4,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+              "page": 4,
+              "section": "World of Living",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-science-world-of-living-cell-12-periods",
+              "name": "Cell (12 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 4,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells",
+                  "name": "Discovery of Cell, Plant/Animal, Prokaryotic/Eukaryotic Cells",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Differentiate plant/animal and prokaryotic/eukaryotic cells."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 4,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-world-of-living-cell-12-periods-cell-organelles-and-membrane-permeability-diffusion-osmosis",
+                  "name": "Cell Organelles and Membrane Permeability (Diffusion & Osmosis)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Explain organelle functions, semi-permeability, osmosis, and mitosis/meiosis overview."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 4,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-world-of-living-tissues-13-periods",
+              "name": "Tissues (13 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 5,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-world-of-living-tissues-13-periods-plant-tissues-meristematic-and-permanent-simple-complex",
+                  "name": "Plant Tissues: Meristematic and Permanent (Simple & Complex)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Differentiate meristematic, parenchyma, collenchyma, sclerenchyma, xylem, and phloem."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-world-of-living-tissues-13-periods-animal-tissues-and-elementary-musculoskeletal-system",
+                  "name": "Animal Tissues and Elementary Musculoskeletal System",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Classify epithelial, connective, muscular, and nervous tissues and care of musculoskeletal system."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-world-of-living-reproduction-13-periods",
+              "name": "Reproduction (13 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 6,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-world-of-living-reproduction-13-periods-asexual-reproduction-and-sexual-reproduction-in-flowering-plants",
+                  "name": "Asexual Reproduction and Sexual Reproduction in Flowering Plants",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Compare asexual modes, pollination, fertilisation, and seed dispersal."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 6,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-world-of-living-reproduction-13-periods-human-reproductive-systems-gametes-menstrual-cycle-and-reproductive-health",
+                  "name": "Human Reproductive Systems, Gametes, Menstrual Cycle, and Reproductive Health",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Describe human reproductive systems, fertilisation, and birth control importance."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 6,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-world-of-living-diversity-12-periods",
+              "name": "Diversity (12 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 7,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-world-of-living-diversity-12-periods-five-kingdom-classification-major-plant-animal-divisions-binomial-nomenclatur",
+                  "name": "Five Kingdom Classification, Major Plant/Animal Divisions, Binomial Nomenclature, Viruses",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Classify organisms into five kingdoms and apply binomial nomenclature."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 7,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-science-matter-its-nature-and-behaviour",
+          "name": "Matter - Its Nature and Behaviour",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 25,
+              "total_exam_marks": 80,
+              "weightage_percent": 31.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 8,
+                  "section": "Matter - Its Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 40,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 8,
+                  "section": "Matter - Its Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+              "page": 8,
+              "section": "Matter - Its Nature and Behaviour",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-science-matter-its-nature-and-behaviour-exploring-mixtures-and-their-separation-12-periods",
+              "name": "Exploring Mixtures and their Separation (12 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 8,
+                  "section": "Matter - Its Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-matter-its-nature-and-behaviour-exploring-mixtures-and-their-separation-12-periods-homogeneous-heterogeneous-mixtu",
+                  "name": "Homogeneous/Heterogeneous Mixtures, Solutions, Suspensions, Colloids, Concentration",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify mixtures and compute mass/mass, mass/volume, volume/volume percentages."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 8,
+                      "section": "Matter - Its Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-matter-its-nature-and-behaviour-exploring-mixtures-and-their-separation-12-periods-separation-techniques-crystalli",
+                  "name": "Separation Techniques: Crystallisation, Distillation, Paper Chromatography, Sublimation, Centrifugation, Coagulation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-matter-its-nature-and-behaviour-exploring-mixtures-and-their-separation-12-periods-homogeneous-heterogeneous-mixtu"
+                  ],
+                  "learning_objectives": [
+                    "Demonstrate and explain physical separation principles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 8,
+                      "section": "Matter - Its Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-matter-its-nature-and-behaviour-structure-of-an-atom-14-periods",
+              "name": "Structure of an Atom (14 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 9,
+                  "section": "Matter - Its Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-matter-its-nature-and-behaviour-structure-of-an-atom-14-periods-subatomic-particles-and-atomic-models-thomson-ruth",
+                  "name": "Subatomic Particles and Atomic Models (Thomson, Rutherford, Bohr)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare Thomson, Rutherford, and Bohr models and electron shell distributions (up to 18 elements)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 9,
+                      "section": "Matter - Its Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-matter-its-nature-and-behaviour-structure-of-an-atom-14-periods-valency-atomic-number-mass-number-isotopes-and-iso",
+                  "name": "Valency, Atomic Number, Mass Number, Isotopes, and Isobars",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-matter-its-nature-and-behaviour-structure-of-an-atom-14-periods-subatomic-particles-and-atomic-models-thomson-ruth"
+                  ],
+                  "learning_objectives": [
+                    "Compute protons/neutrons/electrons and classify isotopes and isobars."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 9,
+                      "section": "Matter - Its Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-matter-its-nature-and-behaviour-atoms-and-molecules-14-periods",
+              "name": "Atoms and Molecules (14 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 11,
+                  "section": "Matter - Its Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-matter-its-nature-and-behaviour-atoms-and-molecules-14-periods-laws-of-chemical-combination-and-dalton-s-atomic-th",
+                  "name": "Laws of Chemical Combination and Dalton's Atomic Theory",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-matter-its-nature-and-behaviour-structure-of-an-atom-14-periods-subatomic-particles-and-atomic-models-thomson-ruth"
+                  ],
+                  "learning_objectives": [
+                    "Apply laws of conservation of mass and constant proportions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 11,
+                      "section": "Matter - Its Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-matter-its-nature-and-behaviour-atoms-and-molecules-14-periods-molecules-ions-chemical-formulae-molecular-mass-and",
+                  "name": "Molecules, Ions, Chemical Formulae, Molecular Mass, and Formula Unit Mass",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-matter-its-nature-and-behaviour-structure-of-an-atom-14-periods-subatomic-particles-and-atomic-models-thomson-ruth"
+                  ],
+                  "learning_objectives": [
+                    "Write chemical formulae using valency and compute molecular/formula unit masses."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 11,
+                      "section": "Matter - Its Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-science-motion-force-work-and-sound",
+          "name": "Motion, Force, Work and Sound",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 23,
+              "total_exam_marks": 80,
+              "weightage_percent": 28.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 14,
+                  "section": "Motion, Force, Work and Sound",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 50,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 14,
+                  "section": "Motion, Force, Work and Sound",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+              "page": 14,
+              "section": "Motion, Force, Work and Sound",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-science-motion-force-work-and-sound-motion-13-periods",
+              "name": "Motion (13 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 14,
+                  "section": "Motion, Force, Work and Sound",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-displacement-velocity-acceleration-and-position-velocity-time-graphs",
+                  "name": "Displacement, Velocity, Acceleration, and Position/Velocity-Time Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Plot and interpret position-time and velocity-time graphs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 14,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-graphical-derivation-of-kinematic-equations-and-uniform-circular-mot",
+                  "name": "Graphical Derivation of Kinematic Equations and Uniform Circular Motion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-displacement-velocity-acceleration-and-position-velocity-time-graphs"
+                  ],
+                  "learning_objectives": [
+                    "Derive kinematic equations graphically and compute uniform circular motion speed."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 14,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-motion-force-work-and-sound-force-and-laws-of-motion-13-periods",
+              "name": "Force and Laws of Motion (13 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 15,
+                  "section": "Motion, Force, Work and Sound",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-force-and-laws-of-motion-13-periods-balanced-unbalanced-forces-friction-and-newton-s-t",
+                  "name": "Balanced/Unbalanced Forces, Friction, and Newton's Three Laws of Motion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-displacement-velocity-acceleration-and-position-velocity-time-graphs"
+                  ],
+                  "learning_objectives": [
+                    "Explain inertia, F=ma, action-reaction, and everyday applications."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 15,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-motion-force-work-and-sound-work-energy-and-simple-machines-13-periods",
+              "name": "Work, Energy and Simple Machines (13 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 16,
+                  "section": "Motion, Force, Work and Sound",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-work-energy-and-simple-machines-13-periods-work-done-kinetic-potential-energy-work-ene",
+                  "name": "Work Done, Kinetic & Potential Energy, Work-Energy Theorem, Conservation of Energy, Power",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-displacement-velocity-acceleration-and-position-velocity-time-graphs"
+                  ],
+                  "learning_objectives": [
+                    "Derive KE/PE expressions and apply energy conservation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 16,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-work-energy-and-simple-machines-13-periods-simple-machines-and-mechanical-advantage-pu",
+                  "name": "Simple Machines and Mechanical Advantage (Pulley, Inclined Plane, Lever)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-displacement-velocity-acceleration-and-position-velocity-time-graphs"
+                  ],
+                  "learning_objectives": [
+                    "Calculate mechanical advantage of simple machines."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 16,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-science-motion-force-work-and-sound-sound-11-periods",
+              "name": "Sound (11 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 17,
+                  "section": "Motion, Force, Work and Sound",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-sound-11-periods-production-longitudinal-wave-propagation-wave-characteristics-and-spe",
+                  "name": "Production, Longitudinal Wave Propagation, Wave Characteristics, and Speed of Sound",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Relate wavelength, frequency, time period, amplitude, and wave speed."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 17,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-motion-force-work-and-sound-sound-11-periods-human-perception-pitch-loudness-and-reflection-echo-reverberation-ech",
+                  "name": "Human Perception (Pitch, Loudness) and Reflection (Echo, Reverberation, Echolocation)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-science-motion-force-work-and-sound-sound-11-periods-production-longitudinal-wave-propagation-wave-characteristics-and-spe"
+                  ],
+                  "learning_objectives": [
+                    "Apply reflection of sound to echoes, reverberation, and echolocation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 17,
+                      "section": "Motion, Force, Work and Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-science-earth-as-a-system",
+          "name": "Earth as a System",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Earth Science",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 5,
+              "total_exam_marks": 80,
+              "weightage_percent": 6.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 13,
+                  "section": "Earth as a System",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 12,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 13,
+                  "section": "Earth as a System",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+              "page": 13,
+              "section": "Earth as a System",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-science-earth-as-a-system-earth-as-a-system-energy-matter-life-12-periods",
+              "name": "Earth as a System: Energy, Matter & Life (12 Periods)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 13,
+                  "section": "Earth as a System",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-earth-as-a-system-earth-as-a-system-energy-matter-life-12-periods-interconnected-spheres-solar-radiation-different",
+                  "name": "Interconnected Spheres, Solar Radiation, Differential Heating, and Winds",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain Earth's spheres, electromagnetic radiation, and differential heating driving winds."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 13,
+                      "section": "Earth as a System",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-earth-as-a-system-earth-as-a-system-energy-matter-life-12-periods-biogeochemical-cycles-water-carbon-nitrogen-oxyg",
+                  "name": "Biogeochemical Cycles (Water, Carbon, Nitrogen, Oxygen) and Human Impact",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace matter and energy cycling across abiotic and biotic systems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 13,
+                      "section": "Earth as a System",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-science-prescribed-laboratory-experiments-13-experiments",
+          "name": "Prescribed Laboratory Experiments (13 Experiments)",
+          "chapter_number": "Practicals",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class09-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+              "page": 19,
+              "section": "Prescribed Laboratory Experiments (13 Experiments)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-science-prescribed-laboratory-experiments-13-experiments-chemistry-biology-and-physics-practicals",
+              "name": "Chemistry, Biology, and Physics Practicals",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                  "page": 19,
+                  "section": "Prescribed Laboratory Experiments (13 Experiments)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-science-prescribed-laboratory-experiments-13-experiments-chemistry-biology-and-physics-practicals-chemistry-practicals-sol",
+                  "name": "Chemistry Practicals: Solutions/Suspensions/Colloids (Exp 1), Mixture Separation (Exp 2), Conservation of Mass (Exp 3)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class09-science-matter-its-nature-and-behaviour-exploring-mixtures-and-their-separation-12-periods-homogeneous-heterogeneous-mixtu"
+                  ],
+                  "learning_objectives": [
+                    "Perform laboratory verification of mixture properties, separation, and mass conservation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 19,
+                      "section": "Prescribed Laboratory Experiments (13 Experiments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-prescribed-laboratory-experiments-13-experiments-chemistry-biology-and-physics-practicals-biology-practicals-onion",
+                  "name": "Biology Practicals: Onion/Cheek Cell Mounts (Exp 4), Plant/Animal Tissues (Exp 5), Yeast/Hydra/Mold (Exp 6), Flower Parts (Exp 7), Specimens (Exp 8)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class09-science-world-of-living-cell-12-periods-discovery-of-cell-plant-animal-prokaryotic-eukaryotic-cells"
+                  ],
+                  "learning_objectives": [
+                    "Prepare microscope mounts and identify specimens."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 19,
+                      "section": "Prescribed Laboratory Experiments (13 Experiments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-science-prescribed-laboratory-experiments-13-experiments-chemistry-biology-and-physics-practicals-physics-practicals-energ",
+                  "name": "Physics Practicals: Energy Conservation Pendulum (Exp 9), Pulse Speed on String/Slinky (Exp 10), Lever MA (Exp 11), Newton's 2nd Law (Exp 12), Motion Graphs on Inclined Plane (Exp 13)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class09-science-motion-force-work-and-sound-motion-13-periods-displacement-velocity-acceleration-and-position-velocity-time-graphs"
+                  ],
+                  "learning_objectives": [
+                    "Conduct quantitative physics mechanics and wave experiments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1IX_2026-27_RM.pdf",
+                      "page": 19,
+                      "section": "Prescribed Laboratory Experiments (13 Experiments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

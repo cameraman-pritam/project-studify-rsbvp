@@ -1,0 +1,1361 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class09-social-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ICSE 2028 (Class IX Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ICSE (Indian Certificate of Secondary Education)",
+    "language": "English",
+    "subject_code": "50",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 200,
+    "theory_marks": 160,
+    "practical_marks": 0,
+    "internal_assessment_marks": 40,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "H.C.G. Paper 1: History & Civics (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 project IA."
+        },
+        {
+          "name": "H.C.G. Paper 2: Geography (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 project IA."
+        }
+      ],
+      "passing_criteria": "ICSE Group I Compulsory subject (H.C.G.); average of Paper 1 & Paper 2 reported on certificate.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "icse-2028-history-civics",
+        "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2028-history-civics.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "icse-2028-geography",
+        "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2028-geography.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "ICSE Social Science is conducted as H.C.G. (50): Paper 1 History & Civics and Paper 2 Geography (each 100 marks, averaged out of 100).",
+    "extensions": {
+      "cisce_stage": "ICSE (Classes IX-X)",
+      "cisce_group": "Group I (Compulsory)",
+      "split_paper": "H.C.G. Paper 1 (History & Civics) & Paper 2 (Geography)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class09-history-civics",
+      "name": "H.C.G. Paper 1: History & Civics",
+      "canonical_subject": "Social Science",
+      "subject_code": "50-P1",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-history-civics",
+          "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+          "page": 4,
+          "section": "H.C.G. Paper 1: History & Civics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-history-civics-our-constitution",
+          "name": "Our Constitution",
+          "chapter_number": "Civics 1",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 4,
+              "section": "Our Constitution",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-our-constitution-constitutional-features-dpsp",
+              "name": "Constitutional Features & DPSP",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 4,
+                  "section": "Our Constitution",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-our-constitution-constitutional-features-dpsp-adoption-enforcement-single-citizenship-adult-franchise-fund",
+                  "name": "Adoption/Enforcement, Single Citizenship, Adult Franchise, Fundamental Rights & Duties, DPSP & Welfare State",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare Fundamental Rights vs Directive Principles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 4,
+                      "section": "Our Constitution",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-elections",
+          "name": "Elections",
+          "chapter_number": "Civics 2",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 4,
+              "section": "Elections",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-elections-election-commission-election-types",
+              "name": "Election Commission & Election Types",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 4,
+                  "section": "Elections",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-elections-election-commission-election-types-election-commission-composition-functions-direct-indirect-gen",
+                  "name": "Election Commission Composition/Functions, Direct/Indirect, General, Mid-Term & By-Elections",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-our-constitution-constitutional-features-dpsp-adoption-enforcement-single-citizenship-adult-franchise-fund"
+                  ],
+                  "learning_objectives": [
+                    "Explain democratic electoral processes"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 4,
+                      "section": "Elections",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-state-legislatures",
+          "name": "The State Legislatures",
+          "chapter_number": "Civics 3",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 4,
+              "section": "The State Legislatures",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-state-legislatures-legislative-assembly-legislative-council",
+              "name": "Legislative Assembly & Legislative Council",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 4,
+                  "section": "The State Legislatures",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-state-legislatures-legislative-assembly-legislative-council-unicameral-bicameral-legislatures-term-com",
+                  "name": "Unicameral/Bicameral Legislatures: Term, Composition, Qualifications, Powers & Functions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-our-constitution-constitutional-features-dpsp-adoption-enforcement-single-citizenship-adult-franchise-fund"
+                  ],
+                  "learning_objectives": [
+                    "Contrast Vidhan Sabha and Vidhan Parishad"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 4,
+                      "section": "The State Legislatures",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-harappan-civilisation",
+          "name": "The Harappan Civilisation",
+          "chapter_number": "History 1",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "The Harappan Civilisation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline",
+              "name": "Urban Planning, Sources, Trade & Decline",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "The Harappan Civilisation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline-great-bath-citadel-dockyard-seals-granaries",
+                  "name": "Great Bath, Citadel, Dockyard, Seals, Granaries & Urban Planning",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine archaeological sources and decline factors"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "The Harappan Civilisation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-vedic-period",
+          "name": "The Vedic Period",
+          "chapter_number": "History 2",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "The Vedic Period",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-vedic-period-early-later-vedic-society-and-economy",
+              "name": "Early & Later Vedic Society and Economy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "The Vedic Period",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-vedic-period-early-later-vedic-society-and-economy-four-vedas-epics-sabha-samiti-varna-four-ashramas-g",
+                  "name": "Four Vedas, Epics, Sabha/Samiti, Varna, Four Ashramas & Gurukul Education",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline-great-bath-citadel-dockyard-seals-granaries"
+                  ],
+                  "learning_objectives": [
+                    "Compare status of women and economy between Early & Later Vedic age"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "The Vedic Period",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-jainism-and-buddhism",
+          "name": "Jainism and Buddhism",
+          "chapter_number": "History 3",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "Jainism and Buddhism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-jainism-and-buddhism-doctrines-sources-rise-in-6th-century-bce",
+              "name": "Doctrines, Sources & Rise in 6th Century BCE",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "Jainism and Buddhism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-jainism-and-buddhism-doctrines-sources-rise-in-6th-century-bce-angas-tripitikas-jatakas-tri-ratnas-vs-four",
+                  "name": "Angas, Tripitikas, Jatakas; Tri-ratnas vs Four Noble Truths & Eight-Fold Path",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline-great-bath-citadel-dockyard-seals-granaries"
+                  ],
+                  "learning_objectives": [
+                    "Compare Jainism and Buddhism"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "Jainism and Buddhism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-mauryan-empire",
+          "name": "The Mauryan Empire",
+          "chapter_number": "History 4",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "The Mauryan Empire",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-mauryan-empire-administration-ashoka-s-dhamma",
+              "name": "Administration & Ashoka's Dhamma",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "The Mauryan Empire",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-mauryan-empire-administration-ashoka-s-dhamma-arthashastra-indika-sanchi-stupa-mauryan-administration",
+                  "name": "Arthashastra, Indika, Sanchi Stupa, Mauryan Administration & Ashoka's Dhamma",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline-great-bath-citadel-dockyard-seals-granaries"
+                  ],
+                  "learning_objectives": [
+                    "Analyze Kalinga war impact"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "The Mauryan Empire",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-sangam-age",
+          "name": "The Sangam Age",
+          "chapter_number": "History 5",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "The Sangam Age",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-sangam-age-tamil-literary-sources-society-economy",
+              "name": "Tamil Literary Sources, Society & Economy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "The Sangam Age",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-sangam-age-tamil-literary-sources-society-economy-tirukkural-megaliths-position-of-women-agriculture-t",
+                  "name": "Tirukkural, Megaliths, Position of Women, Agriculture & Trade",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline-great-bath-citadel-dockyard-seals-granaries"
+                  ],
+                  "learning_objectives": [
+                    "Examine Sangam Age society"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "The Sangam Age",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-age-of-the-guptas",
+          "name": "The Age of the Guptas",
+          "chapter_number": "History 6",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "The Age of the Guptas",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-age-of-the-guptas-administration-science-culture",
+              "name": "Administration, Science & Culture",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "The Age of the Guptas",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-age-of-the-guptas-administration-science-culture-fa-hien-allahabad-pillar-inscription-nalanda-aryabhat",
+                  "name": "Fa-hien, Allahabad Pillar Inscription, Nalanda, Aryabhatta, Sushruta & Kalidasa",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-history-civics-the-harappan-civilisation-urban-planning-sources-trade-decline-great-bath-citadel-dockyard-seals-granaries"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate Golden Age contributions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "The Age of the Guptas",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-medieval-india-cholas-delhi-sultanate-mughals-composite-culture",
+          "name": "Medieval India (Cholas, Delhi Sultanate, Mughals & Composite Culture)",
+          "chapter_number": "History 7",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 5,
+              "section": "Medieval India (Cholas, Delhi Sultanate, Mughals & Composite Culture)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-medieval-india-cholas-delhi-sultanate-mughals-composite-culture-medieval-dynasties-bhakti-sufi-synthesis",
+              "name": "Medieval Dynasties & Bhakti-Sufi Synthesis",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 5,
+                  "section": "Medieval India (Cholas, Delhi Sultanate, Mughals & Composite Culture)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-medieval-india-cholas-delhi-sultanate-mughals-composite-culture-medieval-dynasties-bhakti-sufi-synthesis-cholas-brihadish",
+                  "name": "Cholas (Brihadishwara), Delhi Sultanate (Alauddin Khilji & Muhammad Bin Tughlaq) & Mughals (Babur, Akbar)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze Mansabdari, Market reforms, Token currency"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 5,
+                      "section": "Medieval India (Cholas, Delhi Sultanate, Mughals & Composite Culture)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-history-civics-medieval-india-cholas-delhi-sultanate-mughals-composite-culture-medieval-dynasties-bhakti-sufi-synthesis-composite-cultur",
+                  "name": "Composite Culture: Bhakti, Sufi & Christian Missionary Influences",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine cultural synthesis"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 6,
+                      "section": "Medieval India (Cholas, Delhi Sultanate, Mughals & Composite Culture)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-the-modern-age-in-europe-renaissance-reformation-industrial-revolution",
+          "name": "The Modern Age in Europe (Renaissance, Reformation, Industrial Revolution)",
+          "chapter_number": "History 8",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 6,
+              "section": "The Modern Age in Europe (Renaissance, Reformation, Industrial Revolution)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-the-modern-age-in-europe-renaissance-reformation-industrial-revolution-european-transitions",
+              "name": "European Transitions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 6,
+                  "section": "The Modern Age in Europe (Renaissance, Reformation, Industrial Revolution)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-the-modern-age-in-europe-renaissance-reformation-industrial-revolution-european-transitions-renaissance-caus",
+                  "name": "Renaissance (Causes & Art/Science), Reformation (Martin Luther) & Industrial Revolution",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast Capitalism vs Socialism"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 6,
+                      "section": "The Modern Age in Europe (Renaissance, Reformation, Industrial Revolution)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-history-civics-internal-assessment-history-civics-project",
+          "name": "Internal Assessment (History & Civics Project)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 6,
+                  "section": "Internal Assessment (History & Civics Project)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-history-civics",
+              "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+              "page": 6,
+              "section": "Internal Assessment (History & Civics Project)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-history-civics-internal-assessment-history-civics-project-one-syllabus-related-project-assignment",
+              "name": "One Syllabus-Related Project/Assignment",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-history-civics",
+                  "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                  "page": 7,
+                  "section": "Internal Assessment (History & Civics Project)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-history-civics-internal-assessment-history-civics-project-one-syllabus-related-project-assignment-historical-constitution",
+                  "name": "Historical/Constitutional Case Study Project (20 Marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 Internal + 10 External Examiner"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-history-civics",
+                      "document_title": "ICSE 2028 History & Civics (H.C.G. Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/5.-History-Civics.pdf",
+                      "page": 7,
+                      "section": "Internal Assessment (History & Civics Project)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "H.C.G. Paper 1: History & Civics",
+        "cisce_group": "Group I (Compulsory)"
+      }
+    },
+    {
+      "id": "cisce-class09-geography",
+      "name": "H.C.G. Paper 2: Geography",
+      "canonical_subject": "Social Science",
+      "subject_code": "50-P2",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-geography",
+          "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+          "page": 4,
+          "section": "H.C.G. Paper 2: Geography",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-geography-our-world",
+          "name": "Our World",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 4,
+              "section": "Our World",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-our-world-earth-as-planet-latitudes-longitudes-motions",
+              "name": "Earth as Planet, Latitudes-Longitudes & Motions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 4,
+                  "section": "Our World",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-our-world-earth-as-planet-latitudes-longitudes-motions-geographic-grid-gmt-idl-time-calculation-great-circles-r",
+                  "name": "Geographic Grid, GMT, IDL, Time Calculation, Great Circles, Rotation & Revolution",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Calculate local time and explain Equinoxes/Solstices"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 4,
+                      "section": "Our World",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-structure-of-the-earth",
+          "name": "Structure of the Earth",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 5,
+              "section": "Structure of the Earth",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-structure-of-the-earth-interior-landforms-rocks-volcanoes-earthquakes-weathering",
+              "name": "Interior, Landforms, Rocks, Volcanoes, Earthquakes & Weathering",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 5,
+                  "section": "Structure of the Earth",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-structure-of-the-earth-interior-landforms-rocks-volcanoes-earthquakes-weathering-crust-mantle-core-fold-block-r",
+                  "name": "Crust-Mantle-Core, Fold/Block/Residual Mountains, Plateaus, Plains & Rock Cycle",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-geography-our-world-earth-as-planet-latitudes-longitudes-motions-geographic-grid-gmt-idl-time-calculation-great-circles-r"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish rock types and landform formation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 5,
+                      "section": "Structure of the Earth",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-geography-structure-of-the-earth-interior-landforms-rocks-volcanoes-earthquakes-weathering-volcanoes-earthquakes-physical",
+                  "name": "Volcanoes, Earthquakes & Physical/Chemical/Biological Weathering + River/Wind Landforms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-geography-structure-of-the-earth-interior-landforms-rocks-volcanoes-earthquakes-weathering-crust-mantle-core-fold-block-r"
+                  ],
+                  "learning_objectives": [
+                    "Explain meanders, deltas, sand dunes"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 5,
+                      "section": "Structure of the Earth",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-hydrosphere",
+          "name": "Hydrosphere",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 5,
+              "section": "Hydrosphere",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-hydrosphere-tides-ocean-currents",
+              "name": "Tides & Ocean Currents",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 5,
+                  "section": "Hydrosphere",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-hydrosphere-tides-ocean-currents-tide-patterns-major-ocean-currents-gulf-stream-labrador-kuroshio-oyashio",
+                  "name": "Tide Patterns & Major Ocean Currents (Gulf Stream, Labrador, Kuroshio, Oyashio)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain climatic impact of ocean currents"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 5,
+                      "section": "Hydrosphere",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-atmosphere",
+          "name": "Atmosphere",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 5,
+              "section": "Atmosphere",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-atmosphere-structure-insolation-pressure-winds-humidity",
+              "name": "Structure, Insolation, Pressure, Winds & Humidity",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 5,
+                  "section": "Atmosphere",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-atmosphere-structure-insolation-pressure-winds-humidity-atmospheric-layers-ozone-depletion-insolation-factors-p",
+                  "name": "Atmospheric Layers, Ozone Depletion, Insolation Factors, Planetary/Periodic/Local Winds & Rainfall",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish convectional, orographic, cyclonic precipitation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 6,
+                      "section": "Atmosphere",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-pollution",
+          "name": "Pollution",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 6,
+              "section": "Pollution",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-pollution-sources-effects-preventive-measures",
+              "name": "Sources, Effects & Preventive Measures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 6,
+                  "section": "Pollution",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-pollution-sources-effects-preventive-measures-air-water-soil-radiation-noise-pollution-and-preventive-measures",
+                  "name": "Air, Water, Soil, Radiation & Noise Pollution and Preventive Measures",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate vehicle emissions, sewage, plastics, organic farming"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 6,
+                      "section": "Pollution",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-natural-regions-of-the-world",
+          "name": "Natural Regions of the World",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 6,
+              "section": "Natural Regions of the World",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-natural-regions-of-the-world-bioclimatic-regions",
+              "name": "Bioclimatic Regions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 6,
+                  "section": "Natural Regions of the World",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-natural-regions-of-the-world-bioclimatic-regions-equatorial-tropical-grasslands-deserts-monsoon-mediterranean-t",
+                  "name": "Equatorial, Tropical Grasslands/Deserts/Monsoon, Mediterranean, Temperate Grasslands, Taiga & Tundra",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Correlate location, climate, vegetation, and human adaptations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 6,
+                      "section": "Natural Regions of the World",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-map-work-world-map",
+          "name": "Map Work (World Map)",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 6,
+              "section": "Map Work (World Map)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-map-work-world-map-world-physical-regional-map-locations",
+              "name": "World Physical & Regional Map Locations",
+              "component_type": "activity",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 6,
+                  "section": "Map Work (World Map)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-map-work-world-map-world-physical-regional-map-locations-oceans-seas-straits-rivers-plateaus-mountains-natural",
+                  "name": "Oceans, Seas, Straits, Rivers, Plateaus, Mountains & Natural Regions on World Outline Map",
+                  "component_type": "activity",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate and identify key global features"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 7,
+                      "section": "Map Work (World Map)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-geography-internal-assessment-geography-practical-project",
+          "name": "Internal Assessment (Geography Practical/Project)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 7,
+                  "section": "Internal Assessment (Geography Practical/Project)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-geography",
+              "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+              "page": 7,
+              "section": "Internal Assessment (Geography Practical/Project)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-geography-internal-assessment-geography-practical-project-record-work-project-assignments",
+              "name": "Record Work / Project Assignments",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-geography",
+                  "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                  "page": 7,
+                  "section": "Internal Assessment (Geography Practical/Project)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-geography-internal-assessment-geography-practical-project-record-work-project-assignments-meteorological-instruments-glob",
+                  "name": "Meteorological Instruments, Globe/Map Grid & Environmental Case Project (20 Marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 Internal + 10 External Examiner"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-geography",
+                      "document_title": "ICSE 2028 Geography (H.C.G. Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/6.-Geography.pdf",
+                      "page": 7,
+                      "section": "Internal Assessment (Geography Practical/Project)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "H.C.G. Paper 2: Geography",
+        "cisce_group": "Group I (Compulsory)"
+      }
+    }
+  ]
+}

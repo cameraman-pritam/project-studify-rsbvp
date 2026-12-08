@@ -1,0 +1,1294 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class08-social-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 8,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VIII (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class08-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CISCE Upper Primary Social Studies (HCG) for Class VIII comprises History & Civics (pages 163-174) and Geography (pages 194-201).",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class08-history-civics",
+      "name": "History & Civics",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class08-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 163,
+          "section": "History & Civics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class08-history-civics-a-period-of-transition",
+          "name": "A Period of Transition",
+          "chapter_number": "History 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 163,
+              "section": "A Period of Transition",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-a-period-of-transition-renaissance-industrial-revolution-imperialism",
+              "name": "Renaissance, Industrial Revolution & Imperialism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 163,
+                  "section": "A Period of Transition",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-a-period-of-transition-renaissance-industrial-revolution-imperialism-primary-secondary-sources-renaissance",
+                  "name": "Primary/Secondary Sources, Renaissance, Reformation & Voyages",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand transition from Medieval to Modern Age"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 163,
+                      "section": "A Period of Transition",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class08-history-civics-a-period-of-transition-renaissance-industrial-revolution-imperialism-industrial-revolution-england-inventi",
+                  "name": "Industrial Revolution (England, Inventions, Impacts) & Imperialism in South Asia",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-a-period-of-transition-renaissance-industrial-revolution-imperialism-primary-secondary-sources-renaissance"
+                  ],
+                  "learning_objectives": [
+                    "Analyze causes and colonial impacts"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 163,
+                      "section": "A Period of Transition",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-the-growth-of-nationalism",
+          "name": "The Growth of Nationalism",
+          "chapter_number": "History 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 165,
+              "section": "The Growth of Nationalism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-the-growth-of-nationalism-french-revolution-american-independence-civil-war",
+              "name": "French Revolution, American Independence & Civil War",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 165,
+                  "section": "The Growth of Nationalism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-the-growth-of-nationalism-french-revolution-american-independence-civil-war-french-revolution-napoleon-bon",
+                  "name": "French Revolution & Napoleon Bonaparte",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-a-period-of-transition-renaissance-industrial-revolution-imperialism-primary-secondary-sources-renaissance"
+                  ],
+                  "learning_objectives": [
+                    "Examine Liberty, Equality, Fraternity ideals"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 165,
+                      "section": "The Growth of Nationalism",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class08-history-civics-the-growth-of-nationalism-french-revolution-american-independence-civil-war-american-war-of-independence-c",
+                  "name": "American War of Independence & Civil War (Abraham Lincoln)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-a-period-of-transition-renaissance-industrial-revolution-imperialism-primary-secondary-sources-renaissance"
+                  ],
+                  "learning_objectives": [
+                    "Trace birth of USA and Gettysburg Address"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 165,
+                      "section": "The Growth of Nationalism",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-india-in-the-18th-century",
+          "name": "India in the 18th Century",
+          "chapter_number": "History 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 166,
+              "section": "India in the 18th Century",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-india-in-the-18th-century-decline-of-mughals-regional-kingdoms",
+              "name": "Decline of Mughals & Regional Kingdoms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 166,
+                  "section": "India in the 18th Century",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-india-in-the-18th-century-decline-of-mughals-regional-kingdoms-decline-of-mughal-empire-rise-of-hyderabad",
+                  "name": "Decline of Mughal Empire & Rise of Hyderabad, Awadh, Bengal, Rajputs, Sikhs, Mysore, Marathas",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze later Mughals and independent states"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 166,
+                      "section": "India in the 18th Century",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-traders-to-rulers",
+          "name": "Traders to Rulers",
+          "chapter_number": "History 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 167,
+              "section": "Traders to Rulers",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-traders-to-rulers-british-conquest-expansionist-policies",
+              "name": "British Conquest & Expansionist Policies",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 167,
+                  "section": "Traders to Rulers",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-traders-to-rulers-british-conquest-expansionist-policies-east-india-company-plassey-buxar-dual-government",
+                  "name": "East India Company, Plassey, Buxar, Dual Government, Subsidiary Alliance & Doctrine of Lapse",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-india-in-the-18th-century-decline-of-mughals-regional-kingdoms-decline-of-mughal-empire-rise-of-hyderabad"
+                  ],
+                  "learning_objectives": [
+                    "Trace annexation of Awadh and British supremacy"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 167,
+                      "section": "Traders to Rulers",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-british-policies-and-impacts",
+          "name": "British Policies and Impacts",
+          "chapter_number": "History 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 168,
+              "section": "British Policies and Impacts",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-british-policies-and-impacts-economic-policy-drain-of-wealth-modern-education",
+              "name": "Economic Policy, Drain of Wealth & Modern Education",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 168,
+                  "section": "British Policies and Impacts",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-british-policies-and-impacts-economic-policy-drain-of-wealth-modern-education-permanent-settlement-mahalwa",
+                  "name": "Permanent Settlement, Mahalwari, Ryotwari, De-industrialization, Drain of Wealth & Wood's Despatch",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-india-in-the-18th-century-decline-of-mughals-regional-kingdoms-decline-of-mughal-empire-rise-of-hyderabad"
+                  ],
+                  "learning_objectives": [
+                    "Examine impact on artisans and Indian education"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 168,
+                      "section": "British Policies and Impacts",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-the-great-uprising-of-1857",
+          "name": "The Great Uprising of 1857",
+          "chapter_number": "History 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 169,
+              "section": "The Great Uprising of 1857",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-the-great-uprising-of-1857-causes-spread-leaders-consequences-of-1857",
+              "name": "Causes, Spread, Leaders & Consequences of 1857",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 169,
+                  "section": "The Great Uprising of 1857",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-the-great-uprising-of-1857-causes-spread-leaders-consequences-of-1857-political-socio-religious-economic-m",
+                  "name": "Political, Socio-Religious, Economic, Military Causes, Leaders & Consequences of 1857",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-india-in-the-18th-century-decline-of-mughals-regional-kingdoms-decline-of-mughal-empire-rise-of-hyderabad"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate the nature of the uprising"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 169,
+                      "section": "The Great Uprising of 1857",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-socio-religious-reforms",
+          "name": "Socio-Religious Reforms",
+          "chapter_number": "History 7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 170,
+              "section": "Socio-Religious Reforms",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-socio-religious-reforms-19th-century-social-reformers",
+              "name": "19th Century Social Reformers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 170,
+                  "section": "Socio-Religious Reforms",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-socio-religious-reforms-19th-century-social-reformers-roy-vidyasagar-dayananda-vivekananda-phule-besant-ve",
+                  "name": "Roy, Vidyasagar, Dayananda, Vivekananda, Phule, Besant, Veerasalingam, Narayana Guru, Syed Ahmad Khan & Singh Sabhas",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Summarize reform movements"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 170,
+                      "section": "Socio-Religious Reforms",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-india-s-struggle-for-freedom",
+          "name": "India's Struggle for Freedom",
+          "chapter_number": "History 8",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 171,
+              "section": "India's Struggle for Freedom",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-india-s-struggle-for-freedom-phase-1-nationalism-inc-partition-of-bengal-surat-split",
+              "name": "Phase 1: Nationalism, INC, Partition of Bengal & Surat Split",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 171,
+                  "section": "India's Struggle for Freedom",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-india-s-struggle-for-freedom-phase-1-nationalism-inc-partition-of-bengal-surat-split-rise-of-nationalism-i",
+                  "name": "Rise of Nationalism, INC Formation, Moderates, Swadeshi-Boycott & Surat Split",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace early national movement"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 171,
+                      "section": "India's Struggle for Freedom",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class08-history-civics-india-s-struggle-for-freedom-phase-2-lucknow-pact-gandhian-era-1917-1947",
+              "name": "Phase 2: Lucknow Pact & Gandhian Era (1917-1947)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 172,
+                  "section": "India's Struggle for Freedom",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-india-s-struggle-for-freedom-phase-2-lucknow-pact-gandhian-era-1917-1947-home-rule-lucknow-pact-champaran",
+                  "name": "Home Rule, Lucknow Pact, Champaran/Kheda/Ahmedabad, Non-Cooperation, Civil Disobedience & Quit India",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-india-s-struggle-for-freedom-phase-1-nationalism-inc-partition-of-bengal-surat-split-rise-of-nationalism-i"
+                  ],
+                  "learning_objectives": [
+                    "Examine Forward Bloc, INA, Cabinet Mission, Mountbatten Plan & Independence Act"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 172,
+                      "section": "India's Struggle for Freedom",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government",
+          "name": "The Three Main Organs of the Indian Government",
+          "chapter_number": "Civics 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 173,
+              "section": "The Three Main Organs of the Indian Government",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government-union-legislature-executive-judiciary",
+              "name": "Union Legislature, Executive & Judiciary",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 173,
+                  "section": "The Three Main Organs of the Indian Government",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government-union-legislature-executive-judiciary-lok-sabha-rajya-sabha",
+                  "name": "Lok Sabha & Rajya Sabha (Union Parliament)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand composition, qualifications, presiding officers & powers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 173,
+                      "section": "The Three Main Organs of the Indian Government",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government-union-legislature-executive-judiciary-president-vice-presid",
+                  "name": "President, Vice-President, Prime Minister & Council of Ministers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government-union-legislature-executive-judiciary-lok-sabha-rajya-sabha"
+                  ],
+                  "learning_objectives": [
+                    "Compare constitutional executive roles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 173,
+                      "section": "The Three Main Organs of the Indian Government",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government-union-legislature-executive-judiciary-supreme-court-high-co",
+                  "name": "Supreme Court & High Courts (Jurisdiction, Judicial Review, Court of Record & Writs)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-history-civics-the-three-main-organs-of-the-indian-government-union-legislature-executive-judiciary-lok-sabha-rajya-sabha"
+                  ],
+                  "learning_objectives": [
+                    "Explain original, appellate, revisory, advisory jurisdiction"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 173,
+                      "section": "The Three Main Organs of the Indian Government",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-history-civics-united-nations",
+          "name": "United Nations",
+          "chapter_number": "Civics 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 174,
+              "section": "United Nations",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-history-civics-united-nations-un-organs-specialized-agencies",
+              "name": "UN Organs & Specialized Agencies",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 174,
+                  "section": "United Nations",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-history-civics-united-nations-un-organs-specialized-agencies-un-aims-general-assembly-security-council-icj-unesco-unicef",
+                  "name": "UN Aims, General Assembly, Security Council, ICJ & UNESCO/UNICEF/WHO",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine global governance organs and agencies"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 174,
+                      "section": "United Nations",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "History & Civics"
+      }
+    },
+    {
+      "id": "cisce-class08-geography",
+      "name": "Geography",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class08-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 194,
+          "section": "Geography",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class08-geography-representation-of-geographical-features",
+          "name": "Representation of Geographical Features",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 194,
+              "section": "Representation of Geographical Features",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-representation-of-geographical-features-contours-settlement-patterns-on-toposheets",
+              "name": "Contours & Settlement Patterns on Toposheets",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 194,
+                  "section": "Representation of Geographical Features",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-representation-of-geographical-features-contours-settlement-patterns-on-toposheets-interpreting-contours-slopes",
+                  "name": "Interpreting Contours (Slopes, Hills, Plateaus, Ridges, Pass) & Settlement Patterns (Nucleated/Dispersed/Linear)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze topographical sheets"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 194,
+                      "section": "Representation of Geographical Features",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-population-dynamics",
+          "name": "Population Dynamics",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 195,
+              "section": "Population Dynamics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-population-dynamics-distribution-over-under-population-pyramids",
+              "name": "Distribution, Over/Under-Population & Pyramids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 195,
+                  "section": "Population Dynamics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-population-dynamics-distribution-over-under-population-pyramids-population-factors-birth-death-migration-over-v",
+                  "name": "Population Factors (Birth/Death/Migration), Over vs Under-Population & Age-Sex Pyramids",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret population composition"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 195,
+                      "section": "Population Dynamics",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-migration",
+          "name": "Migration",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 196,
+              "section": "Migration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-migration-types-of-migration-brain-drain",
+              "name": "Types of Migration & Brain Drain",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 196,
+                  "section": "Migration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-migration-types-of-migration-brain-drain-immigration-emigration-rural-urban-urban-urban-migration-brain-drain",
+                  "name": "Immigration, Emigration, Rural-Urban/Urban-Urban Migration & Brain Drain",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-geography-population-dynamics-distribution-over-under-population-pyramids-population-factors-birth-death-migration-over-v"
+                  ],
+                  "learning_objectives": [
+                    "Analyze socio-economic impacts of migration"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 196,
+                      "section": "Migration",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-urbanisation",
+          "name": "Urbanisation",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 197,
+              "section": "Urbanisation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-urbanisation-urbanisation-satellite-cities-smart-cities",
+              "name": "Urbanisation, Satellite Cities & Smart Cities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 197,
+                  "section": "Urbanisation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-urbanisation-urbanisation-satellite-cities-smart-cities-causes-impacts-of-urbanisation-satellite-cities-smart-c",
+                  "name": "Causes & Impacts of Urbanisation, Satellite Cities & Smart Cities",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-geography-population-dynamics-distribution-over-under-population-pyramids-population-factors-birth-death-migration-over-v"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate urban growth models"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 197,
+                      "section": "Urbanisation",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-natural-and-man-made-disasters",
+          "name": "Natural and Man-made Disasters",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 198,
+              "section": "Natural and Man-made Disasters",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-natural-and-man-made-disasters-disaster-management-case-studies",
+              "name": "Disaster Management & Case Studies",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 198,
+                  "section": "Natural and Man-made Disasters",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-natural-and-man-made-disasters-disaster-management-case-studies-floods-assam-bihar-earthquakes-nepal-fire-oil-s",
+                  "name": "Floods (Assam/Bihar), Earthquakes (Nepal), Fire, Oil Spills (US) & Government Disaster Role",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply safety and preparedness measures"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 198,
+                      "section": "Natural and Man-made Disasters",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-asia-the-largest-continent",
+          "name": "Asia: The Largest Continent",
+          "chapter_number": "Theme 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 199,
+              "section": "Asia: The Largest Continent",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-asia-the-largest-continent-asian-divisions-physiography-climate-vegetation",
+              "name": "Asian Divisions, Physiography, Climate & Vegetation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 199,
+                  "section": "Asia: The Largest Continent",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-asia-the-largest-continent-asian-divisions-physiography-climate-vegetation-regions-of-asia-lowlands-highlands-p",
+                  "name": "Regions of Asia, Lowlands/Highlands/Plateaus/Rivers, Climates (Tundra to Equatorial) & Wildlife",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Correlate Asian climate and vegetation zones"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 199,
+                      "section": "Asia: The Largest Continent",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-india-geographical-features",
+          "name": "India: Geographical Features",
+          "chapter_number": "Theme 7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 200,
+              "section": "India: Geographical Features",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-india-geographical-features-india-s-physiography-monsoon-vegetation-conservation",
+              "name": "India's Physiography, Monsoon, Vegetation & Conservation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 200,
+                  "section": "India: Geographical Features",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-india-geographical-features-india-s-physiography-monsoon-vegetation-conservation-location-states-uts-6-physiogr",
+                  "name": "Location, States/UTs, 6 Physiographic Divisions, Monsoon Climate, Forest Types & Conservation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify national parks, biosphere reserves, sanctuaries"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 200,
+                      "section": "India: Geographical Features",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class08-geography-india-human-resources",
+          "name": "India: Human Resources",
+          "chapter_number": "Theme 8",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class08-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 201,
+              "section": "India: Human Resources",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class08-geography-india-human-resources-skilled-vs-unskilled-resources-demographics",
+              "name": "Skilled vs Unskilled Resources & Demographics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class08-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 201,
+                  "section": "India: Human Resources",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class08-geography-india-human-resources-skilled-vs-unskilled-resources-demographics-indian-population-distribution-sex-ratio-role",
+                  "name": "Indian Population Distribution, Sex Ratio, Role of Health/Education & Skilled Workforce Impact",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class08-geography-population-dynamics-distribution-over-under-population-pyramids-population-factors-birth-death-migration-over-v",
+                    "cisce-class08-geography-india-geographical-features-india-s-physiography-monsoon-vegetation-conservation-location-states-uts-6-physiogr"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate human capital in India"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class08-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 201,
+                      "section": "India: Human Resources",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Geography"
+      }
+    }
+  ]
+}

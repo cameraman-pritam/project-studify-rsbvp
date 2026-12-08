@@ -1,0 +1,1056 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class07-social-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 7,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VII (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class07-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CISCE Upper Primary Social Studies (HCG) for Class VII comprises History & Civics (pages 151-162) and Geography (pages 187-193).",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class07-history-civics",
+      "name": "History & Civics",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class07-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 151,
+          "section": "History & Civics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class07-history-civics-medieval-europe-rise-and-spread-of-christianity",
+          "name": "Medieval Europe - Rise and Spread of Christianity",
+          "chapter_number": "History 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 151,
+              "section": "Medieval Europe - Rise and Spread of Christianity",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-medieval-europe-rise-and-spread-of-christianity-early-christianity-medieval-europe",
+              "name": "Early Christianity & Medieval Europe",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 151,
+                  "section": "Medieval Europe - Rise and Spread of Christianity",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-medieval-europe-rise-and-spread-of-christianity-early-christianity-medieval-europe-teachings-of-jesus-empe",
+                  "name": "Teachings of Jesus, Emperor Constantine & Constantinople",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace Roman conquest of Palestine and spread of Christianity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 151,
+                      "section": "Medieval Europe - Rise and Spread of Christianity",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-history-civics-medieval-europe-rise-and-spread-of-christianity-early-christianity-medieval-europe-decline-of-rome-barbari",
+                  "name": "Decline of Rome, Barbarian Invasions, Byzantium, Crusades & Monasteries",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-history-civics-medieval-europe-rise-and-spread-of-christianity-early-christianity-medieval-europe-teachings-of-jesus-empe"
+                  ],
+                  "learning_objectives": [
+                    "Assess impact of Crusades and monasteries in Europe"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 151,
+                      "section": "Medieval Europe - Rise and Spread of Christianity",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-rise-and-spread-of-islam",
+          "name": "Rise and Spread of Islam",
+          "chapter_number": "History 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 153,
+              "section": "Rise and Spread of Islam",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-rise-and-spread-of-islam-prophet-mohammad-caliphate-dynasties",
+              "name": "Prophet Mohammad, Caliphate & Dynasties",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 153,
+                  "section": "Rise and Spread of Islam",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-rise-and-spread-of-islam-prophet-mohammad-caliphate-dynasties-birth-of-islam-five-pillars-hijrat-caliphate",
+                  "name": "Birth of Islam, Five Pillars, Hijrat, Caliphate, Umayyad & Abbasid Dynasties",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-history-civics-medieval-europe-rise-and-spread-of-christianity-early-christianity-medieval-europe-teachings-of-jesus-empe"
+                  ],
+                  "learning_objectives": [
+                    "Trace emergence in Arabia and cultural spread"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 153,
+                      "section": "Rise and Spread of Islam",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-the-delhi-sultanate",
+          "name": "The Delhi Sultanate",
+          "chapter_number": "History 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 154,
+              "section": "The Delhi Sultanate",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-the-delhi-sultanate-five-dynasties-administration-case-study",
+              "name": "Five Dynasties, Administration & Case Study",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 154,
+                  "section": "The Delhi Sultanate",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-the-delhi-sultanate-five-dynasties-administration-case-study-turkish-invasions-five-dynasties-of-delhi-sul",
+                  "name": "Turkish Invasions & Five Dynasties of Delhi Sultanate",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare Khaljis and Tughlaqs; study court, administration & architecture"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 154,
+                      "section": "The Delhi Sultanate",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-the-vijayanagar-and-bahamani-kingdoms",
+          "name": "The Vijayanagar and Bahamani Kingdoms",
+          "chapter_number": "History 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 156,
+              "section": "The Vijayanagar and Bahamani Kingdoms",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-the-vijayanagar-and-bahamani-kingdoms-south-indian-medieval-kingdoms",
+              "name": "South Indian Medieval Kingdoms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 156,
+                  "section": "The Vijayanagar and Bahamani Kingdoms",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-the-vijayanagar-and-bahamani-kingdoms-south-indian-medieval-kingdoms-krishnadeva-raya-mahmud-gawan-adminis",
+                  "name": "Krishnadeva Raya, Mahmud Gawan, Administration, Hampi & Gol Gumbaz",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-history-civics-the-delhi-sultanate-five-dynasties-administration-case-study-turkish-invasions-five-dynasties-of-delhi-sul"
+                  ],
+                  "learning_objectives": [
+                    "Trace disintegration of Tughlaq empire and Southern kingdoms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 156,
+                      "section": "The Vijayanagar and Bahamani Kingdoms",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-the-mughal-empire",
+          "name": "The Mughal Empire",
+          "chapter_number": "History 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 157,
+              "section": "The Mughal Empire",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-the-mughal-empire-babur-to-aurangzeb-decline",
+              "name": "Babur to Aurangzeb & Decline",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 157,
+                  "section": "The Mughal Empire",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-the-mughal-empire-babur-to-aurangzeb-decline-first-battle-of-panipat-babur-humayun-sher-shah-suri",
+                  "name": "First Battle of Panipat, Babur, Humayun & Sher Shah Suri",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-history-civics-the-delhi-sultanate-five-dynasties-administration-case-study-turkish-invasions-five-dynasties-of-delhi-sul"
+                  ],
+                  "learning_objectives": [
+                    "Examine Sher Shah's administrative reforms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 157,
+                      "section": "The Mughal Empire",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-history-civics-the-mughal-empire-babur-to-aurangzeb-decline-akbar-s-policies-jahangir-shah-jahan-s-architecture-aurangzeb",
+                  "name": "Akbar's Policies, Jahangir, Shah Jahan's Architecture, Aurangzeb & Decline",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-history-civics-the-delhi-sultanate-five-dynasties-administration-case-study-turkish-invasions-five-dynasties-of-delhi-sul"
+                  ],
+                  "learning_objectives": [
+                    "Analyze Din-e-Illahi, Rajput policy, Deccan policy"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 157,
+                      "section": "The Mughal Empire",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-making-of-composite-culture",
+          "name": "Making of Composite Culture",
+          "chapter_number": "History 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 159,
+              "section": "Making of Composite Culture",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-making-of-composite-culture-bhakti-and-sufi-movements",
+              "name": "Bhakti and Sufi Movements",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 159,
+                  "section": "Making of Composite Culture",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-making-of-composite-culture-bhakti-and-sufi-movements-kabir-guru-nanak-shankara-jnaneshwar-alvars-nayanars",
+                  "name": "Kabir, Guru Nanak, Shankara, Jnaneshwar, Alvars, Nayanars & Sufi Saints",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze social impact and shared humanist values"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 159,
+                      "section": "Making of Composite Culture",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-the-constitution-of-india",
+          "name": "The Constitution of India",
+          "chapter_number": "Civics 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 160,
+              "section": "The Constitution of India",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-the-constitution-of-india-constituent-assembly-preamble",
+              "name": "Constituent Assembly & Preamble",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 160,
+                  "section": "The Constitution of India",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-the-constitution-of-india-constituent-assembly-preamble-meaning-of-constitution-constituent-assembly-pream",
+                  "name": "Meaning of Constitution, Constituent Assembly, Preamble & Ideals",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain Sovereign, Socialist, Secular, Democratic, Republic, Justice, Liberty, Equality, Fraternity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 160,
+                      "section": "The Constitution of India",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-history-civics-directive-principles-of-state-policy",
+          "name": "Directive Principles of State Policy",
+          "chapter_number": "Civics 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 161,
+              "section": "Directive Principles of State Policy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-history-civics-directive-principles-of-state-policy-welfare-state-dpsp",
+              "name": "Welfare State & DPSP",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 161,
+                  "section": "Directive Principles of State Policy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-history-civics-directive-principles-of-state-policy-welfare-state-dpsp-welfare-state-features-general-gandhian-dpsps-vs-f",
+                  "name": "Welfare State Features, General & Gandhian DPSPs vs Fundamental Rights",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-history-civics-the-constitution-of-india-constituent-assembly-preamble-meaning-of-constitution-constituent-assembly-pream"
+                  ],
+                  "learning_objectives": [
+                    "Contrast justiciable rights with directive principles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 161,
+                      "section": "Directive Principles of State Policy",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "History & Civics"
+      }
+    },
+    {
+      "id": "cisce-class07-geography",
+      "name": "Geography",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class07-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 187,
+          "section": "Geography",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class07-geography-representation-of-geographical-features",
+          "name": "Representation of Geographical Features",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 187,
+              "section": "Representation of Geographical Features",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-representation-of-geographical-features-topographical-sheet-colours-scales-symbols",
+              "name": "Topographical Sheet Colours, Scales & Symbols",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 187,
+                  "section": "Representation of Geographical Features",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-representation-of-geographical-features-topographical-sheet-colours-scales-symbols-toposheet-colours-rf-linear",
+                  "name": "Toposheet Colours, RF & Linear Scales, Distance Measurement & Survey Symbols",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Measure straight and curved map distances"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 187,
+                      "section": "Representation of Geographical Features",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-geography-atmosphere",
+          "name": "Atmosphere",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 188,
+              "section": "Atmosphere",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-atmosphere-layers-greenhouse-effect-global-warming",
+              "name": "Layers, Greenhouse Effect & Global Warming",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 188,
+                  "section": "Atmosphere",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-atmosphere-layers-greenhouse-effect-global-warming-composition-structure-troposphere-to-exosphere-and-ozone-lay",
+                  "name": "Composition & Structure (Troposphere to Exosphere) and Ozone Layer",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify atmospheric layers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 188,
+                      "section": "Atmosphere",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-geography-atmosphere-layers-greenhouse-effect-global-warming-greenhouse-effect-ozone-depletion-causes-global-warming-impa",
+                  "name": "Greenhouse Effect, Ozone Depletion Causes & Global Warming Impacts",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-geography-atmosphere-layers-greenhouse-effect-global-warming-composition-structure-troposphere-to-exosphere-and-ozone-lay"
+                  ],
+                  "learning_objectives": [
+                    "Examine mitigation steps"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 188,
+                      "section": "Atmosphere",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-geography-weather-and-climate",
+          "name": "Weather and Climate",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 189,
+              "section": "Weather and Climate",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-weather-and-climate-elements-instruments-isolines",
+              "name": "Elements, Instruments & Isolines",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 189,
+                  "section": "Weather and Climate",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-weather-and-climate-elements-instruments-isolines-weather-vs-climate-six-weather-elements-weather-instruments-i",
+                  "name": "Weather vs Climate, Six Weather Elements, Weather Instruments, Isohyets & Isotherms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-geography-atmosphere-layers-greenhouse-effect-global-warming-composition-structure-troposphere-to-exosphere-and-ozone-lay"
+                  ],
+                  "learning_objectives": [
+                    "Explain thermometer, barometer, hygrometer, anemometer, rain gauge"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 189,
+                      "section": "Weather and Climate",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-geography-weathering-and-soil-formation",
+          "name": "Weathering and Soil Formation",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 190,
+              "section": "Weathering and Soil Formation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-weathering-and-soil-formation-rocks-weathering-soil-profile",
+              "name": "Rocks, Weathering & Soil Profile",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 190,
+                  "section": "Weathering and Soil Formation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-weathering-and-soil-formation-rocks-weathering-soil-profile-igneous-sedimentary-metamorphic-rocks-mechanical-ch",
+                  "name": "Igneous, Sedimentary & Metamorphic Rocks; Mechanical, Chemical & Biological Weathering",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain soil profile and soil conservation methods"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 190,
+                      "section": "Weathering and Soil Formation",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-geography-industries",
+          "name": "Industries",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 191,
+              "section": "Industries",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-industries-industrial-classification-location-pollution",
+              "name": "Industrial Classification, Location & Pollution",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 191,
+                  "section": "Industries",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-industries-industrial-classification-location-pollution-large-small-cottage-agro-industries-location-factors-ma",
+                  "name": "Large/Small/Cottage/Agro Industries, Location Factors & Major World Industries",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate Iron-Steel, Cotton, IT, Sugar, Shipbuilding, Fishing, Auto hubs; prevention of pollution"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 191,
+                      "section": "Industries",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-geography-energy-and-power-resources",
+          "name": "Energy and Power Resources",
+          "chapter_number": "Theme 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 192,
+              "section": "Energy and Power Resources",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-energy-and-power-resources-renewable-non-renewable-hydroelectric-projects",
+              "name": "Renewable, Non-Renewable & Hydroelectric Projects",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 192,
+                  "section": "Energy and Power Resources",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-energy-and-power-resources-renewable-non-renewable-hydroelectric-projects-solar-wind-hydro-vs-coal-petroleum-ma",
+                  "name": "Solar, Wind, Hydro vs Coal & Petroleum; Major Indian Hydel Projects",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Map Indian hydroelectric projects and discuss conservation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 192,
+                      "section": "Energy and Power Resources",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-geography-study-of-continents-europe-africa-australia-and-antarctica",
+          "name": "Study of Continents: Europe, Africa, Australia and Antarctica",
+          "chapter_number": "Theme 7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 193,
+              "section": "Study of Continents: Europe, Africa, Australia and Antarctica",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-geography-study-of-continents-europe-africa-australia-and-antarctica-four-continents-regional-case-studies",
+              "name": "Four Continents & Regional Case Studies",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 193,
+                  "section": "Study of Continents: Europe, Africa, Australia and Antarctica",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-geography-study-of-continents-europe-africa-australia-and-antarctica-four-continents-regional-case-studies-europe-swiss-tou",
+                  "name": "Europe (Swiss Tourism), Africa (Ghana Cocoa), Australia (Sheep Rearing) & Antarctica",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-geography-representation-of-geographical-features-topographical-sheet-colours-scales-symbols-toposheet-colours-rf-linear"
+                  ],
+                  "learning_objectives": [
+                    "Locate countries, physical features & Antarctica human-void zone"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 193,
+                      "section": "Study of Continents: Europe, Africa, Australia and Antarctica",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Geography"
+      }
+    }
+  ]
+}

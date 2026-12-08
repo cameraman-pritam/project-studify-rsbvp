@@ -1,0 +1,1255 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class07-social-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 7,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+        "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class07-sst-exploring-society-p1-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      },
+      {
+        "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+        "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class07-sst-exploring-society-p2-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Exploring Society: India and Beyond — Grade 7 Part 1 (NCERT)",
+        "Exploring Society: India and Beyond — Grade 7 Part 2 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class07-social-science",
+      "name": "Social Science (Exploring Society: India and Beyond Parts 1 & 2)",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+          "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        },
+        {
+          "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+          "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class07-social-science-geographical-diversity-of-india",
+          "name": "Geographical Diversity of India",
+          "chapter_number": "Part 1 - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-geographical-diversity-of-india-physiographic-divisions-of-india",
+              "name": "Physiographic Divisions of India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-geographical-diversity-of-india-physiographic-divisions-of-india-himalayas-northern-plains-peninsular-plate",
+                  "name": "Himalayas, Northern Plains, Peninsular Plateau, Coastal Plains, and Islands",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate and describe India's major physiographic regions on maps."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-understanding-the-weather",
+          "name": "Understanding the Weather",
+          "chapter_number": "Part 1 - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-understanding-the-weather-elements-and-instruments-of-weather",
+              "name": "Elements and Instruments of Weather",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-understanding-the-weather-elements-and-instruments-of-weather-temperature-atmospheric-pressure-wind-humidit",
+                  "name": "Temperature, Atmospheric Pressure, Wind, Humidity, and Precipitation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain how weather elements are measured and recorded."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-climates-of-india",
+          "name": "Climates of India",
+          "chapter_number": "Part 1 - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-climates-of-india-indian-monsoon-and-climatic-regions",
+              "name": "Indian Monsoon and Climatic Regions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-climates-of-india-indian-monsoon-and-climatic-regions-factors-determining-climate-and-the-monsoon-mechanism",
+                  "name": "Factors Determining Climate and the Monsoon Mechanism",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse seasonal rainfall patterns, regional climates, and climate-livelihood links."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-new-beginnings-cities-and-states",
+          "name": "New Beginnings: Cities and States",
+          "chapter_number": "Part 1 - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-new-beginnings-cities-and-states-second-urbanisation-and-mahajanapadas",
+              "name": "Second Urbanisation and Mahajanapadas",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-new-beginnings-cities-and-states-second-urbanisation-and-mahajanapadas-janapadas-mahajanapadas-and-early-re",
+                  "name": "Janapadas, Mahajanapadas, and Early Republics (Ganas/Sanghas)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace political and urban transformations in the first millennium BCE."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-the-rise-of-empires",
+          "name": "The Rise of Empires",
+          "chapter_number": "Part 1 - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-the-rise-of-empires-mauryan-and-early-empires",
+              "name": "Mauryan and Early Empires",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-the-rise-of-empires-mauryan-and-early-empires-kautilya-chandragupta-maurya-and-ashoka-s-dhamma",
+                  "name": "Kautilya, Chandragupta Maurya, and Ashoka's Dhamma",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-new-beginnings-cities-and-states-second-urbanisation-and-mahajanapadas-janapadas-mahajanapadas-and-early-re"
+                  ],
+                  "learning_objectives": [
+                    "Analyse Mauryan administration, edicts, and imperial expansion."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-the-age-of-reorganisation",
+          "name": "The Age of Reorganisation",
+          "chapter_number": "Part 1 - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-the-age-of-reorganisation-post-mauryan-kingdoms-and-cultural-synthesis",
+              "name": "Post-Mauryan Kingdoms and Cultural Synthesis",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-the-age-of-reorganisation-post-mauryan-kingdoms-and-cultural-synthesis-shungas-satavahanas-indo-greeks-kush",
+                  "name": "Shungas, Satavahanas, Indo-Greeks, Kushanas, and Sangam Age",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-new-beginnings-cities-and-states-second-urbanisation-and-mahajanapadas-janapadas-mahajanapadas-and-early-re"
+                  ],
+                  "learning_objectives": [
+                    "Examine trade, coinage, and regional kingdoms of the post-Mauryan period."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-the-gupta-era-an-age-of-tireless-creativity",
+          "name": "The Gupta Era: An Age of Tireless Creativity",
+          "chapter_number": "Part 1 - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-the-gupta-era-an-age-of-tireless-creativity-gupta-polity-science-art-and-literature",
+              "name": "Gupta Polity, Science, Art, and Literature",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-the-gupta-era-an-age-of-tireless-creativity-gupta-polity-science-art-and-literature-gupta-governance-and-cu",
+                  "name": "Gupta Governance and Cultural Achievements",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-new-beginnings-cities-and-states-second-urbanisation-and-mahajanapadas-janapadas-mahajanapadas-and-early-re"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate contributions in mathematics, astronomy, medicine, metallurgy, and literature."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-how-the-land-becomes-sacred",
+          "name": "How the Land Becomes Sacred",
+          "chapter_number": "Part 1 - Chapter 8",
+          "component_type": "theory",
+          "discipline": "Theme C — Cultural Heritage",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-how-the-land-becomes-sacred-sacred-geography-and-cultural-integration",
+              "name": "Sacred Geography and Cultural Integration",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-how-the-land-becomes-sacred-sacred-geography-and-cultural-integration-pilgrimage-networks-rivers-mountains",
+                  "name": "Pilgrimage Networks, Rivers, Mountains, and Shared Heritage",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand how sacred sites fostered cultural exchange across India."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-from-the-rulers-to-the-ruled-types-of-governments",
+          "name": "From the Rulers to the Ruled: Types of Governments",
+          "chapter_number": "Part 1 - Chapter 9",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-from-the-rulers-to-the-ruled-types-of-governments-forms-of-government",
+              "name": "Forms of Government",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-from-the-rulers-to-the-ruled-types-of-governments-forms-of-government-monarchy-dictatorship-oligarchy-and-d",
+                  "name": "Monarchy, Dictatorship, Oligarchy, and Democracy",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare different forms of government and key features of democracy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-the-constitution-of-india-an-introduction",
+          "name": "The Constitution of India — An Introduction",
+          "chapter_number": "Part 1 - Chapter 10",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-the-constitution-of-india-an-introduction-constitutional-foundations",
+              "name": "Constitutional Foundations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-the-constitution-of-india-an-introduction-constitutional-foundations-making-of-the-constitution-preamble-fu",
+                  "name": "Making of the Constitution, Preamble, Fundamental Rights, and Duties",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-from-the-rulers-to-the-ruled-types-of-governments-forms-of-government-monarchy-dictatorship-oligarchy-and-d"
+                  ],
+                  "learning_objectives": [
+                    "Explain core Constitutional values: justice, liberty, equality, and fraternity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-from-barter-to-money",
+          "name": "From Barter to Money",
+          "chapter_number": "Part 1 - Chapter 11",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-from-barter-to-money-evolution-of-money",
+              "name": "Evolution of Money",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-from-barter-to-money-evolution-of-money-limitations-of-barter-and-functions-of-money",
+                  "name": "Limitations of Barter and Functions of Money",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain double coincidence of wants and evolution from commodity/metallic coins to digital money."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-understanding-markets",
+          "name": "Understanding Markets",
+          "chapter_number": "Part 1 - Chapter 12",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-understanding-markets-markets-price-discovery-and-supply-chains",
+              "name": "Markets, Price Discovery, and Supply Chains",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-understanding-markets-markets-price-discovery-and-supply-chains-types-of-markets-weekly-retail-wholesale-on",
+                  "name": "Types of Markets (Weekly, Retail, Wholesale, Online)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-from-barter-to-money-evolution-of-money-limitations-of-barter-and-functions-of-money"
+                  ],
+                  "learning_objectives": [
+                    "Examine how buyers, sellers, and intermediaries interact in markets."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-the-story-of-indian-farming",
+          "name": "The Story of Indian Farming",
+          "chapter_number": "Part 2 - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-the-story-of-indian-farming-agriculture-in-india",
+              "name": "Agriculture in India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-the-story-of-indian-farming-agriculture-in-india-cropping-seasons-soils-irrigation-and-sustainable-farming",
+                  "name": "Cropping Seasons, Soils, Irrigation, and Sustainable Farming",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse agricultural diversity, challenges, and food security in India."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-india-and-her-neighbours",
+          "name": "India and Her Neighbours",
+          "chapter_number": "Part 2 - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-india-and-her-neighbours-regional-geography-and-ties",
+              "name": "Regional Geography and Ties",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-india-and-her-neighbours-regional-geography-and-ties-geographical-historical-and-cultural-links-with-neighb",
+                  "name": "Geographical, Historical, and Cultural Links with Neighbouring Countries",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify India's land and maritime neighbours and shared regional ties."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-empires-and-kingdoms-6th-to-10th-centuries",
+          "name": "Empires and Kingdoms: 6th to 10th Centuries",
+          "chapter_number": "Part 2 - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-empires-and-kingdoms-6th-to-10th-centuries-early-medieval-regional-kingdoms",
+              "name": "Early Medieval Regional Kingdoms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-empires-and-kingdoms-6th-to-10th-centuries-early-medieval-regional-kingdoms-harshavardhana-pallavas-chaluky",
+                  "name": "Harshavardhana, Pallavas, Chalukyas, Rashtrakutas, Palas, and Cholas",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace political dynamics, temple architecture, and local self-governance."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-turning-tides-11th-and-12th-centuries",
+          "name": "Turning Tides: 11th and 12th Centuries",
+          "chapter_number": "Part 2 - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-turning-tides-11th-and-12th-centuries-transitions-in-the-11th-12th-centuries",
+              "name": "Transitions in the 11th-12th Centuries",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-turning-tides-11th-and-12th-centuries-transitions-in-the-11th-12th-centuries-political-shifts-invasions-and",
+                  "name": "Political Shifts, Invasions, and Cultural Developments",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse regional powers and socio-political transformations prior to the Delhi Sultanate."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-india-a-home-to-many",
+          "name": "India, a Home to Many",
+          "chapter_number": "Part 2 - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Theme C — Cultural Heritage",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-india-a-home-to-many-migration-cultural-assimilation-and-pluralism",
+              "name": "Migration, Cultural Assimilation, and Pluralism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-india-a-home-to-many-migration-cultural-assimilation-and-pluralism-communities-settling-in-india-and-cultur",
+                  "name": "Communities Settling in India and Cultural Exchange",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore how diverse communities became part of India's composite heritage."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-the-state-the-government-and-you",
+          "name": "The State, the Government, and You",
+          "chapter_number": "Part 2 - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-the-state-the-government-and-you-state-government-and-citizen-rights",
+              "name": "State Government and Citizen Rights",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-the-state-the-government-and-you-state-government-and-citizen-rights-state-legislature-executive-public-ser",
+                  "name": "State Legislature, Executive, Public Services, and Civic Engagement",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-from-the-rulers-to-the-ruled-types-of-governments-forms-of-government-monarchy-dictatorship-oligarchy-and-d"
+                  ],
+                  "learning_objectives": [
+                    "Explain how state governments function and deliver public welfare."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-infrastructure-engine-of-india-s-development",
+          "name": "Infrastructure: Engine of India's Development",
+          "chapter_number": "Part 2 - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-infrastructure-engine-of-india-s-development-physical-and-social-infrastructure",
+              "name": "Physical and Social Infrastructure",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-infrastructure-engine-of-india-s-development-physical-and-social-infrastructure-transport-energy-digital-he",
+                  "name": "Transport, Energy, Digital, Health, and Education Infrastructure",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate how infrastructure supports economic and human development."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-social-science-banks-and-the-magic-of-finance",
+          "name": "Banks and the Magic of Finance",
+          "chapter_number": "Part 2 - Chapter 8",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-social-science-banks-and-the-magic-of-finance-banking-savings-and-credit",
+              "name": "Banking, Savings, and Credit",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-social-science-banks-and-the-magic-of-finance-banking-savings-and-credit-functions-of-banks-deposits-loans-interest-and-di",
+                  "name": "Functions of Banks, Deposits, Loans, Interest, and Digital Payments",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-social-science-from-barter-to-money-evolution-of-money-limitations-of-barter-and-functions-of-money"
+                  ],
+                  "learning_objectives": [
+                    "Understand how banks intermediate savings and credit safely."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 7 Part 2 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

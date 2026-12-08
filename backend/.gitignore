@@ -1,1 +1,6 @@
 /datasets
+third_party/
+build/
+*.db
+*.db-wal
+*.db-shm

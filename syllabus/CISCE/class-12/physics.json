@@ -1,0 +1,1025 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class12-physics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2027",
+    "publication_year": "2026",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "861",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 15,
+    "internal_assessment_marks": 15,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I: Theory (3 hours)",
+          "component_type": "theory",
+          "marks": 70,
+          "notes": "SI units compulsory; grouped weightages sum to 70."
+        },
+        {
+          "name": "Paper II: Practical Examination (3 hours)",
+          "component_type": "practical",
+          "marks": 15,
+          "notes": "Experiments and graph analysis."
+        },
+        {
+          "name": "Project Work",
+          "component_type": "internal_assessment",
+          "marks": 10,
+          "notes": "Assessed by Visiting Examiner in Class XII."
+        },
+        {
+          "name": "Practical File",
+          "component_type": "internal_assessment",
+          "marks": 5,
+          "notes": "Annual lab record."
+        }
+      ],
+      "passing_criteria": "ISC elective Physics (861); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2027-physics",
+        "document_title": "ISC 2027 Physics (861) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2027-physics.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class12-physics",
+      "name": "Physics (861)",
+      "canonical_subject": "Physics",
+      "subject_code": "861",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 15,
+      "internal_assessment_marks": 15,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2027-physics",
+          "document_title": "ISC 2027 Physics (861) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+          "page": 15,
+          "section": "Physics (861)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class12-physics-electrostatics",
+          "name": "Electrostatics",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 16,
+              "section": "Electrostatics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-electrostatics-coulomb-s-law-gauss-s-theorem-potential-capacitors",
+              "name": "Coulomb's Law, Gauss's Theorem, Potential & Capacitors",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 16,
+                  "section": "Electrostatics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-electrostatics-coulomb-s-law-gauss-s-theorem-potential-capacitors-electric-charge-coulomb-s-law-field-lines-elect",
+                  "name": "Electric Charge, Coulomb's Law, Field Lines, Electric Dipole, Torque & Gauss's Theorem Applications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Find E for line, sheet, and spherical shell"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 16,
+                      "section": "Electrostatics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-electrostatics-coulomb-s-law-gauss-s-theorem-potential-capacitors-electrostatic-potential-potential-energy-dielec",
+                  "name": "Electrostatic Potential, Potential Energy, Dielectrics & Parallel Plate Capacitors",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-electrostatics-coulomb-s-law-gauss-s-theorem-potential-capacitors-electric-charge-coulomb-s-law-field-lines-elect"
+                  ],
+                  "learning_objectives": [
+                    "Derive series/parallel C, U=1/2CV^2, C'=e0A/(d-t+t/er)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 16,
+                      "section": "Electrostatics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-current-electricity",
+          "name": "Current Electricity",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 17,
+              "section": "Current Electricity",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-current-electricity-drift-velocity-ohm-s-law-kirchhoff-potentiometer",
+              "name": "Drift Velocity, Ohm's Law, Kirchhoff & Potentiometer",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 17,
+                  "section": "Current Electricity",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-current-electricity-drift-velocity-ohm-s-law-kirchhoff-potentiometer-drift-velocity-mobility-i-neav-d-vector-j-si",
+                  "name": "Drift Velocity, Mobility, I=neAv_d, Vector J=sigma E, Cells Grouping & Internal Resistance",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-electrostatics-coulomb-s-law-gauss-s-theorem-potential-capacitors-electric-charge-coulomb-s-law-field-lines-elect"
+                  ],
+                  "learning_objectives": [
+                    "Analyze temperature dependence of resistivity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 17,
+                      "section": "Current Electricity",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-current-electricity-drift-velocity-ohm-s-law-kirchhoff-potentiometer-kirchhoff-s-laws-wheatstone-bridge-metre-bri",
+                  "name": "Kirchhoff's Laws, Wheatstone Bridge, Metre Bridge & Potentiometer Applications",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-current-electricity-drift-velocity-ohm-s-law-kirchhoff-potentiometer-drift-velocity-mobility-i-neav-d-vector-j-si"
+                  ],
+                  "learning_objectives": [
+                    "Measure EMF ratio and internal resistance"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 17,
+                      "section": "Current Electricity",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-magnetic-effects-of-current-and-magnetism",
+          "name": "Magnetic Effects of Current and Magnetism",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 18,
+              "section": "Magnetic Effects of Current and Magnetism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials",
+              "name": "Biot-Savart, Ampere's Law, Galvanometer & Magnetic Materials",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 18,
+                  "section": "Magnetic Effects of Current and Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials-oersted-biot-sav",
+                  "name": "Oersted, Biot-Savart Law, Ampere's Circuital Law, Lorentz Force & Moving Coil Galvanometer",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-current-electricity-drift-velocity-ohm-s-law-kirchhoff-potentiometer-drift-velocity-mobility-i-neav-d-vector-j-si"
+                  ],
+                  "learning_objectives": [
+                    "Convert galvanometer to ammeter and voltmeter"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 18,
+                      "section": "Magnetic Effects of Current and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials-magnetic-dipole",
+                  "name": "Magnetic Dipole, Dia/Para/Ferromagnetic Susceptibility, Curie's Law, Hysteresis & Electromagnets",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials-oersted-biot-sav"
+                  ],
+                  "learning_objectives": [
+                    "Compare retentivity and coercivity on B-H loop"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 18,
+                      "section": "Magnetic Effects of Current and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-electromagnetic-induction-and-alternating-currents",
+          "name": "Electromagnetic Induction and Alternating Currents",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 20,
+              "section": "Electromagnetic Induction and Alternating Currents",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-electromagnetic-induction-and-alternating-currents-faraday-lenz-laws-self-mutual-inductance-ac-circuits",
+              "name": "Faraday/Lenz Laws, Self/Mutual Inductance & AC Circuits",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 20,
+                  "section": "Electromagnetic Induction and Alternating Currents",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-electromagnetic-induction-and-alternating-currents-faraday-lenz-laws-self-mutual-inductance-ac-circuits-faraday-s-laws-l",
+                  "name": "Faraday's Laws, Lenz's Law, Motional EMF, Eddy Currents, Self/Mutual Inductance & Transformers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials-oersted-biot-sav"
+                  ],
+                  "learning_objectives": [
+                    "Derive solenoid L and coaxial M"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 20,
+                      "section": "Electromagnetic Induction and Alternating Currents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-electromagnetic-induction-and-alternating-currents-faraday-lenz-laws-self-mutual-inductance-ac-circuits-ac-rms-mean-valu",
+                  "name": "AC RMS/Mean Values, Phasors, Series LCR Circuit, Impedance Z, Resonance, Q-Factor & AC Generator",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials-oersted-biot-sav"
+                  ],
+                  "learning_objectives": [
+                    "Compute wattless current and power factor cos phi"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 20,
+                      "section": "Electromagnetic Induction and Alternating Currents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-electromagnetic-waves",
+          "name": "Electromagnetic Waves",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 2,
+              "total_exam_marks": 70,
+              "weightage_percent": 2.86,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 21,
+                  "section": "Electromagnetic Waves",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 21,
+              "section": "Electromagnetic Waves",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-electromagnetic-waves-displacement-current-em-spectrum",
+              "name": "Displacement Current & EM Spectrum",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 21,
+                  "section": "Electromagnetic Waves",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-electromagnetic-waves-displacement-current-em-spectrum-displacement-current-transverse-nature-em-spectrum-radio-t",
+                  "name": "Displacement Current, Transverse Nature & EM Spectrum (Radio to Gamma Production/Uses)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-magnetic-effects-of-current-and-magnetism-biot-savart-ampere-s-law-galvanometer-magnetic-materials-oersted-biot-sav"
+                  ],
+                  "learning_objectives": [
+                    "Order EM regions by frequency and wavelength"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 21,
+                      "section": "Electromagnetic Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-optics",
+          "name": "Optics",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 18,
+              "total_exam_marks": 70,
+              "weightage_percent": 25.71,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 21,
+                  "section": "Optics",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 21,
+              "section": "Optics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-optics-ray-optics-optical-instruments",
+              "name": "Ray Optics & Optical Instruments",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 21,
+                  "section": "Optics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-optics-ray-optics-optical-instruments-spherical-mirrors-snell-s-law-tir-prism-minimum-deviation-spherical-refract",
+                  "name": "Spherical Mirrors, Snell's Law, TIR, Prism Minimum Deviation, Spherical Refraction & Lens Maker Formula",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Derive lens/mirror formulae and lens-mirror combinations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 21,
+                      "section": "Optics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-optics-ray-optics-optical-instruments-simple-compound-microscopes-and-astronomical-telescopes-refracting-reflecti",
+                  "name": "Simple & Compound Microscopes and Astronomical Telescopes (Refracting & Reflecting)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-optics-ray-optics-optical-instruments-spherical-mirrors-snell-s-law-tir-prism-minimum-deviation-spherical-refract"
+                  ],
+                  "learning_objectives": [
+                    "Derive magnifying powers at D and infinity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 21,
+                      "section": "Optics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class12-physics-optics-wave-optics-huygens-interference-diffraction",
+              "name": "Wave Optics (Huygens, Interference & Diffraction)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 22,
+                  "section": "Optics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-optics-wave-optics-huygens-interference-diffraction-huygens-principle-reflection-refraction-proofs-young-s-double",
+                  "name": "Huygens' Principle (Reflection/Refraction Proofs), Young's Double Slit Interference & Single-Slit Diffraction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-optics-ray-optics-optical-instruments-spherical-mirrors-snell-s-law-tir-prism-minimum-deviation-spherical-refract"
+                  ],
+                  "learning_objectives": [
+                    "Derive fringe width beta=D*lambda/d and central maximum width"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 22,
+                      "section": "Optics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-dual-nature-of-radiation-and-matter",
+          "name": "Dual Nature of Radiation and Matter",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 23,
+                  "section": "Dual Nature of Radiation and Matter",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 23,
+              "section": "Dual Nature of Radiation and Matter",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-dual-nature-of-radiation-and-matter-photoelectric-effect-de-broglie-matter-waves",
+              "name": "Photoelectric Effect & de Broglie Matter Waves",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 23,
+                  "section": "Dual Nature of Radiation and Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-dual-nature-of-radiation-and-matter-photoelectric-effect-de-broglie-matter-waves-einstein-s-photoelectric-equatio",
+                  "name": "Einstein's Photoelectric Equation, Hertz/Lenard Facts & Stopping Potential Graph",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-optics-ray-optics-optical-instruments-spherical-mirrors-snell-s-law-tir-prism-minimum-deviation-spherical-refract"
+                  ],
+                  "learning_objectives": [
+                    "Determine Planck's constant h from Vs vs frequency"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 23,
+                      "section": "Dual Nature of Radiation and Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-dual-nature-of-radiation-and-matter-photoelectric-effect-de-broglie-matter-waves-de-broglie-wavelength-lambda-h-m",
+                  "name": "de Broglie Wavelength (lambda=h/mv) & Davisson-Germer Electron Diffraction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-dual-nature-of-radiation-and-matter-photoelectric-effect-de-broglie-matter-waves-einstein-s-photoelectric-equatio"
+                  ],
+                  "learning_objectives": [
+                    "Explain wave-particle duality"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 23,
+                      "section": "Dual Nature of Radiation and Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-atoms-and-nuclei",
+          "name": "Atoms and Nuclei",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 70,
+              "weightage_percent": 8.57,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 23,
+                  "section": "Atoms and Nuclei",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 23,
+              "section": "Atoms and Nuclei",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-atoms-and-nuclei-bohr-atom-binding-energy-fission-fusion",
+              "name": "Bohr Atom, Binding Energy, Fission & Fusion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 23,
+                  "section": "Atoms and Nuclei",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-atoms-and-nuclei-bohr-atom-binding-energy-fission-fusion-geiger-marsden-alpha-scattering-bohr-model-radius-veloci",
+                  "name": "Geiger-Marsden Alpha Scattering, Bohr Model (Radius, Velocity, Energy) & Hydrogen Spectral Series",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-dual-nature-of-radiation-and-matter-photoelectric-effect-de-broglie-matter-waves-einstein-s-photoelectric-equatio"
+                  ],
+                  "learning_objectives": [
+                    "Compute emission lines across Lyman-Pfund series"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 23,
+                      "section": "Atoms and Nuclei",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-atoms-and-nuclei-bohr-atom-binding-energy-fission-fusion-mass-defect-binding-energy-per-nucleon-curve-fission-rea",
+                  "name": "Mass Defect, Binding Energy per Nucleon Curve, Fission Reactor & Thermonuclear Fusion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-atoms-and-nuclei-bohr-atom-binding-energy-fission-fusion-geiger-marsden-alpha-scattering-bohr-model-radius-veloci"
+                  ],
+                  "learning_objectives": [
+                    "Calculate Q-values (~200 MeV fission)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 23,
+                      "section": "Atoms and Nuclei",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-electronic-devices",
+          "name": "Electronic Devices",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 24,
+                  "section": "Electronic Devices",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 24,
+              "section": "Electronic Devices",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-electronic-devices-semiconductors-diodes-rectifiers-zener-regulator",
+              "name": "Semiconductors, Diodes, Rectifiers & Zener Regulator",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 24,
+                  "section": "Electronic Devices",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-electronic-devices-semiconductors-diodes-rectifiers-zener-regulator-energy-bands-conductors-insulators-semiconduc",
+                  "name": "Energy Bands (Conductors/Insulators/Semiconductors), Intrinsic/Extrinsic p-n Junction & I-V Curve",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-dual-nature-of-radiation-and-matter-photoelectric-effect-de-broglie-matter-waves-einstein-s-photoelectric-equatio"
+                  ],
+                  "learning_objectives": [
+                    "Explain depletion layer and barrier potential"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 24,
+                      "section": "Electronic Devices",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-physics-electronic-devices-semiconductors-diodes-rectifiers-zener-regulator-half-full-wave-rectifiers-led-photodiode-sola",
+                  "name": "Half/Full Wave Rectifiers, LED, Photodiode, Solar Cell & Zener Diode Voltage Regulator",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-physics-current-electricity-drift-velocity-ohm-s-law-kirchhoff-potentiometer-drift-velocity-mobility-i-neav-d-vector-j-si"
+                  ],
+                  "learning_objectives": [
+                    "Note bridge rectifier of 4 diodes excluded"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 24,
+                      "section": "Electronic Devices",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-physics-paper-ii-practical-work-project-work-practical-file",
+          "name": "Paper II: Practical Work, Project Work & Practical File",
+          "chapter_number": "II",
+          "component_type": "mixed",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 100,
+              "weightage_percent": 30.0,
+              "status": "officially_verified",
+              "notes": "Paper II Practical (15m) + Project Work (10m) + Practical File (5m) = 30 marks.",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 24,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-physics",
+              "document_title": "ISC 2027 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+              "page": 24,
+              "section": "Paper II: Practical Work, Project Work & Practical File",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-physics-paper-ii-practical-work-project-work-practical-file-12-required-experiments-optics-electricity-6-demonstrations",
+              "name": "12 Required Experiments (Optics & Electricity) + 6 Demonstrations",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 25,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-paper-ii-practical-work-project-work-practical-file-12-required-experiments-optics-electricity-6-demonstrations-convex-concave-l",
+                  "name": "Convex/Concave Lens & Mirror u-v Graphs, Metre Bridge, Ohm's Law & Potentiometer",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practical paper (3h, 15 marks) includes 1 mandatory best-fit graph"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 25,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class12-physics-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m",
+              "name": "Project Work (10m) & Practical File (5m)",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-physics",
+                  "document_title": "ISC 2027 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                  "page": 26,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-physics-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m-theory-model-investigatory",
+                  "name": "Theory/Model/Investigatory Project & Practical File Evaluated by Visiting Examiner",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks Project + 5 marks Practical File = 15 marks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-physics",
+                      "document_title": "ISC 2027 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
+                      "page": 26,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

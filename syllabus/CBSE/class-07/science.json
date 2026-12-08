@@ -1,0 +1,990 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class07-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 7,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class07-science-curiosity-2026-27",
+        "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class07-science-curiosity-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Curiosity: Textbook of Science for Grade 7 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class07-science",
+      "name": "Science (Curiosity)",
+      "canonical_subject": "Science",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class07-science-curiosity-2026-27",
+          "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class07-science-the-ever-evolving-world-of-science",
+          "name": "The Ever-Evolving World of Science",
+          "chapter_number": "Chapter 1",
+          "component_type": "theory",
+          "discipline": "Nature of Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-the-ever-evolving-world-of-science-scientific-inquiry-and-interdisciplinarity",
+              "name": "Scientific Inquiry and Interdisciplinarity",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-the-ever-evolving-world-of-science-scientific-inquiry-and-interdisciplinarity-science-as-an-evolving-process-of-di",
+                  "name": "Science as an Evolving Process of Discovery",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Appreciate interconnections across physics, chemistry, biology, and earth science (non-evaluative overview)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-exploring-substances-acidic-basic-and-neutral",
+          "name": "Exploring Substances: Acidic, Basic, and Neutral",
+          "chapter_number": "Chapter 2",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-exploring-substances-acidic-basic-and-neutral-acids-bases-indicators-and-neutralisation",
+              "name": "Acids, Bases, Indicators, and Neutralisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-exploring-substances-acidic-basic-and-neutral-acids-bases-indicators-and-neutralisation-natural-and-synthetic-acid",
+                  "name": "Natural and Synthetic Acid-Base Indicators",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Test substances using litmus, turmeric, and China rose indicators."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-exploring-substances-acidic-basic-and-neutral-acids-bases-indicators-and-neutralisation-neutralisation-reactions-a",
+                  "name": "Neutralisation Reactions and Everyday Applications",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-exploring-substances-acidic-basic-and-neutral-acids-bases-indicators-and-neutralisation-natural-and-synthetic-acid"
+                  ],
+                  "learning_objectives": [
+                    "Explain neutralisation in antacids, soil treatment, and industrial waste."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-electricity-circuits-and-their-components",
+          "name": "Electricity: Circuits and their Components",
+          "chapter_number": "Chapter 3",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-electricity-circuits-and-their-components-electric-circuits-and-effects",
+              "name": "Electric Circuits and Effects",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-electricity-circuits-and-their-components-electric-circuits-and-effects-electric-cell-bulb-switch-and-circuit-symb",
+                  "name": "Electric Cell, Bulb, Switch, and Circuit Symbols",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Draw standard circuit diagrams and distinguish conductors from insulators."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-electricity-circuits-and-their-components-electric-circuits-and-effects-heating-and-magnetic-effects-of-electric-c",
+                  "name": "Heating and Magnetic Effects of Electric Current",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-electricity-circuits-and-their-components-electric-circuits-and-effects-electric-cell-bulb-switch-and-circuit-symb"
+                  ],
+                  "learning_objectives": [
+                    "Explain electric fuses, heating elements, and electromagnets."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-the-world-of-metals-and-non-metals",
+          "name": "The World of Metals and Non-metals",
+          "chapter_number": "Chapter 4",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-the-world-of-metals-and-non-metals-properties-of-metals-and-non-metals",
+              "name": "Properties of Metals and Non-Metals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-the-world-of-metals-and-non-metals-properties-of-metals-and-non-metals-physical-properties-malleability-ductility",
+                  "name": "Physical Properties: Malleability, Ductility, Conductivity, Sonority",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Differentiate metals and non-metals by physical properties."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-the-world-of-metals-and-non-metals-properties-of-metals-and-non-metals-chemical-reactions-with-oxygen-and-water-ru",
+                  "name": "Chemical Reactions with Oxygen and Water; Rusting and Prevention",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-the-world-of-metals-and-non-metals-properties-of-metals-and-non-metals-physical-properties-malleability-ductility"
+                  ],
+                  "learning_objectives": [
+                    "Compare metal/non-metal oxides and explain corrosion prevention."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-changes-around-us-physical-and-chemical",
+          "name": "Changes Around Us: Physical and Chemical",
+          "chapter_number": "Chapter 5",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-changes-around-us-physical-and-chemical-physical-vs-chemical-changes",
+              "name": "Physical vs Chemical Changes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-changes-around-us-physical-and-chemical-physical-vs-chemical-changes-reversible-physical-changes-and-crystallisati",
+                  "name": "Reversible Physical Changes and Crystallisation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify physical changes where no new substance forms."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-changes-around-us-physical-and-chemical-physical-vs-chemical-changes-chemical-changes-indicators-of-reaction-and-r",
+                  "name": "Chemical Changes, Indicators of Reaction, and Rusting",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-changes-around-us-physical-and-chemical-physical-vs-chemical-changes-reversible-physical-changes-and-crystallisati"
+                  ],
+                  "learning_objectives": [
+                    "Recognise chemical changes involving new substance formation, gas evolution, or colour change."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-adolescence-a-stage-of-growth-and-change",
+          "name": "Adolescence: A Stage of Growth and Change",
+          "chapter_number": "Chapter 6",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-adolescence-a-stage-of-growth-and-change-puberty-health-and-well-being",
+              "name": "Puberty, Health, and Well-Being",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-adolescence-a-stage-of-growth-and-change-puberty-health-and-well-being-physical-and-emotional-changes-during-adole",
+                  "name": "Physical and Emotional Changes During Adolescence",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe puberty changes, secondary sexual characteristics, and hormonal roles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-adolescence-a-stage-of-growth-and-change-puberty-health-and-well-being-adolescent-nutrition-hygiene-and-life-skill",
+                  "name": "Adolescent Nutrition, Hygiene, and Life Skills",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand balanced nutrition, personal hygiene, and mental well-being."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-heat-transfer-in-nature",
+          "name": "Heat Transfer in Nature",
+          "chapter_number": "Chapter 7",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-heat-transfer-in-nature-modes-of-heat-transfer",
+              "name": "Modes of Heat Transfer",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-heat-transfer-in-nature-modes-of-heat-transfer-conduction-in-solids-conductors-and-insulators",
+                  "name": "Conduction in Solids (Conductors and Insulators)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain heat conduction and everyday applications of conductors/insulators."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-heat-transfer-in-nature-modes-of-heat-transfer-convection-in-fluids-land-and-sea-breezes-and-radiation",
+                  "name": "Convection in Fluids (Land and Sea Breezes) and Radiation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-heat-transfer-in-nature-modes-of-heat-transfer-conduction-in-solids-conductors-and-insulators"
+                  ],
+                  "learning_objectives": [
+                    "Explain convection currents, land/sea breezes, and thermal radiation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-measurement-of-time-and-motion",
+          "name": "Measurement of Time and Motion",
+          "chapter_number": "Chapter 8",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-measurement-of-time-and-motion-timekeeping-and-speed",
+              "name": "Timekeeping and Speed",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-measurement-of-time-and-motion-timekeeping-and-speed-simple-pendulum-and-units-of-time",
+                  "name": "Simple Pendulum and Units of Time",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Determine time period of a simple pendulum and use SI units of time."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-measurement-of-time-and-motion-timekeeping-and-speed-speed-uniform-vs-non-uniform-motion-and-distance-time-graphs",
+                  "name": "Speed, Uniform vs Non-Uniform Motion, and Distance-Time Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-measurement-of-time-and-motion-timekeeping-and-speed-simple-pendulum-and-units-of-time"
+                  ],
+                  "learning_objectives": [
+                    "Calculate speed and plot/interpret distance-time graphs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-life-processes-in-animals",
+          "name": "Life Processes in Animals",
+          "chapter_number": "Chapter 9",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-life-processes-in-animals-animal-nutrition-respiration-circulation-and-excretion",
+              "name": "Animal Nutrition, Respiration, Circulation, and Excretion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-life-processes-in-animals-animal-nutrition-respiration-circulation-and-excretion-human-digestive-system-and-rumina",
+                  "name": "Human Digestive System and Ruminant Digestion",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace ingestion, digestion, absorption, and egestion in animals."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-life-processes-in-animals-animal-nutrition-respiration-circulation-and-excretion-respiration-circulatory-system-an",
+                  "name": "Respiration, Circulatory System, and Excretion",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain breathing vs cellular respiration, blood transport, and excretory organs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-life-processes-in-plants",
+          "name": "Life Processes in Plants",
+          "chapter_number": "Chapter 10",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-life-processes-in-plants-plant-nutrition-transport-and-reproduction",
+              "name": "Plant Nutrition, Transport, and Reproduction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-life-processes-in-plants-plant-nutrition-transport-and-reproduction-photosynthesis-and-modes-of-nutrition-in-plant",
+                  "name": "Photosynthesis and Modes of Nutrition in Plants",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain autotrophic nutrition, stomata, and heterotrophic plants."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-life-processes-in-plants-plant-nutrition-transport-and-reproduction-transport-of-water-minerals-and-plant-respirat",
+                  "name": "Transport of Water/Minerals and Plant Respiration",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe xylem/phloem transport and gas exchange in plants."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-light-shadows-and-reflections",
+          "name": "Light: Shadows and Reflections",
+          "chapter_number": "Chapter 11",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-light-shadows-and-reflections-rectilinear-propagation-and-reflection",
+              "name": "Rectilinear Propagation and Reflection",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-light-shadows-and-reflections-rectilinear-propagation-and-reflection-transparent-translucent-opaque-objects-and-sh",
+                  "name": "Transparent, Translucent, Opaque Objects and Shadows",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain shadow formation and pinhole camera using rectilinear propagation of light."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-light-shadows-and-reflections-rectilinear-propagation-and-reflection-reflection-in-plane-mirrors-and-lateral-inver",
+                  "name": "Reflection in Plane Mirrors and Lateral Inversion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-light-shadows-and-reflections-rectilinear-propagation-and-reflection-transparent-translucent-opaque-objects-and-sh"
+                  ],
+                  "learning_objectives": [
+                    "Describe characteristics of images formed by plane mirrors."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-science-earth-moon-and-the-sun",
+          "name": "Earth, Moon, and the Sun",
+          "chapter_number": "Chapter 12",
+          "component_type": "theory",
+          "discipline": "Astronomy / Earth Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-science-earth-moon-and-the-sun-earth-moon-sun-system",
+              "name": "Earth-Moon-Sun System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-science-earth-moon-and-the-sun-earth-moon-sun-system-rotation-revolution-and-seasons",
+                  "name": "Rotation, Revolution, and Seasons",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain day-night cycle and seasonal changes due to Earth's axial tilt."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-science-earth-moon-and-the-sun-earth-moon-sun-system-phases-of-the-moon-and-solar-lunar-eclipses",
+                  "name": "Phases of the Moon and Solar/Lunar Eclipses",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-science-light-shadows-and-reflections-rectilinear-propagation-and-reflection-transparent-translucent-opaque-objects-and-sh"
+                  ],
+                  "learning_objectives": [
+                    "Explain lunar phases and eclipse geometry using shadows."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

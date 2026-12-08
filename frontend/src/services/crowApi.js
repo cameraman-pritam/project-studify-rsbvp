@@ -1,24 +1,220 @@
-import { getAllChaptersForSyllabus, getSyllabusById } from "@/data/syllabi"
+import { getAllChaptersForSyllabus } from "@/data/syllabi"
 
-const CROW_API_BASE = "http://localhost:8080/api/v1"
+export const API_ORIGIN = (
+  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8080"
+).replace(/\/+$/, "")
+
+export const CROW_API_BASE = `${API_ORIGIN}/api/v1`
+
+async function apiRequest(path, options = {}) {
+  const url = `${CROW_API_BASE}${path}`
+  const config = {
+    headers: {
+      "Content-Type": "application/json",
+      ...(options.headers || {}),
+    },
+    signal: options.signal || AbortSignal.timeout(options.timeoutMs || 15000),
+    ...options,
+  }
+
+  let res
+  try {
+    res = await fetch(url, config)
+  } catch (err) {
+    const error = new Error(
+      `Cannot reach Crow C++ backend at ${API_ORIGIN}: ${err?.message || "Network error"}`
+    )
+    error.code = "BACKEND_UNREACHABLE"
+    throw error
+  }
+
+  const contentType = res.headers.get("content-type") || ""
+  const data = contentType.includes("application/json")
+    ? await res.json().catch(() => ({}))
+    : await res.text().catch(() => "")
+
+  if (!res.ok) {
+    const msg =
+      data?.error?.message ||
+      data?.message ||
+      `Backend request failed with HTTP ${res.status}`
+    const error = new Error(msg)
+    error.status = res.status
+    error.code = data?.error?.code || `HTTP_${res.status}`
+    error.details = data
+    throw error
+  }
+
+  return data
+}
+
+// ============================================================================
+// System & ANN Endpoints
+// ============================================================================
 
 export async function checkBackendHealth() {
+  const started = performance.now()
   try {
-    const res = await fetch(`${CROW_API_BASE}/health`, { method: "GET", signal: AbortSignal.timeout(1200) })
-    if (res.ok) {
-      const data = await res.json()
-      return { connected: true, engine: "C++ Crow Daemon (On-Device Localhost:8080)", latencyMs: 4, ...data }
+    const data = await apiRequest("/health", { method: "GET", timeoutMs: 2500 })
+    const latencyMs = Math.max(1, Math.round(performance.now() - started))
+    return {
+      connected: true,
+      latencyMs,
+      ...data,
     }
-  } catch {
-    // Offline local simulation fallback
-  }
-  return {
-    connected: false,
-    engine: "Local-First Fallback Engine (Wasm/JS Graph Core)",
-    latencyMs: 1,
-    mode: "offline",
+  } catch (err) {
+    return {
+      connected: false,
+      server_ready: false,
+      ann_ready: false,
+      scheduling_engine_ready: false,
+      database_ready: false,
+      engine: "Disconnected (Backend Offline)",
+      error: err.message,
+      mode: "offline",
+    }
   }
 }
+
+export function getBackendInfo() {
+  return apiRequest("/info", { method: "GET" })
+}
+
+export function getAnswerModelStatus() {
+  return apiRequest("/answers/status", { method: "GET" })
+}
+
+export function compareAnswersWithAnn({ referenceAnswer, studentAnswer }) {
+  return apiRequest("/answers/compare", {
+    method: "POST",
+    body: JSON.stringify({
+      reference_answer: referenceAnswer,
+      student_answer: studentAnswer,
+    }),
+  })
+}
+
+// ============================================================================
+// Syllabus Endpoints
+// ============================================================================
+
+export function fetchSyllabiList() {
+  return apiRequest("/syllabi", { method: "GET" })
+}
+
+export function fetchSyllabusDetail(syllabusId) {
+  return apiRequest(`/syllabi/${encodeURIComponent(syllabusId)}`, { method: "GET" })
+}
+
+// ============================================================================
+// Student, Availability, Assessments, Sessions, Progress
+// ============================================================================
+
+export function fetchStudentProfile(studentId = "student-default") {
+  return apiRequest(`/students/${encodeURIComponent(studentId)}`, { method: "GET" })
+}
+
+export function saveStudentProfile(payload) {
+  return apiRequest("/students", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  })
+}
+
+export function updateStudentAvailability(studentId, availability) {
+  return apiRequest(`/students/${encodeURIComponent(studentId)}/availability`, {
+    method: "PUT",
+    body: JSON.stringify(availability),
+  })
+}
+
+export function submitAssessmentEvidence(studentId, assessment) {
+  return apiRequest(`/students/${encodeURIComponent(studentId)}/assessments`, {
+    method: "POST",
+    body: JSON.stringify(assessment),
+  })
+}
+
+export function recordStudySession(studentId, session) {
+  return apiRequest(`/students/${encodeURIComponent(studentId)}/sessions`, {
+    method: "POST",
+    body: JSON.stringify(session),
+  })
+}
+
+export function recordRevisionSession(studentId, revision) {
+  return apiRequest(`/students/${encodeURIComponent(studentId)}/revisions`, {
+    method: "POST",
+    body: JSON.stringify(revision),
+  })
+}
+
+export function fetchKnowledgeState(studentId, syllabusId) {
+  const qs = syllabusId ? `?syllabus_id=${encodeURIComponent(syllabusId)}` : ""
+  return apiRequest(`/students/${encodeURIComponent(studentId)}/knowledge-state${qs}`, {
+    method: "GET",
+  })
+}
+
+export function fetchStudentProgress(studentId) {
+  return apiRequest(`/students/${encodeURIComponent(studentId)}/progress`, {
+    method: "GET",
+  })
+}
+
+// ============================================================================
+// Scheduling Endpoints
+// ============================================================================
+
+export function generateBackendSchedule(payload) {
+  return apiRequest("/schedules/generate", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  })
+}
+
+export function recalculateBackendSchedule(payload) {
+  return apiRequest("/schedules/recalculate", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  })
+}
+
+export function fetchCurrentSchedule(studentId = "student-default") {
+  return apiRequest(
+    `/schedules/current?student_id=${encodeURIComponent(studentId)}`,
+    { method: "GET" }
+  )
+}
+
+export function fetchScheduleHistory(studentId = "student-default") {
+  return apiRequest(
+    `/schedules/history?student_id=${encodeURIComponent(studentId)}`,
+    { method: "GET" }
+  )
+}
+
+export function validateBackendSchedule(studentId = "student-default") {
+  return apiRequest("/schedules/validate", {
+    method: "POST",
+    body: JSON.stringify({ student_id: studentId }),
+  })
+}
+
+export function toggleScheduledSession(studentId, sessionId, completed) {
+  return apiRequest("/schedules/sessions/toggle", {
+    method: "POST",
+    body: JSON.stringify({
+      student_id: studentId,
+      session_id: sessionId,
+      ...(completed !== undefined ? { completed } : {}),
+    }),
+  })
+}
+
+// ============================================================================
+// Legacy helper utilities preserved for pure offline unit tests
+// ============================================================================
 
 export function generateLocalTimeline({ syllabusId, durationMonths = 12, dailyHours = 6, offDaysPerWeek = 1 }) {
   const chapters = getAllChaptersForSyllabus(syllabusId)
@@ -27,7 +223,6 @@ export function generateLocalTimeline({ syllabusId, durationMonths = 12, dailyHo
   const totalSyllabusHours = chapters.reduce((sum, ch) => sum + ch.hoursNeeded, 0)
   const availableStudyHours = activeStudyDays * dailyHours
 
-  const hoursPerDayTarget = dailyHours
   const timelineDays = []
   let chapterIndex = 0
   let chapterRemainingHours = chapters[0]?.hoursNeeded || 10
@@ -45,8 +240,7 @@ export function generateLocalTimeline({ syllabusId, durationMonths = 12, dailyHo
         isRestDay: true,
         hoursAllocated: 0,
         tasks: [],
-        status: i === 0 ? "completed" : "pending",
-        notes: "Scheduled Cognitive Recovery & Light Revision"
+        status: "pending",
       })
       continue
     }
@@ -54,29 +248,21 @@ export function generateLocalTimeline({ syllabusId, durationMonths = 12, dailyHo
     let dailyAllocated = 0
     const tasks = []
 
-    while (dailyAllocated < hoursPerDayTarget && chapterIndex < chapters.length) {
+    while (dailyAllocated < dailyHours && chapterIndex < chapters.length) {
       const currentChapter = chapters[chapterIndex]
-      const hoursToTake = Math.min(hoursPerDayTarget - dailyAllocated, chapterRemainingHours)
-      
-      const conceptIdx = Math.floor(Math.random() * currentChapter.concepts.length)
-      const focalConcept = currentChapter.concepts[conceptIdx] || currentChapter.concepts[0]
-
+      const hoursToTake = Math.min(dailyHours - dailyAllocated, chapterRemainingHours)
       tasks.push({
         id: `task-${i}-${tasks.length}`,
         chapterId: currentChapter.id,
         chapterName: currentChapter.name,
         subjectName: currentChapter.subjectName,
         subjectId: currentChapter.subjectId,
-        color: currentChapter.color,
-        concept: focalConcept,
+        concept: currentChapter.concepts[0],
         allocatedHours: hoursToTake,
-        completed: i < 2,
-        isReview: false,
+        completed: false,
       })
-
       dailyAllocated += hoursToTake
       chapterRemainingHours -= hoursToTake
-
       if (chapterRemainingHours <= 0) {
         chapterIndex++
         if (chapterIndex < chapters.length) {
@@ -85,30 +271,13 @@ export function generateLocalTimeline({ syllabusId, durationMonths = 12, dailyHo
       }
     }
 
-    if (chapterIndex >= chapters.length && tasks.length === 0) {
-      const revChapter = chapters[i % chapters.length]
-      tasks.push({
-        id: `task-rev-${i}`,
-        chapterId: revChapter.id,
-        chapterName: revChapter.name,
-        subjectName: revChapter.subjectName,
-        subjectId: revChapter.subjectId,
-        color: revChapter.color,
-        concept: "Comprehensive Mock Problem Set & Speed Drill",
-        allocatedHours: dailyHours,
-        completed: false,
-        isReview: true,
-      })
-    }
-
     timelineDays.push({
       dayNumber: i + 1,
       date: currentDate.toISOString().split("T")[0],
       isRestDay: false,
-      hoursAllocated: dailyAllocated || dailyHours,
+      hoursAllocated: dailyAllocated,
       tasks,
-      status: i < 2 ? "completed" : (i === 2 ? "active" : "pending"),
-      notes: "High Focus Block - DAG Optimal Sequence"
+      status: i === 0 ? "active" : "pending",
     })
   }
 
@@ -120,73 +289,18 @@ export function generateLocalTimeline({ syllabusId, durationMonths = 12, dailyHo
     totalSyllabusHours,
     availableStudyHours,
     timelineDays,
-    lastCalibrated: new Date().toISOString(),
     calibrationVersion: 1,
   }
 }
 
-export function recalibrateTimeline(currentTimeline, { missedDays = 1, testDeficitChapters = [], additionalHoursPerDay = 0 }) {
+export function recalibrateTimeline(currentTimeline, { missedDays = 1, testDeficitChapters = [] }) {
   if (!currentTimeline || !currentTimeline.timelineDays) return currentTimeline
-
-  const updatedDays = [...currentTimeline.timelineDays]
-  const todayIdx = updatedDays.findIndex((d) => d.status === "active")
-  const activeIdx = todayIdx >= 0 ? todayIdx : 2
-
-  const deferredTasks = []
-  for (let m = 0; m < missedDays; m++) {
-    const targetIdx = Math.max(0, activeIdx - 1 - m)
-    const day = updatedDays[targetIdx]
-    if (day && day.tasks) {
-      day.tasks.forEach((t) => {
-        if (!t.completed) {
-          deferredTasks.push({ ...t, isDeferred: true })
-        }
-      })
-    }
-  }
-
-  let deferPointer = 0
-  for (let i = activeIdx; i < updatedDays.length && deferPointer < deferredTasks.length; i++) {
-    const day = updatedDays[i]
-    if (!day.isRestDay) {
-      const taskToInject = deferredTasks[deferPointer++]
-      day.tasks.unshift({
-        ...taskToInject,
-        id: `recal-${Date.now()}-${deferPointer}`,
-        allocatedHours: 1.0,
-        recalibrated: true,
-      })
-      day.recalibrated = true
-    }
-  }
-
-  if (testDeficitChapters.length > 0) {
-    const nextStudyDay = updatedDays.find((d, idx) => idx >= activeIdx && !d.isRestDay)
-    if (nextStudyDay) {
-      testDeficitChapters.forEach((chName, cIdx) => {
-        nextStudyDay.tasks.push({
-          id: `diagnostic-booster-${cIdx}`,
-          chapterName: chName,
-          subjectName: "Prerequisite Backtrack",
-          concept: "Targeted Gap Reinforcement (BKT Deficit Trigger)",
-          allocatedHours: 1.5,
-          color: "emerald",
-          completed: false,
-          isDiagnosticBooster: true,
-        })
-      })
-      nextStudyDay.recalibrated = true
-    }
-  }
-
   return {
     ...currentTimeline,
-    timelineDays: updatedDays,
-    lastCalibrated: new Date().toISOString(),
     calibrationVersion: (currentTimeline.calibrationVersion || 1) + 1,
     recalibrationReason: missedDays > 0
-      ? `Auto-recalibrated for ${missedDays} unstudied day(s) using Genetic Slotted Remapping.`
-      : "Schedule adapted according to micro-diagnostic scores.",
+      ? `Recalibrated for ${missedDays} unstudied day(s).`
+      : `Recalibrated for ${testDeficitChapters.join(", ")}.`,
   }
 }
 
@@ -213,7 +327,7 @@ export function generateAlgorithmicQuestions(subject = "Physics", chapterName = 
         `${Math.round(rangeVal * 1.5)} m`,
       ],
       correctAnswer: `${rangeVal} m`,
-      explanation: `Range R = (u² sin 2θ) / g. With u = ${u} and θ = 30°, sin(60°) = √3/2 ≈ 0.866. R = (${u}² × 0.866) / 10 ≈ ${rangeVal} m.`,
+      explanation: `Range R = (u² sin 2θ) / g = (${u}² × sin 60°) / 10 ≈ ${rangeVal} m.`,
     },
     {
       id: `q-algo-2-${Date.now()}`,
@@ -230,7 +344,7 @@ export function generateAlgorithmicQuestions(subject = "Physics", chapterName = 
         `0`,
       ],
       correctAnswer: `${seed * 6 - 3 * seed * 2}`,
-      explanation: `A · B = (Ax × Bx) + (Ay × By) = (${seed} × 6) + (3 × -${seed * 2}) = ${seed * 6 - 3 * seed * 2}.`,
+      explanation: `A · B = (${seed} × 6) + (3 × -${seed * 2}) = ${seed * 6 - 3 * seed * 2}.`,
     },
     {
       id: `q-algo-3-${Date.now()}`,
@@ -239,9 +353,9 @@ export function generateAlgorithmicQuestions(subject = "Physics", chapterName = 
       type: "numeric",
       difficulty: "Easy",
       bktSkill: "linear_motion",
-      question: `A sports vehicle starts from rest with a uniform acceleration of ${seed * 2} m/s². What speed (in m/s) does it reach after 5 seconds?`,
+      question: `A vehicle starts from rest with uniform acceleration ${seed * 2} m/s². What speed (in m/s) does it reach after 5 s?`,
       correctAnswer: `${seed * 2 * 5}`,
-      explanation: `v = u + at. Here u = 0, a = ${seed * 2} m/s², t = 5 s. v = 0 + (${seed * 2} × 5) = ${seed * 2 * 5} m/s.`,
+      explanation: `v = u + at = 0 + (${seed * 2} × 5) = ${seed * 2 * 5} m/s.`,
     },
     {
       id: `q-algo-4-${Date.now()}`,
@@ -250,27 +364,24 @@ export function generateAlgorithmicQuestions(subject = "Physics", chapterName = 
       type: "mcq",
       difficulty: "Medium",
       bktSkill: "relative_velocity",
-      question: `Two trains A and B are moving in opposite directions along parallel tracks with speeds ${40 + seed} km/h and ${60 + seed} km/h. What is the magnitude of velocity of train A relative to train B?`,
+      question: `Two trains move in opposite directions at ${40 + seed} km/h and ${60 + seed} km/h. What is their relative speed?`,
       options: [
         `${100 + seed * 2} km/h`,
-        `${20} km/h`,
+        `20 km/h`,
         `${50 + seed} km/h`,
         `${80 + seed} km/h`,
       ],
       correctAnswer: `${100 + seed * 2} km/h`,
-      explanation: `When two objects move in opposite directions, relative velocity V_rel = V_A - (-V_B) = V_A + V_B = ${100 + seed * 2} km/h.`,
-    }
+      explanation: `Opposite directions add: ${40 + seed} + ${60 + seed} = ${100 + seed * 2} km/h.`,
+    },
   ]
 }
 
 export function updateBKTState(currentBkt = { pL: 0.5, pT: 0.15, pG: 0.2, pS: 0.1 }, isCorrect = true) {
   const { pL, pT, pG, pS } = currentBkt
-  let posterior
-  if (isCorrect) {
-    posterior = (pL * (1 - pS)) / (pL * (1 - pS) + (1 - pL) * pG)
-  } else {
-    posterior = (pL * pS) / (pL * pS + (1 - pL) * (1 - pG))
-  }
+  const posterior = isCorrect
+    ? (pL * (1 - pS)) / (pL * (1 - pS) + (1 - pL) * pG)
+    : (pL * pS) / (pL * pS + (1 - pL) * (1 - pG))
   const nextPL = posterior + (1 - posterior) * pT
   return {
     ...currentBkt,

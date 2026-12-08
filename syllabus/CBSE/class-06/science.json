@@ -1,0 +1,1004 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class06-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2024",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class06-science-curiosity-2026-27",
+        "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class06-science-curiosity-prelims.pdf",
+        "publication_year": "2024",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Curiosity: Textbook of Science for Grade 6 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class06-science",
+      "name": "Science (Curiosity)",
+      "canonical_subject": "Science",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class06-science-curiosity-2026-27",
+          "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class06-science-the-wonderful-world-of-science",
+          "name": "The Wonderful World of Science",
+          "chapter_number": "Chapter 1",
+          "component_type": "theory",
+          "discipline": "Nature of Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-the-wonderful-world-of-science-nature-of-scientific-inquiry",
+              "name": "Nature of Scientific Inquiry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-the-wonderful-world-of-science-nature-of-scientific-inquiry-science-as-observation-questioning-and-experimentation",
+                  "name": "Science as Observation, Questioning, and Experimentation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand science as a systematic process of asking questions, observing, and testing ideas (non-evaluative introductory chapter)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-diversity-in-the-living-world",
+          "name": "Diversity in the Living World",
+          "chapter_number": "Chapter 2",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-diversity-in-the-living-world-biodiversity-and-classification",
+              "name": "Biodiversity and Classification",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-diversity-in-the-living-world-biodiversity-and-classification-grouping-plants-by-stem-leaf-venation-and-root-types",
+                  "name": "Grouping Plants by Stem, Leaf Venation, and Root Types",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-the-wonderful-world-of-science-nature-of-scientific-inquiry-science-as-observation-questioning-and-experimentation"
+                  ],
+                  "learning_objectives": [
+                    "Classify plants based on observable morphological traits (taproot vs fibrous root, parallel vs reticulate venation)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-diversity-in-the-living-world-biodiversity-and-classification-diversity-of-animals-habitats-and-adaptations",
+                  "name": "Diversity of Animals, Habitats, and Adaptations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-diversity-in-the-living-world-biodiversity-and-classification-grouping-plants-by-stem-leaf-venation-and-root-types"
+                  ],
+                  "learning_objectives": [
+                    "Relate physical features of plants and animals to terrestrial and aquatic habitats."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-mindful-eating-a-path-to-a-healthy-body",
+          "name": "Mindful Eating: A Path to a Healthy Body",
+          "chapter_number": "Chapter 3",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-mindful-eating-a-path-to-a-healthy-body-nutrients-and-balanced-diet",
+              "name": "Nutrients and Balanced Diet",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-mindful-eating-a-path-to-a-healthy-body-nutrients-and-balanced-diet-components-of-food-carbohydrates-fats-proteins",
+                  "name": "Components of Food: Carbohydrates, Fats, Proteins, Vitamins, Minerals",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify food sources and test for starch, proteins, and fats."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-mindful-eating-a-path-to-a-healthy-body-nutrients-and-balanced-diet-balanced-diet-deficiency-diseases-and-food-mil",
+                  "name": "Balanced Diet, Deficiency Diseases, and Food Miles",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-mindful-eating-a-path-to-a-healthy-body-nutrients-and-balanced-diet-components-of-food-carbohydrates-fats-proteins"
+                  ],
+                  "learning_objectives": [
+                    "Explain balanced nutrition, deficiency disorders, and mindful eating practices."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-exploring-magnets",
+          "name": "Exploring Magnets",
+          "chapter_number": "Chapter 4",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-exploring-magnets-magnetism-basics",
+              "name": "Magnetism Basics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-exploring-magnets-magnetism-basics-magnetic-and-non-magnetic-materials",
+                  "name": "Magnetic and Non-Magnetic Materials",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify materials attracted by magnets."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-exploring-magnets-magnetism-basics-poles-of-a-magnet-attraction-repulsion-and-magnetic-compass",
+                  "name": "Poles of a Magnet, Attraction, Repulsion, and Magnetic Compass",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-exploring-magnets-magnetism-basics-magnetic-and-non-magnetic-materials"
+                  ],
+                  "learning_objectives": [
+                    "Demonstrate north-south alignment of freely suspended magnets and pole interactions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-measurement-of-length-and-motion",
+          "name": "Measurement of Length and Motion",
+          "chapter_number": "Chapter 5",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-measurement-of-length-and-motion-length-measurement-and-types-of-motion",
+              "name": "Length Measurement and Types of Motion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-measurement-of-length-and-motion-length-measurement-and-types-of-motion-standard-units-si-and-measuring-length-cor",
+                  "name": "Standard Units (SI) and Measuring Length Correctly",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Measure lengths accurately using SI units (metre, centimetre, millimetre) avoiding parallax error."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-measurement-of-length-and-motion-length-measurement-and-types-of-motion-linear-circular-and-oscillatory-motion",
+                  "name": "Linear, Circular, and Oscillatory Motion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-measurement-of-length-and-motion-length-measurement-and-types-of-motion-standard-units-si-and-measuring-length-cor"
+                  ],
+                  "learning_objectives": [
+                    "Identify reference point and classify linear, circular, and oscillatory motion."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-materials-around-us",
+          "name": "Materials Around Us",
+          "chapter_number": "Chapter 6",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-materials-around-us-properties-and-classification-of-matter",
+              "name": "Properties and Classification of Matter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-materials-around-us-properties-and-classification-of-matter-observable-properties-appearance-hardness-solubility-t",
+                  "name": "Observable Properties: Appearance, Hardness, Solubility, Transparency",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Group everyday materials by lustre, hardness, transparency, solubility, and density (float/sink)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-materials-around-us-properties-and-classification-of-matter-concept-of-matter-mass-and-volume",
+                  "name": "Concept of Matter, Mass, and Volume",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-materials-around-us-properties-and-classification-of-matter-observable-properties-appearance-hardness-solubility-t"
+                  ],
+                  "learning_objectives": [
+                    "Define matter as anything having mass and occupying space."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-temperature-and-its-measurement",
+          "name": "Temperature and its Measurement",
+          "chapter_number": "Chapter 7",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-temperature-and-its-measurement-thermometry",
+              "name": "Thermometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-temperature-and-its-measurement-thermometry-hotness-coldness-and-temperature-scales-celsius-fahrenheit-kelvin",
+                  "name": "Hotness, Coldness, and Temperature Scales (Celsius, Fahrenheit, Kelvin)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand temperature as a reliable measure of hotness/coldness."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-temperature-and-its-measurement-thermometry-clinical-and-laboratory-thermometers",
+                  "name": "Clinical and Laboratory Thermometers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-temperature-and-its-measurement-thermometry-hotness-coldness-and-temperature-scales-celsius-fahrenheit-kelvin"
+                  ],
+                  "learning_objectives": [
+                    "Read clinical (digital) and laboratory thermometers safely and accurately."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-a-journey-through-states-of-water",
+          "name": "A Journey through States of Water",
+          "chapter_number": "Chapter 8",
+          "component_type": "theory",
+          "discipline": "Chemistry / Earth Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-a-journey-through-states-of-water-states-of-matter-and-water-cycle",
+              "name": "States of Matter and Water Cycle",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-a-journey-through-states-of-water-states-of-matter-and-water-cycle-solid-liquid-and-gaseous-states-of-water",
+                  "name": "Solid, Liquid, and Gaseous States of Water",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-materials-around-us-properties-and-classification-of-matter-observable-properties-appearance-hardness-solubility-t"
+                  ],
+                  "learning_objectives": [
+                    "Compare physical properties of ice, liquid water, and water vapour."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-a-journey-through-states-of-water-states-of-matter-and-water-cycle-evaporation-condensation-cooling-effect-and-wat",
+                  "name": "Evaporation, Condensation, Cooling Effect, and Water Cycle",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-a-journey-through-states-of-water-states-of-matter-and-water-cycle-solid-liquid-and-gaseous-states-of-water",
+                    "cbse-class06-science-temperature-and-its-measurement-thermometry-hotness-coldness-and-temperature-scales-celsius-fahrenheit-kelvin"
+                  ],
+                  "learning_objectives": [
+                    "Explain phase transitions and the natural water cycle."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-methods-of-separation-in-everyday-life",
+          "name": "Methods of Separation in Everyday Life",
+          "chapter_number": "Chapter 9",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-methods-of-separation-in-everyday-life-separation-techniques",
+              "name": "Separation Techniques",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-methods-of-separation-in-everyday-life-separation-techniques-handpicking-threshing-winnowing-sieving",
+                  "name": "Handpicking, Threshing, Winnowing, Sieving",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-materials-around-us-properties-and-classification-of-matter-observable-properties-appearance-hardness-solubility-t"
+                  ],
+                  "learning_objectives": [
+                    "Select mechanical separation methods based on particle size and weight."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-methods-of-separation-in-everyday-life-separation-techniques-sedimentation-decantation-filtration-evaporation-and",
+                  "name": "Sedimentation, Decantation, Filtration, Evaporation, and Magnetic Separation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-materials-around-us-properties-and-classification-of-matter-observable-properties-appearance-hardness-solubility-t",
+                    "cbse-class06-science-exploring-magnets-magnetism-basics-magnetic-and-non-magnetic-materials"
+                  ],
+                  "learning_objectives": [
+                    "Separate insoluble/soluble solids and magnetic components from mixtures."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-living-creatures-exploring-their-characteristics",
+          "name": "Living Creatures: Exploring their Characteristics",
+          "chapter_number": "Chapter 10",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-living-creatures-exploring-their-characteristics-characteristics-of-life",
+              "name": "Characteristics of Life",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-living-creatures-exploring-their-characteristics-characteristics-of-life-essential-characteristics-of-living-being",
+                  "name": "Essential Characteristics of Living Beings",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-diversity-in-the-living-world-biodiversity-and-classification-grouping-plants-by-stem-leaf-venation-and-root-types"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish living from non-living things via growth, movement, respiration, response to stimuli, excretion, and reproduction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-living-creatures-exploring-their-characteristics-characteristics-of-life-life-cycles-of-plants-and-animals-seed-ge",
+                  "name": "Life Cycles of Plants and Animals (Seed Germination, Frog, Mosquito)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-living-creatures-exploring-their-characteristics-characteristics-of-life-essential-characteristics-of-living-being"
+                  ],
+                  "learning_objectives": [
+                    "Trace stages in plant germination and animal life cycles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-nature-s-treasures",
+          "name": "Nature's Treasures",
+          "chapter_number": "Chapter 11",
+          "component_type": "theory",
+          "discipline": "Earth and Environmental Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-nature-s-treasures-natural-resources-and-conservation",
+              "name": "Natural Resources and Conservation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-nature-s-treasures-natural-resources-and-conservation-air-water-sunlight-soil-forests-rocks-and-fossil-fuels",
+                  "name": "Air, Water, Sunlight, Soil, Forests, Rocks, and Fossil Fuels",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Recognise renewable and non-renewable natural resources."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-nature-s-treasures-natural-resources-and-conservation-sustainable-use-and-conservation-of-resources",
+                  "name": "Sustainable Use and Conservation of Resources",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-science-nature-s-treasures-natural-resources-and-conservation-air-water-sunlight-soil-forests-rocks-and-fossil-fuels"
+                  ],
+                  "learning_objectives": [
+                    "Explain rainwater harvesting and responsible resource stewardship."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-science-beyond-earth",
+          "name": "Beyond Earth",
+          "chapter_number": "Chapter 12",
+          "component_type": "theory",
+          "discipline": "Astronomy / Earth Science",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-science-curiosity-2026-27",
+              "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-science-beyond-earth-astronomy-and-the-solar-system",
+              "name": "Astronomy and the Solar System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-science-curiosity-2026-27",
+                  "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-science-beyond-earth-astronomy-and-the-solar-system-stars-constellations-and-the-night-sky",
+                  "name": "Stars, Constellations, and the Night Sky",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify major constellations (Orion, Ursa Major) and Polaris."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-science-beyond-earth-astronomy-and-the-solar-system-the-sun-planets-moons-asteroids-comets-and-the-milky-way",
+                  "name": "The Sun, Planets, Moons, Asteroids, Comets, and the Milky Way",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe the components of the Solar System and our galaxy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-science-curiosity-2026-27",
+                      "document_title": "Curiosity — Textbook of Science for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

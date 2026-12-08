@@ -1,0 +1,1399 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class09-mathematics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2026",
+    "examination": "Secondary Stage Phase I Annual Examination (Class IX)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Annual Written Theory Examination",
+          "component_type": "theory",
+          "marks": 80,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Pen-Paper Test & Multiple Assessment (5+5)",
+          "component_type": "internal_assessment",
+          "marks": 10
+        },
+        {
+          "name": "Portfolio",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Lab Practical (NCERT Lab Manual activities)",
+          "component_type": "practical",
+          "marks": 5
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class09-mathematics-2026-27",
+        "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-09-mathematics-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CBSE also offers an optional 'Mathematics at Advanced Level (Class IX, 2026-27)' (MathsAd_SecP1_2026-27.pdf) alongside this mandatory common syllabus.",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "optional_advanced_track_available": true,
+      "optional_advanced_source": "syllabus/sources/CBSE/class-09-mathematics-adv-2026-27.pdf"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class09-mathematics",
+      "name": "Mathematics (Class IX NCF-SE 2023)",
+      "canonical_subject": "Mathematics",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class09-mathematics-2026-27",
+          "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class09-mathematics-number-system",
+          "name": "Number System",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Number System",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 80,
+              "weightage_percent": 8.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 4,
+                  "section": "Number System",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 12,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 4,
+                  "section": "Number System",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 4,
+              "section": "Number System",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-number-system-number-system",
+              "name": "Number System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 4,
+                  "section": "Number System",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-number-system-number-system-rational-numbers-number-line-representation-and-density",
+                  "name": "Rational Numbers, Number Line Representation, and Density",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Represent rational numbers on number line and prove density."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 4,
+                      "section": "Number System",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-number-system-number-system-decimal-representation-of-rational-numbers",
+                  "name": "Decimal Representation of Rational Numbers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-number-system-number-system-rational-numbers-number-line-representation-and-density"
+                  ],
+                  "learning_objectives": [
+                    "Generate terminating and non-terminating recurring decimal expansions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 4,
+                      "section": "Number System",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-number-system-number-system-irrational-numbers-and-proofs-of-irrationality-of-sqrt-2-and-sqrt-3",
+                  "name": "Irrational Numbers and Proofs of Irrationality of sqrt(2) and sqrt(3)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-number-system-number-system-rational-numbers-number-line-representation-and-density"
+                  ],
+                  "learning_objectives": [
+                    "Prove irrationality of sqrt(2) and sqrt(3) by contradiction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 4,
+                      "section": "Number System",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-number-system-number-system-the-square-root-spiral",
+                  "name": "The Square Root Spiral",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-number-system-number-system-rational-numbers-number-line-representation-and-density"
+                  ],
+                  "learning_objectives": [
+                    "Construct geometric square root spiral."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 4,
+                      "section": "Number System",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 5,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 66,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 5,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 5,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-algebra-introduction-to-polynomials",
+              "name": "Introduction to Polynomials",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 5,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-algebra-introduction-to-polynomials-algebraic-expressions-definition-and-degree-of-a-polynomial",
+                  "name": "Algebraic Expressions, Definition, and Degree of a Polynomial",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify degree, terms, and coefficients of polynomials."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 5,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-algebra-introduction-to-polynomials-linear-polynomials-linear-patterns-growth-and-decay",
+                  "name": "Linear Polynomials, Linear Patterns, Growth and Decay",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-introduction-to-polynomials-algebraic-expressions-definition-and-degree-of-a-polynomial"
+                  ],
+                  "learning_objectives": [
+                    "Model linear growth and decay using linear expressions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 5,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-algebra-introduction-to-polynomials-visualising-linear-relationships-slope-and-y-intercept-y-ax-b",
+                  "name": "Visualising Linear Relationships: Slope and y-Intercept (y = ax + b)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-introduction-to-polynomials-linear-polynomials-linear-patterns-growth-and-decay"
+                  ],
+                  "learning_objectives": [
+                    "Graph linear equations and identify slope and y-intercept."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 5,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-algebra-sequences-and-progressions",
+              "name": "Sequences and Progressions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 5,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-algebra-sequences-and-progressions-explicit-and-recursive-rules-of-sequences",
+                  "name": "Explicit and Recursive Rules of Sequences",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Determine explicit and recursive rules for number sequences."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 5,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-algebra-sequences-and-progressions-arithmetic-progressions-ap-nth-term-and-sum-of-first-n-natural-numbers",
+                  "name": "Arithmetic Progressions (AP): nth Term and Sum of First n Natural Numbers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-sequences-and-progressions-explicit-and-recursive-rules-of-sequences"
+                  ],
+                  "learning_objectives": [
+                    "Compute nth term of AP and visualise AP graphically."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 5,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-algebra-sequences-and-progressions-geometric-progressions-gp-fractals-and-tower-of-hanoi",
+                  "name": "Geometric Progressions (GP), Fractals, and Tower of Hanoi",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-sequences-and-progressions-explicit-and-recursive-rules-of-sequences"
+                  ],
+                  "learning_objectives": [
+                    "Identify GPs, find nth term, analyse fractals, and solve Tower of Hanoi."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 5,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-algebra-exploring-algebraic-identities",
+              "name": "Exploring Algebraic Identities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 6,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-algebra-exploring-algebraic-identities-algebraic-identities-and-geometric-models",
+                  "name": "Algebraic Identities and Geometric Models",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-introduction-to-polynomials-algebraic-expressions-definition-and-degree-of-a-polynomial"
+                  ],
+                  "learning_objectives": [
+                    "Visualise and apply algebraic identities geometrically."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 6,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-algebra-exploring-algebraic-identities-factorisation-of-quadratic-expressions-algebra-tiles-algebraic-and-rati",
+                  "name": "Factorisation of Quadratic Expressions (Algebra Tiles & Algebraic) and Rational Simplification",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-exploring-algebraic-identities-algebraic-identities-and-geometric-models"
+                  ],
+                  "learning_objectives": [
+                    "Factorise quadratics and simplify rational expressions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 6,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-algebra-linear-equations-in-two-variables",
+              "name": "Linear Equations in Two Variables",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 6,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-algebra-linear-equations-in-two-variables-linear-equations-in-two-variables-and-slope-intercept-form",
+                  "name": "Linear Equations in Two Variables and Slope-Intercept Form",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-introduction-to-polynomials-linear-polynomials-linear-patterns-growth-and-decay"
+                  ],
+                  "learning_objectives": [
+                    "Represent linear equations graphically and in slope-intercept form."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 6,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-algebra-linear-equations-in-two-variables-pair-of-linear-equations-graphical-method-consistency-inconsistency",
+                  "name": "Pair of Linear Equations: Graphical Method, Consistency/Inconsistency, Substitution, and Elimination",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-algebra-introduction-to-polynomials-linear-polynomials-linear-patterns-growth-and-decay"
+                  ],
+                  "learning_objectives": [
+                    "Solve pairs of linear equations graphically and algebraically."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 6,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-mathematics-coordinate-geometry",
+          "name": "Coordinate Geometry",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Coordinate Geometry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 4,
+              "total_exam_marks": 80,
+              "weightage_percent": 5.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 6,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 7,
+              "section": "Coordinate Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-coordinate-geometry-coordinate-geometry",
+              "name": "Coordinate Geometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-coordinate-geometry-coordinate-geometry-2-d-cartesian-coordinate-system",
+                  "name": "2-D Cartesian Coordinate System",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-number-system-number-system-rational-numbers-number-line-representation-and-density"
+                  ],
+                  "learning_objectives": [
+                    "Plot and locate points in the 2-D Cartesian plane."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 7,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-coordinate-geometry-coordinate-geometry-distance-formula-and-midpoint-formula-in-2-d-plane",
+                  "name": "Distance Formula and Midpoint Formula in 2-D Plane",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-coordinate-geometry-coordinate-geometry-2-d-cartesian-coordinate-system"
+                  ],
+                  "learning_objectives": [
+                    "Compute distances, midpoints, collinearity, and right-angle checks."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 7,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-mathematics-geometry",
+          "name": "Geometry",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 25,
+              "total_exam_marks": 80,
+              "weightage_percent": 31.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 69,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 7,
+              "section": "Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-geometry-introduction-to-euclid-s-geometry-axioms-and-postulates",
+              "name": "Introduction to Euclid's Geometry: Axioms and Postulates",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-geometry-introduction-to-euclid-s-geometry-axioms-and-postulates-history-of-geometry-and-baudhayana-s-sulbasut",
+                  "name": "History of Geometry and Baudhayana's Sulbasutras Square Construction",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe ancient geometric traditions and Sulbasutra square construction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 7,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-geometry-introduction-to-euclid-s-geometry-axioms-and-postulates-euclid-s-definitions-axioms-and-five-postulat",
+                  "name": "Euclid's Definitions, Axioms, and Five Postulates",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand axiomatic proofs and Euclid's five postulates."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 7,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-geometry-lines-and-angles",
+              "name": "Lines and Angles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 7,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-geometry-lines-and-angles-rays-angle-types-linear-pair-theorem-and-vertically-opposite-angles",
+                  "name": "Rays, Angle Types, Linear Pair Theorem, and Vertically Opposite Angles",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-introduction-to-euclid-s-geometry-axioms-and-postulates-euclid-s-definitions-axioms-and-five-postulat"
+                  ],
+                  "learning_objectives": [
+                    "Apply linear pair theorem and prove vertically opposite angles equal."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 7,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-geometry-lines-and-angles-parallel-lines-transversals-and-triangle-angle-constraints",
+                  "name": "Parallel Lines, Transversals, and Triangle Angle Constraints",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-lines-and-angles-rays-angle-types-linear-pair-theorem-and-vertically-opposite-angles"
+                  ],
+                  "learning_objectives": [
+                    "Prove parallel line angle theorems and transitivity of parallelism."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 7,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-geometry-triangles-congruence-theorems",
+              "name": "Triangles: Congruence Theorems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-geometry-triangles-congruence-theorems-triangle-rigidity-propositions-and-converses",
+                  "name": "Triangle Rigidity, Propositions and Converses",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-lines-and-angles-rays-angle-types-linear-pair-theorem-and-vertically-opposite-angles"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish propositions and false converses via counterexamples."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 8,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-geometry-triangles-congruence-theorems-congruence-criteria-sas-sss-asa-aas-rhs-and-isosceles-triangle-theorems",
+                  "name": "Congruence Criteria (SAS, SSS, ASA, AAS, RHS) and Isosceles Triangle Theorems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-lines-and-angles-rays-angle-types-linear-pair-theorem-and-vertically-opposite-angles"
+                  ],
+                  "learning_objectives": [
+                    "Prove triangle congruence and why SSA fails in general."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 8,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-geometry-4-gons-quadrilaterals",
+              "name": "4-gons (Quadrilaterals)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 9,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-geometry-4-gons-quadrilaterals-properties-and-characterisations-of-parallelograms",
+                  "name": "Properties and Characterisations of Parallelograms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-triangles-congruence-theorems-congruence-criteria-sas-sss-asa-aas-rhs-and-isosceles-triangle-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Prove parallelogram properties and central symmetry."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-geometry-4-gons-quadrilaterals-midpoint-theorem-converse-and-concurrency-of-medians-2-1",
+                  "name": "Midpoint Theorem, Converse, and Concurrency of Medians (2:1)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-triangles-congruence-theorems-congruence-criteria-sas-sss-asa-aas-rhs-and-isosceles-triangle-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Prove midpoint theorem and median concurrency in ratio 2:1."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-geometry-circles",
+              "name": "Circles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 9,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-geometry-circles-circle-terminology-circumcircle-and-chord-theorems",
+                  "name": "Circle Terminology, Circumcircle, and Chord Theorems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-triangles-congruence-theorems-congruence-criteria-sas-sss-asa-aas-rhs-and-isosceles-triangle-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Prove equal chords, perpendicular bisector, and distance-from-centre theorems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-geometry-circles-angles-subtended-by-arcs-and-cyclic-quadrilaterals",
+                  "name": "Angles Subtended by Arcs and Cyclic Quadrilaterals",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-circles-circle-terminology-circumcircle-and-chord-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Prove central angle theorem, angle in semicircle = 90 deg, and cyclic quadrilateral property."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-mathematics-mensuration",
+          "name": "Mensuration",
+          "chapter_number": "Unit V",
+          "component_type": "theory",
+          "discipline": "Mensuration",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 14,
+              "total_exam_marks": 80,
+              "weightage_percent": 17.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 27,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 10,
+              "section": "Mensuration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-mensuration-area-and-perimeter",
+              "name": "Area and Perimeter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-mensuration-area-and-perimeter-perimeter-of-shapes-pi-irrationality-history-and-arc-length",
+                  "name": "Perimeter of Shapes, Pi (Irrationality & History), and Arc Length",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-circles-circle-terminology-circumcircle-and-chord-theorems",
+                    "cbse-class09-mathematics-number-system-number-system-rational-numbers-number-line-representation-and-density"
+                  ],
+                  "learning_objectives": [
+                    "Compute circumference and arc length; understand historical approximations of pi."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 10,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-mensuration-area-and-perimeter-area-of-rectangles-parallelograms-triangles-heron-s-brahmagupta-s-formulas",
+                  "name": "Area of Rectangles, Parallelograms, Triangles, Heron's & Brahmagupta's Formulas",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-triangles-congruence-theorems-congruence-criteria-sas-sss-asa-aas-rhs-and-isosceles-triangle-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Compute areas using Heron's formula, Brahmagupta's cyclic 4-gon formula, and Sulbasutra squaring."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 10,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-mensuration-area-and-perimeter-area-of-circle-and-sector",
+                  "name": "Area of Circle and Sector",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-circles-circle-terminology-circumcircle-and-chord-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Compute areas of circles, sectors, and segments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 10,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-mensuration-surface-area-and-volume",
+              "name": "Surface Area and Volume",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 11,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-mensuration-surface-area-and-volume-surface-areas-and-volumes-of-cuboids-cubes-cylinders-pyramids-cones-and-sp",
+                  "name": "Surface Areas and Volumes of Cuboids, Cubes, Cylinders, Pyramids, Cones, and Spheres",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-geometry-circles-circle-terminology-circumcircle-and-chord-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Calculate surface areas and volumes of 3-D solids including spheres, hemispheres, and cones."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 11,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-mathematics-statistics-and-probability",
+          "name": "Statistics and Probability",
+          "chapter_number": "Unit VI",
+          "component_type": "theory",
+          "discipline": "Statistics and Probability",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ]
+            },
+            "curriculum_emphasis": {
+              "periods": 24,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 12,
+              "section": "Statistics and Probability",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-statistics-and-probability-statistics",
+              "name": "Statistics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-statistics-and-probability-statistics-graphical-representation-stacked-bar-graphs-and-measures-of-central-tend",
+                  "name": "Graphical Representation (Stacked Bar Graphs) and Measures of Central Tendency",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Organise data, interpret stacked bar graphs, and compute weighted averages, mean, median, mode."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-mathematics-statistics-and-probability-introduction-to-probability",
+              "name": "Introduction to Probability",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-statistics-and-probability-introduction-to-probability-randomness-probability-scale-and-empirical-probability",
+                  "name": "Randomness, Probability Scale, and Empirical Probability",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Estimate empirical probability from experiments and data."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-mathematics-statistics-and-probability-introduction-to-probability-theoretical-probability-sample-space-tree-diagrams-and",
+                  "name": "Theoretical Probability, Sample Space, Tree Diagrams, and Tables",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class09-mathematics-statistics-and-probability-introduction-to-probability-randomness-probability-scale-and-empirical-probability"
+                  ],
+                  "learning_objectives": [
+                    "Compute theoretical probabilities using sample spaces, tables, and tree diagrams."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-mathematics-mathematics-laboratory-practicals-and-activities",
+          "name": "Mathematics Laboratory Practicals and Activities",
+          "chapter_number": "Internal Assessment",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class09-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+              "page": 13,
+              "section": "Mathematics Laboratory Practicals and Activities",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-mathematics-mathematics-laboratory-practicals-and-activities-lab-practicals-and-portfolio",
+              "name": "Lab Practicals and Portfolio",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Mathematics Laboratory Practicals and Activities",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-mathematics-mathematics-laboratory-practicals-and-activities-lab-practicals-and-portfolio-prescribed-mathematics-laborator",
+                  "name": "Prescribed Mathematics Laboratory Activities (5 Marks)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform prescribed secondary-stage math lab activities from NCERT manual."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Mathematics Laboratory Practicals and Activities",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

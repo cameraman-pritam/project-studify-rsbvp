@@ -1,0 +1,1375 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class06-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VI (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class06-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CISCE Upper Primary Science for Class VI is published as three separate subject frameworks (Physics, Chemistry, Biology).",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class06-physics",
+      "name": "Science - Physics (Paper / Discipline)",
+      "canonical_subject": "Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 208,
+          "section": "Science - Physics (Paper / Discipline)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-physics-matter",
+          "name": "Matter",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 208,
+              "section": "Matter",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-physics-matter-states-of-matter",
+              "name": "States of Matter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 208,
+                  "section": "Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-physics-matter-states-of-matter-composition-of-matter-states-solid-liquid-gas",
+                  "name": "Composition of Matter & States (Solid, Liquid, Gas)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish solids, liquids, gases by shape, texture, volume"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 208,
+                      "section": "Matter",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-physics-physical-quantities-and-measurement",
+          "name": "Physical Quantities and Measurement",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 209,
+              "section": "Physical Quantities and Measurement",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-physics-physical-quantities-and-measurement-measurement-of-physical-quantities",
+              "name": "Measurement of Physical Quantities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 209,
+                  "section": "Physical Quantities and Measurement",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-physics-physical-quantities-and-measurement-measurement-of-physical-quantities-measurement-of-length-mass-time-instrument",
+                  "name": "Measurement of Length, Mass & Time (Instruments and Units)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Use ruler, beam/electronic balance, stopwatch; cm/m/km/inch/ft, mg/g/kg, s/min/h"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 209,
+                      "section": "Physical Quantities and Measurement",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-physics-physical-quantities-and-measurement-measurement-of-physical-quantities-measurement-of-temperature-area-of-regular",
+                  "name": "Measurement of Temperature & Area of Regular Shapes",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-physics-physical-quantities-and-measurement-measurement-of-physical-quantities-measurement-of-length-mass-time-instrument"
+                  ],
+                  "learning_objectives": [
+                    "Use clinical/lab thermometers (deg C) and graph paper for area"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 209,
+                      "section": "Physical Quantities and Measurement",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-physics-force",
+          "name": "Force",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 211,
+              "section": "Force",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-physics-force-force-and-friction",
+              "name": "Force and Friction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 211,
+                  "section": "Force",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-physics-force-force-and-friction-force-as-push-pull-effects-of-force",
+                  "name": "Force as Push/Pull & Effects of Force",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Observe changes in speed, direction, shape and size"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 211,
+                      "section": "Force",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-physics-force-force-and-friction-friction-static-sliding-rolling-friction",
+                  "name": "Friction: Static, Sliding & Rolling Friction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-physics-force-force-and-friction-force-as-push-pull-effects-of-force"
+                  ],
+                  "learning_objectives": [
+                    "Identify advantages and disadvantages of friction"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 211,
+                      "section": "Force",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-physics-energy",
+          "name": "Energy",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 212,
+              "section": "Energy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-physics-energy-simple-machines-levers",
+              "name": "Simple Machines & Levers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 212,
+                  "section": "Energy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-physics-energy-simple-machines-levers-six-simple-machines-mechanical-advantage",
+                  "name": "Six Simple Machines & Mechanical Advantage",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-physics-force-force-and-friction-force-as-push-pull-effects-of-force"
+                  ],
+                  "learning_objectives": [
+                    "Identify lever, wheel-axle, pulley, inclined plane, wedge, screw"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 212,
+                      "section": "Energy",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-physics-energy-simple-machines-levers-orders-of-levers-leverage-law-load-x-load-arm-effort-x-effort-arm",
+                  "name": "Orders of Levers & Leverage Law (Load x Load arm = Effort x Effort arm)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-physics-energy-simple-machines-levers-six-simple-machines-mechanical-advantage"
+                  ],
+                  "learning_objectives": [
+                    "Solve simple numericals on leverage"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 212,
+                      "section": "Energy",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-physics-light",
+          "name": "Light",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 213,
+              "section": "Light",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-physics-light-rectilinear-propagation-shadows",
+              "name": "Rectilinear Propagation & Shadows",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 213,
+                  "section": "Light",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-physics-light-rectilinear-propagation-shadows-rectilinear-propagation-of-light-pinhole-camera",
+                  "name": "Rectilinear Propagation of Light & Pinhole Camera",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain pinhole image size factors"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 213,
+                      "section": "Light",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-physics-light-rectilinear-propagation-shadows-shadows-umbra-penumbra-eclipses",
+                  "name": "Shadows (Umbra, Penumbra) & Eclipses",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain natural lunar and solar eclipses"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 213,
+                      "section": "Light",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-physics-magnetism",
+          "name": "Magnetism",
+          "chapter_number": "Theme 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 214,
+              "section": "Magnetism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-physics-magnetism-magnets-electromagnets-care-of-magnets",
+              "name": "Magnets, Electromagnets & Care of Magnets",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 214,
+                  "section": "Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-physics-magnetism-magnets-electromagnets-care-of-magnets-magnetic-properties-earth-s-magnetic-field-magnetization",
+                  "name": "Magnetic Properties, Earth's Magnetic Field & Magnetization",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish magnetic/non-magnetic materials and permanent/temporary magnets"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 214,
+                      "section": "Magnetism",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-physics-magnetism-magnets-electromagnets-care-of-magnets-electromagnets-core-choice-demagnetization",
+                  "name": "Electromagnets, Core Choice & Demagnetization",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain demagnetization by heating, hammering, electricity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 214,
+                      "section": "Magnetism",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Physics"
+      }
+    },
+    {
+      "id": "cisce-class06-chemistry",
+      "name": "Science - Chemistry (Paper / Discipline)",
+      "canonical_subject": "Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 239,
+          "section": "Science - Chemistry (Paper / Discipline)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-chemistry-introduction-to-chemistry",
+          "name": "Introduction to Chemistry",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 239,
+              "section": "Introduction to Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-chemistry-introduction-to-chemistry-scope-and-applications-of-chemistry",
+              "name": "Scope and Applications of Chemistry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 239,
+                  "section": "Introduction to Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-chemistry-introduction-to-chemistry-scope-and-applications-of-chemistry-historical-perspective-notable-chemists-everyday",
+                  "name": "Historical Perspective, Notable Chemists & Everyday Applications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore chemistry in food, cosmetics, clothing, medicines, industries"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 239,
+                      "section": "Introduction to Chemistry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-chemistry-elements-compounds-and-mixtures",
+          "name": "Elements, Compounds and Mixtures",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 241,
+              "section": "Elements, Compounds and Mixtures",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-chemistry-elements-compounds-and-mixtures-elements-symbols-compounds",
+              "name": "Elements, Symbols & Compounds",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 241,
+                  "section": "Elements, Compounds and Mixtures",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-chemistry-elements-compounds-and-mixtures-elements-symbols-compounds-elements-first-20-element-symbols-molecules-of-eleme",
+                  "name": "Elements, First 20 Element Symbols & Molecules of Elements",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write symbols and atomicity of first 20 elements"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 241,
+                      "section": "Elements, Compounds and Mixtures",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-chemistry-elements-compounds-and-mixtures-elements-symbols-compounds-compounds-vs-mixtures-formula-examples-h2o-co2-cao",
+                  "name": "Compounds vs Mixtures & Formula Examples (H2O, CO2, CaO)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-chemistry-elements-compounds-and-mixtures-elements-symbols-compounds-elements-first-20-element-symbols-molecules-of-eleme"
+                  ],
+                  "learning_objectives": [
+                    "Contrast fixed-ratio compounds with variable-ratio mixtures"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 241,
+                      "section": "Elements, Compounds and Mixtures",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class06-chemistry-elements-compounds-and-mixtures-separation-techniques-of-mixtures",
+              "name": "Separation Techniques of Mixtures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 242,
+                  "section": "Elements, Compounds and Mixtures",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-chemistry-elements-compounds-and-mixtures-separation-techniques-of-mixtures-sieving-sedimentation-decantation-filtration",
+                  "name": "Sieving, Sedimentation, Decantation, Filtration, Evaporation, Magnetic & Sublimation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-chemistry-elements-compounds-and-mixtures-elements-symbols-compounds-compounds-vs-mixtures-formula-examples-h2o-co2-cao"
+                  ],
+                  "learning_objectives": [
+                    "Select separation method based on physical properties"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 242,
+                      "section": "Elements, Compounds and Mixtures",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-chemistry-matter",
+          "name": "Matter",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 243,
+              "section": "Matter",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-chemistry-matter-particle-nature-effect-of-heat",
+              "name": "Particle Nature & Effect of Heat",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 243,
+                  "section": "Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-chemistry-matter-particle-nature-effect-of-heat-intermolecular-space-cohesive-forces-arrangement-in-three-states",
+                  "name": "Intermolecular Space, Cohesive Forces & Arrangement in Three States",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-chemistry-elements-compounds-and-mixtures-elements-symbols-compounds-elements-first-20-element-symbols-molecules-of-eleme"
+                  ],
+                  "learning_objectives": [
+                    "Explain states via particle spacing and forces"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 243,
+                      "section": "Matter",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-chemistry-matter-particle-nature-effect-of-heat-effect-of-heat-expansion-change-of-state-chemical-change",
+                  "name": "Effect of Heat: Expansion, Change of State & Chemical Change",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish thermal changes in matter"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 243,
+                      "section": "Matter",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-chemistry-water",
+          "name": "Water",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 245,
+              "section": "Water",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-chemistry-water-water-as-solvent-conservation-pollution",
+              "name": "Water as Solvent, Conservation & Pollution",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 245,
+                  "section": "Water",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-chemistry-water-water-as-solvent-conservation-pollution-water-resources-solute-solvent-solution-water-conservation",
+                  "name": "Water Resources, Solute-Solvent-Solution & Water Conservation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Define solute, solvent, solution and prevent water pollution"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 245,
+                      "section": "Water",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-chemistry-air-and-atmosphere",
+          "name": "Air and Atmosphere",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 247,
+              "section": "Air and Atmosphere",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-chemistry-air-and-atmosphere-composition-and-importance-of-air",
+              "name": "Composition and Importance of Air",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 247,
+                  "section": "Air and Atmosphere",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-chemistry-air-and-atmosphere-composition-and-importance-of-air-air-as-mixture-of-gases-percentage-composition-uses",
+                  "name": "Air as Mixture of Gases, Percentage Composition & Uses",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe roles of nitrogen, oxygen, CO2, water vapour, dust/smoke"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 247,
+                      "section": "Air and Atmosphere",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Chemistry"
+      }
+    },
+    {
+      "id": "cisce-class06-biology",
+      "name": "Science - Biology (Paper / Discipline)",
+      "canonical_subject": "Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 271,
+          "section": "Science - Biology (Paper / Discipline)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-biology-plant-life",
+          "name": "Plant Life",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 271,
+              "section": "Plant Life",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-biology-plant-life-the-leaf",
+              "name": "The Leaf",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 271,
+                  "section": "Plant Life",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-biology-plant-life-the-leaf-leaf-structure-simple-compound-leaves-venation-modifications",
+                  "name": "Leaf Structure, Simple/Compound Leaves, Venation & Modifications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Study tendrils, spines, scale leaves, insectivorous plants, Bryophyllum propagation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 271,
+                      "section": "Plant Life",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class06-biology-plant-life-the-flower-fruit-seed",
+              "name": "The Flower, Fruit & Seed",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 272,
+                  "section": "Plant Life",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-biology-plant-life-the-flower-fruit-seed-four-whorls-of-a-flower-pollination-fertilization",
+                  "name": "Four Whorls of a Flower, Pollination & Fertilization",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast self vs cross pollination (wind, water, insects)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 272,
+                      "section": "Plant Life",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-biology-plant-life-the-flower-fruit-seed-fruits-epicarp-mesocarp-endocarp-seeds-monocot-dicot-germination",
+                  "name": "Fruits (Epicarp, Mesocarp, Endocarp), Seeds (Monocot/Dicot) & Germination",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-biology-plant-life-the-flower-fruit-seed-four-whorls-of-a-flower-pollination-fertilization"
+                  ],
+                  "learning_objectives": [
+                    "Explain conditions for germination"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 272,
+                      "section": "Plant Life",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-biology-the-cell",
+          "name": "The Cell",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 273,
+              "section": "The Cell",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-biology-the-cell-cell-organelles-plant-vs-animal-cell",
+              "name": "Cell Organelles & Plant vs Animal Cell",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 273,
+                  "section": "The Cell",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-biology-the-cell-cell-organelles-plant-vs-animal-cell-cell-wall-membrane-plastids-nucleus-vacuole-cytoplasm",
+                  "name": "Cell Wall, Membrane, Plastids, Nucleus, Vacuole & Cytoplasm",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Diagram and compare plant and animal cells"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 273,
+                      "section": "The Cell",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-biology-human-body",
+          "name": "Human Body",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 274,
+              "section": "Human Body",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-biology-human-body-digestive-respiratory-circulatory-systems",
+              "name": "Digestive, Respiratory & Circulatory Systems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 274,
+                  "section": "Human Body",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-biology-human-body-digestive-respiratory-circulatory-systems-digestive-system-digestion-of-carbs-proteins-fats",
+                  "name": "Digestive System & Digestion of Carbs, Proteins, Fats",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace organ functions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 274,
+                      "section": "Human Body",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-biology-human-body-digestive-respiratory-circulatory-systems-respiratory-system-breathing-mechanism-respiratory-diseases",
+                  "name": "Respiratory System, Breathing Mechanism & Respiratory Diseases",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish respiration vs breathing; asthma, bronchitis, pneumonia, TB"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 274,
+                      "section": "Human Body",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-biology-human-body-digestive-respiratory-circulatory-systems-circulatory-system-heart-blood-components-blood-groups-a-b-a",
+                  "name": "Circulatory System: Heart, Blood Components, Blood Groups (A/B/AB/O) & BP",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify RBC, WBC, platelets, plasma, pulse"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 274,
+                      "section": "Human Body",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-biology-health-and-hygiene",
+          "name": "Health and Hygiene",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 276,
+              "section": "Health and Hygiene",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-biology-health-and-hygiene-diseases-and-hygiene",
+              "name": "Diseases and Hygiene",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 276,
+                  "section": "Health and Hygiene",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-biology-health-and-hygiene-diseases-and-hygiene-communicable-bacterial-viral-protozoal-helminth-non-communicable-diseases",
+                  "name": "Communicable (Bacterial, Viral, Protozoal, Helminth) & Non-Communicable Diseases",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe transmission modes and prevention"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 276,
+                      "section": "Health and Hygiene",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-biology-health-and-hygiene-diseases-and-hygiene-personal-environmental-hygiene-and-safe-waste-disposal",
+                  "name": "Personal & Environmental Hygiene and Safe Waste Disposal",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice clean surroundings"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 276,
+                      "section": "Health and Hygiene",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-biology-adaptation",
+          "name": "Adaptation",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 277,
+              "section": "Adaptation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-biology-adaptation-habitat-adaptations",
+              "name": "Habitat Adaptations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 277,
+                  "section": "Adaptation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-biology-adaptation-habitat-adaptations-aquatic-desert-mountain-aerial-adaptations-in-plants-animals",
+                  "name": "Aquatic, Desert, Mountain & Aerial Adaptations in Plants & Animals",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-biology-the-cell-cell-organelles-plant-vs-animal-cell-cell-wall-membrane-plastids-nucleus-vacuole-cytoplasm"
+                  ],
+                  "learning_objectives": [
+                    "Study lotus/fish, cactus/camel, pine/mountain goat, birds"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 277,
+                      "section": "Adaptation",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Biology"
+      }
+    }
+  ]
+}

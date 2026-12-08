@@ -1,0 +1,792 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class11-english-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Senior Secondary Stage Annual Examination (Class XI)",
+    "language": "English",
+    "subject_code": "301",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Section A: Reading Skills",
+          "component_type": "reading",
+          "marks": 26
+        },
+        {
+          "name": "Section B: Grammar (7) & Creative Writing Skills (16)",
+          "component_type": "writing",
+          "marks": 23
+        },
+        {
+          "name": "Section C: Literature (Hornbill & Snapshots)",
+          "component_type": "literature",
+          "marks": 31
+        },
+        {
+          "name": "Internal Assessment: Listening (5), Speaking (5), Project Work + Viva (10)",
+          "component_type": "internal_assessment",
+          "marks": 20
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-english-core-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-english-core-2026-27.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Hornbill (NCERT)",
+        "Snapshots (NCERT)"
+      ],
+      "alternative_course": {
+        "name": "English Elective",
+        "subject_code": "001",
+        "source_path": "syllabus/sources/CBSE/class-11-12-english-elective-2026-27.pdf"
+      }
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class11-english",
+      "name": "English Core",
+      "canonical_subject": "English",
+      "subject_code": "301",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-english-core-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class11-english-reading-skills",
+          "name": "Reading Skills",
+          "chapter_number": "Section A",
+          "component_type": "reading",
+          "discipline": "Reading",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 26,
+              "total_exam_marks": 80,
+              "weightage_percent": 32.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Reading Skills",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-english-core-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+              "page": 6,
+              "section": "Reading Skills",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-english-reading-skills-unseen-passages-note-making",
+              "name": "Unseen Passages & Note Making",
+              "component_type": "reading",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Reading Skills",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-reading-skills-unseen-passages-note-making-factual-descriptive-literary-passage-10-marks-case-based-passage-8-mark",
+                  "name": "Factual/Descriptive/Literary Passage (10 marks) & Case-Based Passage (8 marks)",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Comprehend, interpret, infer, and evaluate vocabulary across 600-750 words."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Reading Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-reading-skills-unseen-passages-note-making-note-making-5-marks-summarisation-up-to-50-words-3-marks",
+                  "name": "Note Making (5 marks) & Summarisation up to 50 words (3 marks)",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Structure notes with title, numbering/indenting, key/glossary, and concise summary."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Reading Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-english-grammar-and-creative-writing-skills",
+          "name": "Grammar and Creative Writing Skills",
+          "chapter_number": "Section B",
+          "component_type": "mixed",
+          "discipline": "Writing & Grammar",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 23,
+              "total_exam_marks": 80,
+              "weightage_percent": 28.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Grammar and Creative Writing Skills",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-english-core-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+              "page": 6,
+              "section": "Grammar and Creative Writing Skills",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-english-grammar-and-creative-writing-skills-grammar-7-marks",
+              "name": "Grammar (7 Marks)",
+              "component_type": "grammar",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Grammar and Creative Writing Skills",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-grammar-and-creative-writing-skills-grammar-7-marks-gap-filling-tenses-clauses-and-re-ordering-transformation-of-s",
+                  "name": "Gap Filling (Tenses, Clauses) and Re-ordering / Transformation of Sentences",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply tense sequence, clauses, modals, and passive/stylistic transformations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Grammar and Creative Writing Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-english-grammar-and-creative-writing-skills-creative-writing-skills-16-marks",
+              "name": "Creative Writing Skills (16 Marks)",
+              "component_type": "writing",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Grammar and Creative Writing Skills",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-grammar-and-creative-writing-skills-creative-writing-skills-16-marks-classified-advertisements-up-to-50-words-3-ma",
+                  "name": "Classified Advertisements (up to 50 words, 3 marks)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Draft classified ads with proper format and brevity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Grammar and Creative Writing Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-grammar-and-creative-writing-skills-creative-writing-skills-16-marks-poster-design-up-to-50-words-3-marks",
+                  "name": "Poster Design (up to 50 words, 3 marks)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Create visually structured awareness/event posters."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Grammar and Creative Writing Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-grammar-and-creative-writing-skills-creative-writing-skills-16-marks-speech-writing-120-150-words-5-marks",
+                  "name": "Speech Writing (120-150 words, 5 marks)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write coherent speeches on contemporary topics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Grammar and Creative Writing Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-grammar-and-creative-writing-skills-creative-writing-skills-16-marks-debate-writing-120-150-words-5-marks",
+                  "name": "Debate Writing (120-150 words, 5 marks)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Construct persuasive arguments for/against a motion."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Grammar and Creative Writing Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text",
+          "name": "Literature Text Book and Supplementary Reading Text",
+          "chapter_number": "Section C",
+          "component_type": "literature",
+          "discipline": "Literature",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 31,
+              "total_exam_marks": 80,
+              "weightage_percent": 38.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Literature Text Book and Supplementary Reading Text",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-english-core-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+              "page": 7,
+              "section": "Literature Text Book and Supplementary Reading Text",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-prose",
+              "name": "Hornbill — Prose",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Literature Text Book and Supplementary Reading Text",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-prose-the-portrait-of-a-lady",
+                  "name": "The Portrait of a Lady",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, character, and narrative technique in 'The Portrait of a Lady'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-prose-we-re-not-afraid-to-die-if-we-can-be-together",
+                  "name": "We're Not Afraid to Die... if We Can Be Together",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, character, and narrative technique in 'We're Not Afraid to Die... if We Can Be Together'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-prose-discovering-tut-the-saga-continues",
+                  "name": "Discovering Tut: The Saga Continues",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, character, and narrative technique in 'Discovering Tut: The Saga Continues'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-prose-the-adventure",
+                  "name": "The Adventure",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, character, and narrative technique in 'The Adventure'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-prose-silk-road",
+                  "name": "Silk Road",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, character, and narrative technique in 'Silk Road'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-poems",
+              "name": "Hornbill — Poems",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Literature Text Book and Supplementary Reading Text",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-poems-a-photograph",
+                  "name": "A Photograph",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret imagery, poetic devices, and central idea of 'A Photograph'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-poems-the-laburnum-top",
+                  "name": "The Laburnum Top",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret imagery, poetic devices, and central idea of 'The Laburnum Top'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-poems-the-voice-of-the-rain",
+                  "name": "The Voice of the Rain",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret imagery, poetic devices, and central idea of 'The Voice of the Rain'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-poems-childhood",
+                  "name": "Childhood",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret imagery, poetic devices, and central idea of 'Childhood'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-hornbill-poems-father-to-son",
+                  "name": "Father to Son",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret imagery, poetic devices, and central idea of 'Father to Son'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-snapshots-supplementary-reader",
+              "name": "Snapshots — Supplementary Reader",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Literature Text Book and Supplementary Reading Text",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-snapshots-supplementary-reader-the-summer-of-the-beautiful-whi",
+                  "name": "The Summer of the Beautiful White Horse",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, irony, and theme in 'The Summer of the Beautiful White Horse'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-snapshots-supplementary-reader-the-address",
+                  "name": "The Address",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, irony, and theme in 'The Address'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-snapshots-supplementary-reader-mother-s-day-play",
+                  "name": "Mother's Day (Play)",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, irony, and theme in 'Mother's Day (Play)'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-snapshots-supplementary-reader-birth",
+                  "name": "Birth",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, irony, and theme in 'Birth'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-english-literature-text-book-and-supplementary-reading-text-snapshots-supplementary-reader-the-tale-of-melon-city",
+                  "name": "The Tale of Melon City",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, irony, and theme in 'The Tale of Melon City'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Literature Text Book and Supplementary Reading Text",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-english-assessment-of-listening-speaking-als-project-work",
+          "name": "Assessment of Listening, Speaking (ALS) & Project Work",
+          "chapter_number": "Internal Assessment",
+          "component_type": "internal_assessment",
+          "discipline": "Internal Assessment",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-english-core-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "Assessment of Listening, Speaking (ALS) & Project Work",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-english-assessment-of-listening-speaking-als-project-work-als-research-project",
+              "name": "ALS & Research Project",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-english-core-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                  "page": 14,
+                  "section": "Assessment of Listening, Speaking (ALS) & Project Work",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-english-assessment-of-listening-speaking-als-project-work-als-research-project-listening-skills-5-speaking-skills-5-and-al",
+                  "name": "Listening Skills (5), Speaking Skills (5), and ALS Project Report + Viva (10)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Execute interview/documentary/theatre project (800-1000 words) and viva."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-english-core-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — English Core Code 301 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+                      "page": 14,
+                      "section": "Assessment of Listening, Speaking (ALS) & Project Work",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

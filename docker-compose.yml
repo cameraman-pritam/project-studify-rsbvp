@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: studify-backend
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      STUDIFY_BIND_ADDR: "0.0.0.0"
+      STUDIFY_PORT: "8080"
+      STUDIFY_MODEL_PATH: "/app/models/grader_model.bin"
+      STUDIFY_DB_PATH: "/app/data/studify.db"
+    volumes:
+      - ./backend/models:/app/models
+      - ./backend/data:/app/data
+      - ./backend/datasets:/app/datasets:ro
+      - ./syllabus:/app/syllabus:ro
+    restart: unless-stopped

@@ -1,0 +1,1059 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class10-english-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Secondary School Examination (AISSE)",
+    "language": "English",
+    "subject_code": "184",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Section A: Reading Skills",
+          "component_type": "reading",
+          "marks": 20
+        },
+        {
+          "name": "Section B: Writing Skills (10) & Grammar (10)",
+          "component_type": "writing",
+          "marks": 20
+        },
+        {
+          "name": "Section C: Language through Literature",
+          "component_type": "literature",
+          "marks": 40
+        },
+        {
+          "name": "Internal Assessment (incl. ALS 5 marks)",
+          "component_type": "internal_assessment",
+          "marks": 20
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class10-english-ll-2026-27",
+        "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-10-english-ll-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CBSE also offers English Communicative (Code 101) as an alternative English course in Class X (class-10-english-comm-2026-27.pdf).",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "First Flight (NCERT)",
+        "Footprints Without Feet (NCERT)",
+        "Words and Expressions - II (NCERT)"
+      ],
+      "alternative_course": {
+        "name": "English Communicative",
+        "subject_code": "101",
+        "source_path": "syllabus/sources/CBSE/class-10-english-comm-2026-27.pdf"
+      }
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class10-english",
+      "name": "English Language and Literature",
+      "canonical_subject": "English",
+      "subject_code": "184",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class10-english-ll-2026-27",
+          "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class10-english-reading-skills",
+          "name": "Reading Skills",
+          "chapter_number": "Section A",
+          "component_type": "reading",
+          "discipline": "Reading",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 2,
+                  "section": "Reading Skills",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-english-ll-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+              "page": 2,
+              "section": "Reading Skills",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-english-reading-skills-unseen-reading-comprehension",
+              "name": "Unseen Reading Comprehension",
+              "component_type": "reading",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 2,
+                  "section": "Reading Skills",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-reading-skills-unseen-reading-comprehension-discursive-passage-400-450-words-10-marks",
+                  "name": "Discursive Passage (400-450 words, 10 marks)",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse, infer, interpret, and evaluate vocabulary in discursive texts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 2,
+                      "section": "Reading Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-reading-skills-unseen-reading-comprehension-case-based-factual-passage-with-visual-inputs-200-250-words-10-marks",
+                  "name": "Case-Based Factual Passage with Visual Inputs (200-250 words, 10 marks)",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret statistical data, charts, and factual cues."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 2,
+                      "section": "Reading Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-english-writing-skills-and-grammar",
+          "name": "Writing Skills and Grammar",
+          "chapter_number": "Section B",
+          "component_type": "mixed",
+          "discipline": "Writing & Grammar",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 2,
+                  "section": "Writing Skills and Grammar",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-english-ll-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+              "page": 2,
+              "section": "Writing Skills and Grammar",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-english-writing-skills-and-grammar-grammar-10-marks",
+              "name": "Grammar (10 Marks)",
+              "component_type": "grammar",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 2,
+                  "section": "Writing Skills and Grammar",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-writing-skills-and-grammar-grammar-10-marks-determiners-tenses-modals-and-subject-verb-concord",
+                  "name": "Determiners, Tenses, Modals, and Subject-Verb Concord",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply accurate grammatical forms in gap filling and editing tasks."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 2,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-writing-skills-and-grammar-grammar-10-marks-reported-speech-commands-requests-statements-questions",
+                  "name": "Reported Speech (Commands, Requests, Statements, Questions)",
+                  "component_type": "grammar",
+                  "prerequisites": [
+                    "cbse-class10-english-writing-skills-and-grammar-grammar-10-marks-determiners-tenses-modals-and-subject-verb-concord"
+                  ],
+                  "learning_objectives": [
+                    "Transform direct and indirect speech accurately in context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 2,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-english-writing-skills-and-grammar-writing-skills-10-marks",
+              "name": "Writing Skills (10 Marks)",
+              "component_type": "writing",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 3,
+                  "section": "Writing Skills and Grammar",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-writing-skills-and-grammar-writing-skills-10-marks-formal-letter-based-on-given-situation-100-120-words-5-marks",
+                  "name": "Formal Letter Based on Given Situation (100-120 words, 5 marks)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compose formal letters with appropriate format, tone, and clarity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 3,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-writing-skills-and-grammar-writing-skills-10-marks-analytical-paragraph-on-map-chart-graph-cue-100-120-words-5-mar",
+                  "name": "Analytical Paragraph on Map/Chart/Graph/Cue (100-120 words, 5 marks)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Synthesise and interpret quantitative or visual cues into an analytical paragraph."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 3,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-english-language-through-literature",
+          "name": "Language through Literature",
+          "chapter_number": "Section C",
+          "component_type": "literature",
+          "discipline": "Literature",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 40,
+              "total_exam_marks": 80,
+              "weightage_percent": 50.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Language through Literature",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-english-ll-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+              "page": 4,
+              "section": "Language through Literature",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters",
+              "name": "First Flight — Prose (9 Chapters)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Language through Literature",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-a-letter-to-god",
+                  "name": "A Letter to God",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'A Letter to God'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-nelson-mandela-long-walk-to-freedom",
+                  "name": "Nelson Mandela - Long Walk to Freedom",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'Nelson Mandela - Long Walk to Freedom'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-stories-about-flying",
+                  "name": "Stories About Flying",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'Stories About Flying'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-from-the-diary-of-anne-frank",
+                  "name": "From the Diary of Anne Frank",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'From the Diary of Anne Frank'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-glimpses-of-india",
+                  "name": "Glimpses of India",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'Glimpses of India'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-mijbil-the-otter",
+                  "name": "Mijbil the Otter",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'Mijbil the Otter'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-madam-rides-the-bus",
+                  "name": "Madam Rides the Bus",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'Madam Rides the Bus'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-the-sermon-at-benares",
+                  "name": "The Sermon at Benares",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'The Sermon at Benares'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-prose-9-chapters-the-proposal-play",
+                  "name": "The Proposal (Play)",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse theme, plot, character, and literary expression in 'The Proposal (Play)'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems",
+              "name": "First Flight — Poems (10 Poems)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Language through Literature",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-dust-of-snow",
+                  "name": "Dust of Snow",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'Dust of Snow'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-fire-and-ice",
+                  "name": "Fire and Ice",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'Fire and Ice'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-a-tiger-in-the-zoo",
+                  "name": "A Tiger in the Zoo",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'A Tiger in the Zoo'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-how-to-tell-wild-animals",
+                  "name": "How to Tell Wild Animals",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'How to Tell Wild Animals'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-the-ball-poem",
+                  "name": "The Ball Poem",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'The Ball Poem'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-amanda",
+                  "name": "Amanda!",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'Amanda!'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-the-trees",
+                  "name": "The Trees",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'The Trees'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-fog",
+                  "name": "Fog",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'Fog'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-the-tale-of-custard-the-dragon",
+                  "name": "The Tale of Custard the Dragon",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'The Tale of Custard the Dragon'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-first-flight-poems-10-poems-for-anne-gregory",
+                  "name": "For Anne Gregory",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret central theme, poetic devices, and imagery in 'For Anne Gregory'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters",
+              "name": "Footprints Without Feet — Supplementary Reader (9 Chapters)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Language through Literature",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-a-triumph-of-surgery",
+                  "name": "A Triumph of Surgery",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'A Triumph of Surgery'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-the-thief-s-story",
+                  "name": "The Thief's Story",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'The Thief's Story'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-the-midnight-visitor",
+                  "name": "The Midnight Visitor",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'The Midnight Visitor'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-a-question-of-trust",
+                  "name": "A Question of Trust",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'A Question of Trust'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-footprints-without-feet",
+                  "name": "Footprints Without Feet",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'Footprints Without Feet'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-the-making-of-a-scientist",
+                  "name": "The Making of a Scientist",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'The Making of a Scientist'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-the-necklace",
+                  "name": "The Necklace",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'The Necklace'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-bholi",
+                  "name": "Bholi",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'Bholi'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-english-language-through-literature-footprints-without-feet-supplementary-reader-9-chapters-the-book-that-saved-the-earth",
+                  "name": "The Book that Saved the Earth",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate plot, character sketches, and extrapolative themes in 'The Book that Saved the Earth'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-english-language-through-literature-words-and-expressions-ii-workbook-units-1-4-and-7-11",
+              "name": "Words and Expressions - II Workbook (Units 1-4 and 7-11)",
+              "component_type": "activity",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Language through Literature",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-language-through-literature-words-and-expressions-ii-workbook-units-1-4-and-7-11-integrated-grammar-reading-writin",
+                  "name": "Integrated Grammar, Reading & Writing Practice (Units 1-4, 7-11)",
+                  "component_type": "activity",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Reinforce comprehension, vocabulary, and writing tasks aligned with First Flight."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Language through Literature",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-english-assessment-of-listening-and-speaking-skills-als-portfolio",
+          "name": "Assessment of Listening and Speaking Skills (ALS) & Portfolio",
+          "chapter_number": "Internal Assessment",
+          "component_type": "internal_assessment",
+          "discipline": "Internal Assessment",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class10-english-ll-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+              "page": 5,
+              "section": "Assessment of Listening and Speaking Skills (ALS) & Portfolio",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-english-assessment-of-listening-and-speaking-skills-als-portfolio-listening-speaking-art-integrated-projects-periodic-asse",
+              "name": "Listening, Speaking, Art-Integrated Projects & Periodic Assessment",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-english-ll-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                  "page": 7,
+                  "section": "Assessment of Listening and Speaking Skills (ALS) & Portfolio",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-english-assessment-of-listening-and-speaking-skills-als-portfolio-listening-speaking-art-integrated-projects-periodic-asse-assessment-of-li",
+                  "name": "Assessment of Listening and Speaking Skills (ALS - 5 marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Demonstrate interactive competence, fluency, pronunciation, and grammar/vocabulary in speaking & listening."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-english-ll-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Language and Literature Code 184 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf",
+                      "page": 7,
+                      "section": "Assessment of Listening and Speaking Skills (ALS) & Portfolio",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

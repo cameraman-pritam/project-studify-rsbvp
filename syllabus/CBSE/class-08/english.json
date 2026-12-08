@@ -1,0 +1,1199 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class08-english-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 8,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class08-english-poorvi-2026-27",
+        "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class08-english-poorvi-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Poorvi: Textbook of English for Grade 8 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class08-english",
+      "name": "English (Poorvi)",
+      "canonical_subject": "English",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class08-english-poorvi-2026-27",
+          "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class08-english-unit-1-wit-and-wisdom",
+          "name": "Unit 1: Wit and Wisdom",
+          "chapter_number": "Unit 1",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-unit-1-wit-and-wisdom-the-wit-that-won-hearts-story",
+              "name": "The Wit that Won Hearts (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 1: Wit and Wisdom",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-1-wit-and-wisdom-the-wit-that-won-hearts-story-reading-comprehension-and-appreciation-the-wit-that-won-hearts",
+                  "name": "Reading Comprehension and Appreciation: The Wit that Won Hearts",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'The Wit that Won Hearts'.",
+                    "Analyse intelligence, tact, and problem-solving in narrative."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-1-wit-and-wisdom-the-wit-that-won-hearts-story-vocabulary-grammar-in-context-and-expression-the-wit-that-won",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Wit that Won Hearts",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Wit that Won Hearts'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-1-wit-and-wisdom-a-concrete-example-poem",
+              "name": "A Concrete Example (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 1: Wit and Wisdom",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-1-wit-and-wisdom-a-concrete-example-poem-reading-comprehension-and-appreciation-a-concrete-example",
+                  "name": "Reading Comprehension and Appreciation: A Concrete Example",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'A Concrete Example'.",
+                    "Appreciate humour and irony in verse."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-1-wit-and-wisdom-a-concrete-example-poem-vocabulary-grammar-in-context-and-expression-a-concrete-example",
+                  "name": "Vocabulary, Grammar in Context, and Expression: A Concrete Example",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'A Concrete Example'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-1-wit-and-wisdom-wisdom-paves-the-way-drama-story",
+              "name": "Wisdom Paves the Way (Drama / Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 1: Wit and Wisdom",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-1-wit-and-wisdom-wisdom-paves-the-way-drama-story-reading-comprehension-and-appreciation-wisdom-paves-the-way",
+                  "name": "Reading Comprehension and Appreciation: Wisdom Paves the Way",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the drama / story 'Wisdom Paves the Way'.",
+                    "Explore moral reasoning and characterisation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-1-wit-and-wisdom-wisdom-paves-the-way-drama-story-vocabulary-grammar-in-context-and-expression-wisdom-paves-t",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Wisdom Paves the Way",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Wisdom Paves the Way'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-english-unit-2-values-and-dispositions",
+          "name": "Unit 2: Values and Dispositions",
+          "chapter_number": "Unit 2",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-unit-2-values-and-dispositions-a-tale-of-valour-major-somnath-sharma-and-the-battle-of-badgam-biographical-prose",
+              "name": "A Tale of Valour: Major Somnath Sharma and the Battle of Badgam (Biographical Prose)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 2: Values and Dispositions",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-2-values-and-dispositions-a-tale-of-valour-major-somnath-sharma-and-the-battle-of-badgam-biographical-prose-reading-comprehe",
+                  "name": "Reading Comprehension and Appreciation: A Tale of Valour: Major Somnath Sharma and the Battle of Badgam",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the biographical prose 'A Tale of Valour: Major Somnath Sharma and the Battle of Badgam'.",
+                    "Honour courage, duty, and historical heroism."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-2-values-and-dispositions-a-tale-of-valour-major-somnath-sharma-and-the-battle-of-badgam-biographical-prose-vocabulary-gramm",
+                  "name": "Vocabulary, Grammar in Context, and Expression: A Tale of Valour: Major Somnath Sharma and the Battle of Badgam",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'A Tale of Valour: Major Somnath Sharma and the Battle of Badgam'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-2-values-and-dispositions-somebody-s-mother-poem",
+              "name": "Somebody's Mother (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 2: Values and Dispositions",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-2-values-and-dispositions-somebody-s-mother-poem-reading-comprehension-and-appreciation-somebody-s-mother",
+                  "name": "Reading Comprehension and Appreciation: Somebody's Mother",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'Somebody's Mother'.",
+                    "Reflect on empathy, kindness, and poetic narrative."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-2-values-and-dispositions-somebody-s-mother-poem-vocabulary-grammar-in-context-and-expression-somebody-s-moth",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Somebody's Mother",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Somebody's Mother'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-2-values-and-dispositions-verghese-kurieni-too-had-a-dream-autobiographical-extract",
+              "name": "Verghese Kurien—I Too Had A Dream (Autobiographical Extract)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 2: Values and Dispositions",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-2-values-and-dispositions-verghese-kurieni-too-had-a-dream-autobiographical-extract-reading-comprehension-and",
+                  "name": "Reading Comprehension and Appreciation: Verghese Kurien—I Too Had A Dream",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the autobiographical extract 'Verghese Kurien—I Too Had A Dream'.",
+                    "Understand social entrepreneurship and cooperation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-2-values-and-dispositions-verghese-kurieni-too-had-a-dream-autobiographical-extract-vocabulary-grammar-in-con",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Verghese Kurien—I Too Had A Dream",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Verghese Kurien—I Too Had A Dream'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-english-unit-3-mystery-and-magic",
+          "name": "Unit 3: Mystery and Magic",
+          "chapter_number": "Unit 3",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-unit-3-mystery-and-magic-the-case-of-the-fifth-word-mystery-story",
+              "name": "The Case of the Fifth Word (Mystery Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 3: Mystery and Magic",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-3-mystery-and-magic-the-case-of-the-fifth-word-mystery-story-reading-comprehension-and-appreciation-the-case",
+                  "name": "Reading Comprehension and Appreciation: The Case of the Fifth Word",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the mystery story 'The Case of the Fifth Word'.",
+                    "Develop inferential reading and deductive reasoning."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-3-mystery-and-magic-the-case-of-the-fifth-word-mystery-story-vocabulary-grammar-in-context-and-expression-the",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Case of the Fifth Word",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Case of the Fifth Word'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-3-mystery-and-magic-the-magic-brush-of-dreams-poem",
+              "name": "The Magic Brush of Dreams (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 3: Mystery and Magic",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-3-mystery-and-magic-the-magic-brush-of-dreams-poem-reading-comprehension-and-appreciation-the-magic-brush-of",
+                  "name": "Reading Comprehension and Appreciation: The Magic Brush of Dreams",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'The Magic Brush of Dreams'.",
+                    "Explore narrative poetry and imagination."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-3-mystery-and-magic-the-magic-brush-of-dreams-poem-vocabulary-grammar-in-context-and-expression-the-magic-bru",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Magic Brush of Dreams",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Magic Brush of Dreams'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-3-mystery-and-magic-spectacular-wonders-non-fiction",
+              "name": "Spectacular Wonders (Non-fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 3: Mystery and Magic",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-3-mystery-and-magic-spectacular-wonders-non-fiction-reading-comprehension-and-appreciation-spectacular-wonder",
+                  "name": "Reading Comprehension and Appreciation: Spectacular Wonders",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the non-fiction 'Spectacular Wonders'.",
+                    "Engage with descriptive and expository writing."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-3-mystery-and-magic-spectacular-wonders-non-fiction-vocabulary-grammar-in-context-and-expression-spectacular",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Spectacular Wonders",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Spectacular Wonders'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-english-unit-4-environment",
+          "name": "Unit 4: Environment",
+          "chapter_number": "Unit 4",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-unit-4-environment-the-cherry-tree-story",
+              "name": "The Cherry Tree (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 4: Environment",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-4-environment-the-cherry-tree-story-reading-comprehension-and-appreciation-the-cherry-tree",
+                  "name": "Reading Comprehension and Appreciation: The Cherry Tree",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'The Cherry Tree'.",
+                    "Appreciate ecological patience and nurturing nature (Ruskin Bond)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-4-environment-the-cherry-tree-story-vocabulary-grammar-in-context-and-expression-the-cherry-tree",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Cherry Tree",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Cherry Tree'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-4-environment-harvest-hymn-poem",
+              "name": "Harvest Hymn (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 4: Environment",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-4-environment-harvest-hymn-poem-reading-comprehension-and-appreciation-harvest-hymn",
+                  "name": "Reading Comprehension and Appreciation: Harvest Hymn",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'Harvest Hymn'.",
+                    "Explore lyrical gratitude for nature's bounty (Sarojini Naidu)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-4-environment-harvest-hymn-poem-vocabulary-grammar-in-context-and-expression-harvest-hymn",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Harvest Hymn",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Harvest Hymn'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-4-environment-waiting-for-the-rain-prose",
+              "name": "Waiting for the Rain (Prose)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 4: Environment",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-4-environment-waiting-for-the-rain-prose-reading-comprehension-and-appreciation-waiting-for-the-rain",
+                  "name": "Reading Comprehension and Appreciation: Waiting for the Rain",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the prose 'Waiting for the Rain'.",
+                    "Analyse environmental dependence and empathy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-4-environment-waiting-for-the-rain-prose-vocabulary-grammar-in-context-and-expression-waiting-for-the-rain",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Waiting for the Rain",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Waiting for the Rain'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-english-unit-5-science-and-curiosity",
+          "name": "Unit 5: Science and Curiosity",
+          "chapter_number": "Unit 5",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-unit-5-science-and-curiosity-feathered-friend-science-fiction",
+              "name": "Feathered Friend (Science Fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Science and Curiosity",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-5-science-and-curiosity-feathered-friend-science-fiction-reading-comprehension-and-appreciation-feathered-fri",
+                  "name": "Reading Comprehension and Appreciation: Feathered Friend",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the science fiction 'Feathered Friend'.",
+                    "Analyse Arthur C. Clarke's sci-fi storytelling and theme."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-5-science-and-curiosity-feathered-friend-science-fiction-vocabulary-grammar-in-context-and-expression-feather",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Feathered Friend",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Feathered Friend'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-5-science-and-curiosity-magnifying-glass-poem",
+              "name": "Magnifying Glass (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Science and Curiosity",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-5-science-and-curiosity-magnifying-glass-poem-reading-comprehension-and-appreciation-magnifying-glass",
+                  "name": "Reading Comprehension and Appreciation: Magnifying Glass",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'Magnifying Glass'.",
+                    "Observe minute wonders through poetic imagery."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-5-science-and-curiosity-magnifying-glass-poem-vocabulary-grammar-in-context-and-expression-magnifying-glass",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Magnifying Glass",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Magnifying Glass'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class08-english-unit-5-science-and-curiosity-bibha-chowdhuri-the-beam-of-light-that-lit-the-path-for-women-in-indian-science-biogr",
+              "name": "Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science (Biography)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Science and Curiosity",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-unit-5-science-and-curiosity-bibha-chowdhuri-the-beam-of-light-that-lit-the-path-for-women-in-indian-science-biogr-reading-comprehe",
+                  "name": "Reading Comprehension and Appreciation: Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the biography 'Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science'.",
+                    "Celebrate Indian women pioneers in physics and scientific temper."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-unit-5-science-and-curiosity-bibha-chowdhuri-the-beam-of-light-that-lit-the-path-for-women-in-indian-science-biogr-vocabulary-gramm",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4",
+          "name": "Reading Comprehension and Literary Appreciation (NCF-SE CG-1, CG-4)",
+          "chapter_number": null,
+          "component_type": "reading",
+          "discipline": "Reading",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 5,
+              "section": "About the Book - Curricular Goals",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices",
+              "name": "Independent Reading and Literary Devices",
+              "component_type": "reading",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 5,
+                  "section": "Reading Comprehension and Literary Appreciation (NCF-SE CG-1, CG-4)",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-reading-comprehe",
+                  "name": "Reading Comprehension and Summarisation of Diverse Texts",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Develop independent reading comprehension and summarising skills across stories, poems, plays, essays, articles, and news reports."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-exploring-litera",
+                  "name": "Exploring Literary Devices and Forms",
+                  "component_type": "literature",
+                  "prerequisites": [
+                    "cbse-class08-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-reading-comprehe"
+                  ],
+                  "learning_objectives": [
+                    "Identify and appreciate rhyme, rhythm, imagery, simile, metaphor, alliteration, puns, and narrative forms."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6",
+          "name": "Writing, Speaking, Listening, and Linguistic Structures (NCF-SE CG-2, CG-3, CG-5, CG-6)",
+          "chapter_number": null,
+          "component_type": "writing",
+          "discipline": "Writing and Grammar",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+              "page": 5,
+              "section": "About the Book - Curricular Goals",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra",
+              "name": "Oral Communication, Writing, and Grammar",
+              "component_type": "writing",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                  "page": 5,
+                  "section": "Writing, Speaking, Listening, and Linguistic Structures (NCF-SE CG-2, CG-3, CG-5, CG-6)",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-expressive-and-r",
+                  "name": "Expressive and Reflective Writing",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write coherently about thoughts, feelings, and experiences of social events through guided prompts ('Let us write')."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-listening-speaki",
+                  "name": "Listening, Speaking, and Questioning Skills",
+                  "component_type": "activity",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Develop effective oral communication for questioning, describing, analysing, and responding ('Let us speak', 'Let us listen')."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-word-and-sentenc",
+                  "name": "Word and Sentence Structure and Language Games",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Recognise basic linguistic aspects (word and sentence structure, phonetics, wordplay) and apply them in oral and written expression."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

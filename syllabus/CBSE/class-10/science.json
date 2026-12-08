@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class10-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Secondary School Examination (AISSE)",
+    "language": "English",
+    "subject_code": "086",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination",
+          "component_type": "theory",
+          "marks": 80,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Multiple Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Portfolio",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Subject Enrichment (Practical Work)",
+          "component_type": "practical",
+          "marks": 5
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class10-science-2026-27",
+        "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-10-science-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Science - Textbook for Class X (NCERT)",
+        "Laboratory Manual - Science - Class X (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class10-science",
+      "name": "Science",
+      "canonical_subject": "Science",
+      "subject_code": "086",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class10-science-2026-27",
+          "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class10-science-chemical-substances-nature-and-behaviour",
+          "name": "Chemical Substances - Nature and Behaviour",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 25,
+              "total_exam_marks": 80,
+              "weightage_percent": 31.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Chemical Substances - Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+              "page": 4,
+              "section": "Chemical Substances - Nature and Behaviour",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-chemical-reactions-and-equations",
+              "name": "Chemical Reactions and Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Chemical Substances - Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-chemical-reactions-and-equations-balanced-chemical-equations-and-reaction",
+                  "name": "Balanced Chemical Equations and Reaction Types (Combination, Decomposition, Displacement, Double Displacement, Precipitation, Redox, Endo/Exothermic)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write balanced equations and classify chemical reaction types."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-periodic-classification-of-elements-formative-assessment-only",
+              "name": "Periodic Classification of Elements (Formative Assessment Only)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Chemical Substances - Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-periodic-classification-of-elements-formative-assessment-only-dobereiner-s-tri",
+                  "name": "Dobereiner's Triads, Newlands' Law, Mendeleev's & Modern Periodic Table, Periodic Trends",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Reinforce atomic periodicity understanding (assessed formatively only, excluded from year-end Board exam per p.4 & p.6)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ],
+              "extensions": {
+                "assessment_scope": "formative_only_excluded_from_board_exam"
+              }
+            },
+            {
+              "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-acids-bases-and-salts",
+              "name": "Acids, Bases and Salts",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 4,
+                  "section": "Chemical Substances - Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-acids-bases-and-salts-h-oh-definitions-indicators-neutralisation-and-ph-s",
+                  "name": "H+ / OH- Definitions, Indicators, Neutralisation, and pH Scale",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-chemical-substances-nature-and-behaviour-chemical-reactions-and-equations-balanced-chemical-equations-and-reaction"
+                  ],
+                  "learning_objectives": [
+                    "Explain pH importance in daily life and acid-base reactions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-acids-bases-and-salts-preparation-uses-naoh-bleaching-powder-baking-soda",
+                  "name": "Preparation & Uses: NaOH, Bleaching Powder, Baking Soda, Washing Soda, Plaster of Paris",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-chemical-substances-nature-and-behaviour-acids-bases-and-salts-h-oh-definitions-indicators-neutralisation-and-ph-s"
+                  ],
+                  "learning_objectives": [
+                    "Describe industrial preparation and uses of common salts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 4,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-metals-and-non-metals",
+              "name": "Metals and Non-metals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "Chemical Substances - Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-metals-and-non-metals-properties-reactivity-series-ionic-compounds-basic",
+                  "name": "Properties, Reactivity Series, Ionic Compounds, Basic Metallurgy, Corrosion & Prevention",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-chemical-substances-nature-and-behaviour-chemical-reactions-and-equations-balanced-chemical-equations-and-reaction"
+                  ],
+                  "learning_objectives": [
+                    "Apply reactivity series to extraction and corrosion prevention."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-carbon-and-its-compounds",
+              "name": "Carbon and its Compounds",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "Chemical Substances - Nature and Behaviour",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-carbon-and-its-compounds-covalent-bonding-versatile-nature-of-carbon-homo",
+                  "name": "Covalent Bonding, Versatile Nature of Carbon, Homologous Series, IUPAC Nomenclature",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Name saturated/unsaturated hydrocarbons and functional groups (halogen, alcohol, ketone, aldehyde)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-chemical-substances-nature-and-behaviour-carbon-and-its-compounds-chemical-properties-combustion-oxidation-additio",
+                  "name": "Chemical Properties (Combustion, Oxidation, Addition, Substitution), Ethanol, Ethanoic Acid, Soaps & Detergents",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-chemical-substances-nature-and-behaviour-carbon-and-its-compounds-covalent-bonding-versatile-nature-of-carbon-homo"
+                  ],
+                  "learning_objectives": [
+                    "Explain organic reactions and cleansing action of soaps vs detergents."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "Chemical Substances - Nature and Behaviour",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-science-world-of-living",
+          "name": "World of Living",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 25,
+              "total_exam_marks": 80,
+              "weightage_percent": 31.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+              "page": 5,
+              "section": "World of Living",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-science-world-of-living-life-processes",
+              "name": "Life Processes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-world-of-living-life-processes-nutrition-respiration-transport-and-excretion-in-plants-and-animals",
+                  "name": "Nutrition, Respiration, Transport, and Excretion in Plants and Animals",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain autotrophic/heterotrophic nutrition, cellular respiration, human heart/xylem-phloem transport, and nephron excretion."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-world-of-living-control-and-co-ordination-in-animals-and-plants",
+              "name": "Control and Co-ordination in Animals and Plants",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-world-of-living-control-and-co-ordination-in-animals-and-plants-tropic-movements-plant-hormones-human-nervous-syst",
+                  "name": "Tropic Movements, Plant Hormones, Human Nervous System, Reflex Action, and Animal Hormones",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-world-of-living-life-processes-nutrition-respiration-transport-and-excretion-in-plants-and-animals"
+                  ],
+                  "learning_objectives": [
+                    "Explain neural reflex arcs and endocrine regulation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-world-of-living-reproduction",
+              "name": "Reproduction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-world-of-living-reproduction-asexual-and-sexual-reproduction-in-plants-and-animals-reproductive-health-family-plan",
+                  "name": "Asexual and Sexual Reproduction in Plants and Animals; Reproductive Health & Family Planning",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-world-of-living-life-processes-nutrition-respiration-transport-and-excretion-in-plants-and-animals"
+                  ],
+                  "learning_objectives": [
+                    "Compare asexual/sexual reproduction and explain safe sex/contraception."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-world-of-living-heredity-and-evolution-formative-only",
+              "name": "Heredity (and Evolution — Formative Only)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "World of Living",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-world-of-living-heredity-and-evolution-formative-only-heredity-mendel-s-laws-of-inheritance-and-sex-determination",
+                  "name": "Heredity, Mendel's Laws of Inheritance, and Sex Determination",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-world-of-living-life-processes-nutrition-respiration-transport-and-excretion-in-plants-and-animals"
+                  ],
+                  "learning_objectives": [
+                    "Solve monohybrid/dihybrid crosses and explain human sex determination."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-world-of-living-heredity-and-evolution-formative-only-evolution-acquired-vs-inherited-traits-speciation-fossils-hu",
+                  "name": "Evolution: Acquired vs Inherited Traits, Speciation, Fossils, Human Evolution (Formative Only)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Assessed formatively only; excluded from year-end Board exam per p.5 & p.6."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "World of Living",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-science-natural-phenomena",
+          "name": "Natural Phenomena",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 12,
+              "total_exam_marks": 80,
+              "weightage_percent": 15.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "Natural Phenomena",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+              "page": 5,
+              "section": "Natural Phenomena",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-science-natural-phenomena-light-reflection-and-refraction",
+              "name": "Light — Reflection and Refraction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 5,
+                  "section": "Natural Phenomena",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-natural-phenomena-light-reflection-and-refraction-spherical-mirrors-image-formation-mirror-formula-and-magnificati",
+                  "name": "Spherical Mirrors, Image Formation, Mirror Formula, and Magnification",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Draw ray diagrams and solve mirror formula numericals (derivation not required)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "Natural Phenomena",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-natural-phenomena-light-reflection-and-refraction-refraction-refractive-index-spherical-lenses-lens-formula-magnif",
+                  "name": "Refraction, Refractive Index, Spherical Lenses, Lens Formula, Magnification, Power of a Lens",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-natural-phenomena-light-reflection-and-refraction-spherical-mirrors-image-formation-mirror-formula-and-magnificati"
+                  ],
+                  "learning_objectives": [
+                    "Apply Snell's law, lens formula, and dioptre power."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 5,
+                      "section": "Natural Phenomena",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-natural-phenomena-the-human-eye-and-the-colourful-world",
+              "name": "The Human Eye and the Colourful World",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 6,
+                  "section": "Natural Phenomena",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-natural-phenomena-the-human-eye-and-the-colourful-world-human-eye-defects-of-vision-myopia-hypermetropia-presbyopi",
+                  "name": "Human Eye, Defects of Vision (Myopia, Hypermetropia, Presbyopia) & Corrections",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-natural-phenomena-light-reflection-and-refraction-spherical-mirrors-image-formation-mirror-formula-and-magnificati"
+                  ],
+                  "learning_objectives": [
+                    "Explain accommodation and corrective lenses."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Natural Phenomena",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-natural-phenomena-the-human-eye-and-the-colourful-world-prism-refraction-dispersion-and-scattering-of-light",
+                  "name": "Prism Refraction, Dispersion, and Scattering of Light",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-natural-phenomena-light-reflection-and-refraction-spherical-mirrors-image-formation-mirror-formula-and-magnificati"
+                  ],
+                  "learning_objectives": [
+                    "Explain rainbow dispersion and atmospheric scattering (excluding sunrise/sunset colour)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Natural Phenomena",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-science-effects-of-current",
+          "name": "Effects of Current",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 13,
+              "total_exam_marks": 80,
+              "weightage_percent": 16.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 6,
+                  "section": "Effects of Current",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+              "page": 6,
+              "section": "Effects of Current",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-science-effects-of-current-electricity",
+              "name": "Electricity",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 6,
+                  "section": "Effects of Current",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-effects-of-current-electricity-electric-current-potential-difference-ohm-s-law-resistance-resistivity",
+                  "name": "Electric Current, Potential Difference, Ohm's Law, Resistance, Resistivity",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply Ohm's law and factors affecting resistance."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Effects of Current",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-effects-of-current-electricity-series-and-parallel-resistor-combinations-heating-effect-joule-s-law-electric-power",
+                  "name": "Series and Parallel Resistor Combinations, Heating Effect (Joule's Law), Electric Power",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-effects-of-current-electricity-electric-current-potential-difference-ohm-s-law-resistance-resistivity"
+                  ],
+                  "learning_objectives": [
+                    "Solve circuit combinations and compute power P = VI = I^2R = V^2/R."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Effects of Current",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-science-effects-of-current-magnetic-effects-of-electric-current",
+              "name": "Magnetic Effects of Electric Current",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 6,
+                  "section": "Effects of Current",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-effects-of-current-magnetic-effects-of-electric-current-magnetic-field-lines-straight-coil-solenoid-fields-force-o",
+                  "name": "Magnetic Field Lines, Straight/Coil/Solenoid Fields, Force on Conductor, Fleming's Left Hand Rule",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-effects-of-current-electricity-electric-current-potential-difference-ohm-s-law-resistance-resistivity"
+                  ],
+                  "learning_objectives": [
+                    "Predict magnetic field patterns and force direction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Effects of Current",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-effects-of-current-magnetic-effects-of-electric-current-ac-vs-dc-frequency-of-ac-domestic-electric-circuits",
+                  "name": "AC vs DC, Frequency of AC, Domestic Electric Circuits",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-effects-of-current-electricity-electric-current-potential-difference-ohm-s-law-resistance-resistivity"
+                  ],
+                  "learning_objectives": [
+                    "Compare AC/DC and explain earth wire, fuse, and domestic wiring safety."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Effects of Current",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-effects-of-current-magnetic-effects-of-electric-current-electric-motor-electromagnetic-induction-electric-generato",
+                  "name": "Electric Motor, Electromagnetic Induction, Electric Generator (Formative Only)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-science-effects-of-current-electricity-electric-current-potential-difference-ohm-s-law-resistance-resistivity"
+                  ],
+                  "learning_objectives": [
+                    "Assessed formatively only; excluded from year-end Board exam per p.6."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Effects of Current",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-science-natural-resources",
+          "name": "Natural Resources",
+          "chapter_number": "Unit V",
+          "component_type": "theory",
+          "discipline": "Environmental Science",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 5,
+              "total_exam_marks": 80,
+              "weightage_percent": 6.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 6,
+                  "section": "Natural Resources",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+              "page": 6,
+              "section": "Natural Resources",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-science-natural-resources-our-environment",
+              "name": "Our Environment",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 6,
+                  "section": "Natural Resources",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-natural-resources-our-environment-ecosystems-food-chains-webs-ozone-depletion-waste-management-biodegradable-vs-no",
+                  "name": "Ecosystems, Food Chains/Webs, Ozone Depletion, Waste Management, Biodegradable vs Non-biodegradable",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse trophic energy flow and environmental mitigation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 6,
+                      "section": "Natural Resources",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-science-prescribed-laboratory-experiments-14-experiments",
+          "name": "Prescribed Laboratory Experiments (14 Experiments)",
+          "chapter_number": "Practicals",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class10-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+              "page": 7,
+              "section": "Prescribed Laboratory Experiments (14 Experiments)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-science-prescribed-laboratory-experiments-14-experiments-chemistry-physics-and-biology-practicals",
+              "name": "Chemistry, Physics, and Biology Practicals",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                  "page": 7,
+                  "section": "Prescribed Laboratory Experiments (14 Experiments)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-science-prescribed-laboratory-experiments-14-experiments-chemistry-physics-and-biology-practicals-chemistry-practicals-ph",
+                  "name": "Chemistry Practicals: pH & Acid/Base Reactions (Exp 1), Reaction Types (Exp 2), Reactivity Series (Exp 3), Acetic Acid (Exp 8), Soap in Soft/Hard Water (Exp 9)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class10-science-chemical-substances-nature-and-behaviour-acids-bases-and-salts-h-oh-definitions-indicators-neutralisation-and-ph-s"
+                  ],
+                  "learning_objectives": [
+                    "Conduct chemical tests and classify reactions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 7,
+                      "section": "Prescribed Laboratory Experiments (14 Experiments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-prescribed-laboratory-experiments-14-experiments-chemistry-physics-and-biology-practicals-physics-practicals-ohm-s",
+                  "name": "Physics Practicals: Ohm's Law V-I Graph (Exp 4), Series/Parallel Resistance (Exp 5), Focal Length Concave Mirror & Convex Lens (Exp 10), Glass Slab Refraction (Exp 11), Glass Prism Ray Trace (Exp 13)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class10-science-effects-of-current-electricity-electric-current-potential-difference-ohm-s-law-resistance-resistivity",
+                    "cbse-class10-science-natural-phenomena-light-reflection-and-refraction-spherical-mirrors-image-formation-mirror-formula-and-magnificati"
+                  ],
+                  "learning_objectives": [
+                    "Measure electrical and optical parameters accurately."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 7,
+                      "section": "Prescribed Laboratory Experiments (14 Experiments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-science-prescribed-laboratory-experiments-14-experiments-chemistry-physics-and-biology-practicals-biology-practicals-stoma",
+                  "name": "Biology Practicals: Stomata Leaf Peel (Exp 6), CO2 in Respiration (Exp 7), Binary Fission Amoeba & Budding Yeast/Hydra (Exp 12), Dicot Seed Embryo (Exp 14)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class10-science-world-of-living-life-processes-nutrition-respiration-transport-and-excretion-in-plants-and-animals"
+                  ],
+                  "learning_objectives": [
+                    "Observe biological slides and physiological processes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Science Code 086 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+                      "page": 7,
+                      "section": "Prescribed Laboratory Experiments (14 Experiments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

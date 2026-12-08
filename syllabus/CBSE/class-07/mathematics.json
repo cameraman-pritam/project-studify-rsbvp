@@ -1,0 +1,1258 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class07-mathematics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 7,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+        "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class07-maths-ganita-prakash-p1-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      },
+      {
+        "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+        "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+        "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class07-maths-ganita-prakash-p2-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Ganita Prakash Grade 7 Part I (NCERT)",
+        "Ganita Prakash Grade 7 Part II (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class07-mathematics",
+      "name": "Mathematics (Ganita Prakash Parts I & II)",
+      "canonical_subject": "Mathematics",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+          "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        },
+        {
+          "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+          "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+          "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class07-mathematics-large-numbers-around-us",
+          "name": "Large Numbers Around Us",
+          "chapter_number": "Part I - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Number System",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-large-numbers-around-us-place-value-systems-and-estimation",
+              "name": "Place Value Systems and Estimation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-large-numbers-around-us-place-value-systems-and-estimation-lakhs-crores-millions-and-billions",
+                  "name": "Lakhs, Crores, Millions, and Billions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, write, and compare large numbers in Indian and International numeration systems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-large-numbers-around-us-place-value-systems-and-estimation-estimation-and-order-of-magnitude-in-context",
+                  "name": "Estimation and Order of Magnitude in Context",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-large-numbers-around-us-place-value-systems-and-estimation-lakhs-crores-millions-and-billions"
+                  ],
+                  "learning_objectives": [
+                    "Apply rounding and estimation to real-world quantities."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-arithmetic-expressions",
+          "name": "Arithmetic Expressions",
+          "chapter_number": "Part I - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-arithmetic-expressions-order-of-operations-and-brackets",
+              "name": "Order of Operations and Brackets",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-arithmetic-expressions-order-of-operations-and-brackets-evaluating-multi-operation-expressions",
+                  "name": "Evaluating Multi-Operation Expressions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply precedence of operations and brackets unambiguously."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-arithmetic-expressions-order-of-operations-and-brackets-properties-of-operations-and-distributive-idea",
+                  "name": "Properties of Operations and Distributive Idea",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-arithmetic-expressions-order-of-operations-and-brackets-evaluating-multi-operation-expressions"
+                  ],
+                  "learning_objectives": [
+                    "Simplify numerical expressions using associative, commutative, and distributive laws."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-a-peek-beyond-the-point",
+          "name": "A Peek Beyond the Point",
+          "chapter_number": "Part I - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-a-peek-beyond-the-point-decimal-representation-addition-and-subtraction",
+              "name": "Decimal Representation, Addition, and Subtraction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-a-peek-beyond-the-point-decimal-representation-addition-and-subtraction-place-value-of-tenths-hundredths-and-t",
+                  "name": "Place Value of Tenths, Hundredths, and Thousandths",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Represent and compare decimal numbers on number lines and scales."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-a-peek-beyond-the-point-decimal-representation-addition-and-subtraction-addition-and-subtraction-of-decimals",
+                  "name": "Addition and Subtraction of Decimals",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-a-peek-beyond-the-point-decimal-representation-addition-and-subtraction-place-value-of-tenths-hundredths-and-t"
+                  ],
+                  "learning_objectives": [
+                    "Add and subtract decimal quantities in measurement contexts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-expressions-using-letter-numbers",
+          "name": "Expressions using Letter-Numbers",
+          "chapter_number": "Part I - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-expressions-using-letter-numbers-introduction-to-algebraic-expressions",
+              "name": "Introduction to Algebraic Expressions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-expressions-using-letter-numbers-introduction-to-algebraic-expressions-variables-letter-numbers-and-forming-ex",
+                  "name": "Variables (Letter-Numbers) and Forming Expressions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-arithmetic-expressions-order-of-operations-and-brackets-evaluating-multi-operation-expressions"
+                  ],
+                  "learning_objectives": [
+                    "Represent unknown quantities and patterns using algebraic expressions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-expressions-using-letter-numbers-introduction-to-algebraic-expressions-simplifying-linear-algebraic-expression",
+                  "name": "Simplifying Linear Algebraic Expressions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-expressions-using-letter-numbers-introduction-to-algebraic-expressions-variables-letter-numbers-and-forming-ex"
+                  ],
+                  "learning_objectives": [
+                    "Combine like terms and evaluate algebraic expressions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-parallel-and-intersecting-lines",
+          "name": "Parallel and Intersecting Lines",
+          "chapter_number": "Part I - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-parallel-and-intersecting-lines-angle-relationships",
+              "name": "Angle Relationships",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-parallel-and-intersecting-lines-angle-relationships-vertically-opposite-linear-pair-and-complementary-suppleme",
+                  "name": "Vertically Opposite, Linear Pair, and Complementary/Supplementary Angles",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Determine unknown angles at intersecting lines."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-parallel-and-intersecting-lines-angle-relationships-transversals-across-parallel-lines",
+                  "name": "Transversals Across Parallel Lines",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-parallel-and-intersecting-lines-angle-relationships-vertically-opposite-linear-pair-and-complementary-suppleme"
+                  ],
+                  "learning_objectives": [
+                    "Identify and use corresponding, alternate interior, and co-interior angles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-number-play",
+          "name": "Number Play",
+          "chapter_number": "Part I - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Computational Thinking",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-number-play-parity-sequences-and-cryptarithms",
+              "name": "Parity, Sequences, and Cryptarithms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-number-play-parity-sequences-and-cryptarithms-parity-rules-even-odd-in-problem-solving",
+                  "name": "Parity Rules (Even/Odd) in Problem Solving",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply parity arguments to mathematical puzzles and grids."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-number-play-parity-sequences-and-cryptarithms-virahanka-fibonacci-sequence-and-cryptarithms",
+                  "name": "Virahanka-Fibonacci Sequence and Cryptarithms",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore recursive sequences and logical digit-substitution puzzles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-a-tale-of-three-intersecting-lines",
+          "name": "A Tale of Three Intersecting Lines",
+          "chapter_number": "Part I - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-a-tale-of-three-intersecting-lines-properties-of-triangles",
+              "name": "Properties of Triangles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-a-tale-of-three-intersecting-lines-properties-of-triangles-triangle-inequality-and-constructions",
+                  "name": "Triangle Inequality and Constructions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-parallel-and-intersecting-lines-angle-relationships-vertically-opposite-linear-pair-and-complementary-suppleme"
+                  ],
+                  "learning_objectives": [
+                    "Verify sum of two sides exceeds the third side and construct triangles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-a-tale-of-three-intersecting-lines-properties-of-triangles-angle-sum-property-and-exterior-angle-property",
+                  "name": "Angle Sum Property and Exterior Angle Property",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-a-tale-of-three-intersecting-lines-properties-of-triangles-triangle-inequality-and-constructions"
+                  ],
+                  "learning_objectives": [
+                    "Prove and apply the 180-degree angle sum and exterior angle theorems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-working-with-fractions",
+          "name": "Working with Fractions",
+          "chapter_number": "Part I - Chapter 8",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-working-with-fractions-multiplication-and-division-of-fractions",
+              "name": "Multiplication and Division of Fractions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-working-with-fractions-multiplication-and-division-of-fractions-multiplication-of-fractions",
+                  "name": "Multiplication of Fractions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Multiply fractions by whole numbers and fractions using area models."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-working-with-fractions-multiplication-and-division-of-fractions-reciprocal-and-division-of-fractions",
+                  "name": "Reciprocal and Division of Fractions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-working-with-fractions-multiplication-and-division-of-fractions-multiplication-of-fractions"
+                  ],
+                  "learning_objectives": [
+                    "Divide fractions using reciprocals and solve contextual word problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-geometric-twins",
+          "name": "Geometric Twins",
+          "chapter_number": "Part II - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-geometric-twins-congruence-of-plane-figures",
+              "name": "Congruence of Plane Figures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-geometric-twins-congruence-of-plane-figures-concept-of-congruence-and-superposition",
+                  "name": "Concept of Congruence and Superposition",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-a-tale-of-three-intersecting-lines-properties-of-triangles-triangle-inequality-and-constructions"
+                  ],
+                  "learning_objectives": [
+                    "Identify congruent plane figures and corresponding parts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-geometric-twins-congruence-of-plane-figures-congruence-criteria-for-triangles-sss-sas-asa-rhs",
+                  "name": "Congruence Criteria for Triangles (SSS, SAS, ASA, RHS)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-geometric-twins-congruence-of-plane-figures-concept-of-congruence-and-superposition"
+                  ],
+                  "learning_objectives": [
+                    "Test congruence of triangles using standard criteria."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-operations-with-integers",
+          "name": "Operations with Integers",
+          "chapter_number": "Part II - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Number System",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-operations-with-integers-multiplication-and-division-of-integers",
+              "name": "Multiplication and Division of Integers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-operations-with-integers-multiplication-and-division-of-integers-multiplication-of-positive-and-negative-integ",
+                  "name": "Multiplication of Positive and Negative Integers",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply sign rules and distributive property for integer multiplication."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-operations-with-integers-multiplication-and-division-of-integers-division-of-integers-and-properties",
+                  "name": "Division of Integers and Properties",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-operations-with-integers-multiplication-and-division-of-integers-multiplication-of-positive-and-negative-integ"
+                  ],
+                  "learning_objectives": [
+                    "Perform integer division and recognise division-by-zero restriction."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-finding-common-ground",
+          "name": "Finding Common Ground",
+          "chapter_number": "Part II - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Number Theory",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-finding-common-ground-hcf-and-lcm",
+              "name": "HCF and LCM",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-finding-common-ground-hcf-and-lcm-prime-factorisation-method-for-hcf-and-lcm",
+                  "name": "Prime Factorisation Method for HCF and LCM",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute HCF and LCM using prime factorisation and common divisors."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-finding-common-ground-hcf-and-lcm-applications-of-hcf-and-lcm",
+                  "name": "Applications of HCF and LCM",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve contextual problems involving divisibility and cyclic events."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-another-peek-beyond-the-point",
+          "name": "Another Peek Beyond the Point",
+          "chapter_number": "Part II - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-another-peek-beyond-the-point-multiplication-and-division-of-decimals",
+              "name": "Multiplication and Division of Decimals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-another-peek-beyond-the-point-multiplication-and-division-of-decimals-multiplying-decimal-numbers",
+                  "name": "Multiplying Decimal Numbers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-a-peek-beyond-the-point-decimal-representation-addition-and-subtraction-place-value-of-tenths-hundredths-and-t"
+                  ],
+                  "learning_objectives": [
+                    "Multiply decimals by powers of 10 and other decimal numbers."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-another-peek-beyond-the-point-multiplication-and-division-of-decimals-dividing-decimal-numbers",
+                  "name": "Dividing Decimal Numbers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-a-peek-beyond-the-point-decimal-representation-addition-and-subtraction-place-value-of-tenths-hundredths-and-t"
+                  ],
+                  "learning_objectives": [
+                    "Divide decimals accurately and interpret quotients in real-world units."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-connecting-the-dots",
+          "name": "Connecting the Dots...",
+          "chapter_number": "Part II - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Data and Quantitative Reasoning",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-connecting-the-dots-ratio-proportion-and-data-interpretation",
+              "name": "Ratio, Proportion, and Data Interpretation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-connecting-the-dots-ratio-proportion-and-data-interpretation-connecting-numerical-relationships-and-patterns",
+                  "name": "Connecting Numerical Relationships and Patterns",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse quantitative connections across tables, ratios, and graphs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-constructions-and-tilings",
+          "name": "Constructions and Tilings",
+          "chapter_number": "Part II - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-constructions-and-tilings-geometric-constructions-and-tessellations",
+              "name": "Geometric Constructions and Tessellations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-constructions-and-tilings-geometric-constructions-and-tessellations-constructing-geometric-figures-and-angle-l",
+                  "name": "Constructing Geometric Figures and Angle/Line Bisectors",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-parallel-and-intersecting-lines-angle-relationships-vertically-opposite-linear-pair-and-complementary-suppleme"
+                  ],
+                  "learning_objectives": [
+                    "Perform ruler-and-compass constructions of bisectors and polygons."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-constructions-and-tilings-geometric-constructions-and-tessellations-tilings-and-tessellations-of-plane-shapes",
+                  "name": "Tilings and Tessellations of Plane Shapes",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-a-tale-of-three-intersecting-lines-properties-of-triangles-triangle-inequality-and-constructions"
+                  ],
+                  "learning_objectives": [
+                    "Analyse which polygons tile the plane using angle sums."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-mathematics-finding-the-unknown",
+          "name": "Finding the Unknown",
+          "chapter_number": "Part II - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-mathematics-finding-the-unknown-simple-linear-equations",
+              "name": "Simple Linear Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-mathematics-finding-the-unknown-simple-linear-equations-forming-simple-equations-from-word-problems",
+                  "name": "Forming Simple Equations from Word Problems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-expressions-using-letter-numbers-introduction-to-algebraic-expressions-variables-letter-numbers-and-forming-ex"
+                  ],
+                  "learning_objectives": [
+                    "Translate verbal situations into linear equations in one variable."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-mathematics-finding-the-unknown-simple-linear-equations-solving-linear-equations-by-balancing-transposition",
+                  "name": "Solving Linear Equations by Balancing / Transposition",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class07-mathematics-finding-the-unknown-simple-linear-equations-forming-simple-equations-from-word-problems"
+                  ],
+                  "learning_objectives": [
+                    "Solve one-variable linear equations and verify solutions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 7 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

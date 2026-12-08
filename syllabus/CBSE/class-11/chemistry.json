@@ -1,0 +1,886 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class11-chemistry-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2026",
+    "examination": "Senior Secondary Stage Annual Examination (Class XI)",
+    "language": "English",
+    "subject_code": "043",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Theory Examination",
+          "component_type": "theory",
+          "marks": 70,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Practical: Volumetric (8), Salt Analysis (8), Content-Based (6), Project (4), Class Record & Viva (4)",
+          "component_type": "practical",
+          "marks": 30
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-chemistry-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-chemistry-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Chemistry Part I & II Class XI (NCERT)",
+        "Manual of Microscale Chemistry Laboratory Kit (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class11-chemistry",
+      "name": "Chemistry",
+      "canonical_subject": "Chemistry",
+      "subject_code": "043",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-chemistry-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class11-chemistry-some-basic-concepts-of-chemistry",
+          "name": "Some Basic Concepts of Chemistry",
+          "chapter_number": "Unit 1",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Some Basic Concepts of Chemistry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 2,
+              "section": "Some Basic Concepts of Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-some-basic-concepts-of-chemistry-matter-mole-concept-stoichiometry",
+              "name": "Matter, Mole Concept & Stoichiometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Some Basic Concepts of Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-some-basic-concepts-of-chemistry-matter-mole-concept-stoichiometry-laws-of-chemical-combination-dalton-s-theory",
+                  "name": "Laws of Chemical Combination, Dalton's Theory, Mole Concept, Molar Mass, Percentage Composition, Stoichiometry",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform stoichiometric, limiting reagent, and concentration calculations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Some Basic Concepts of Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-structure-of-atom",
+          "name": "Structure of Atom",
+          "chapter_number": "Unit 2",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 9,
+              "total_exam_marks": 70,
+              "weightage_percent": 12.86,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Structure of Atom",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 2,
+              "section": "Structure of Atom",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model",
+              "name": "Atomic Models & Quantum Mechanical Model",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Structure of Atom",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model-subatomic-particles-bohr-model-dual-nature-heisenberg-p",
+                  "name": "Subatomic Particles, Bohr Model, Dual Nature, Heisenberg Principle, Quantum Numbers, Orbitals, Aufbau/Pauli/Hund Rules",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-some-basic-concepts-of-chemistry-matter-mole-concept-stoichiometry-laws-of-chemical-combination-dalton-s-theory"
+                  ],
+                  "learning_objectives": [
+                    "Write electronic configurations and apply quantum numbers."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Structure of Atom",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-classification-of-elements-and-periodicity-in-properties",
+          "name": "Classification of Elements and Periodicity in Properties",
+          "chapter_number": "Unit 3",
+          "component_type": "theory",
+          "discipline": "Inorganic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 70,
+              "weightage_percent": 8.57,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Classification of Elements and Periodicity in Properties",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 2,
+              "section": "Classification of Elements and Periodicity in Properties",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-classification-of-elements-and-periodicity-in-properties-modern-periodic-table-trends",
+              "name": "Modern Periodic Table & Trends",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Classification of Elements and Periodicity in Properties",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-classification-of-elements-and-periodicity-in-properties-modern-periodic-table-trends-modern-periodic-law-z-100",
+                  "name": "Modern Periodic Law, Z>100 IUPAC Naming, s/p/d/f Blocks, Periodic Trends (Radii, IE, EGE, Electronegativity)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model-subatomic-particles-bohr-model-dual-nature-heisenberg-p"
+                  ],
+                  "learning_objectives": [
+                    "Predict chemical periodicity across periods and groups."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Classification of Elements and Periodicity in Properties",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-chemical-bonding-and-molecular-structure",
+          "name": "Chemical Bonding and Molecular Structure",
+          "chapter_number": "Unit 4",
+          "component_type": "theory",
+          "discipline": "Physical / Inorganic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Chemical Bonding and Molecular Structure",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 2,
+              "section": "Chemical Bonding and Molecular Structure",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-chemical-bonding-and-molecular-structure-bonding-theories-hybridisation",
+              "name": "Bonding Theories & Hybridisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 2,
+                  "section": "Chemical Bonding and Molecular Structure",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-chemical-bonding-and-molecular-structure-bonding-theories-hybridisation-kossel-lewis-ionic-bond-bond-parameters",
+                  "name": "Kossel-Lewis, Ionic Bond, Bond Parameters, VSEPR Theory, Valence Bond Theory, Hybridisation, MOT, Hydrogen Bonding",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-classification-of-elements-and-periodicity-in-properties-modern-periodic-table-trends-modern-periodic-law-z-100"
+                  ],
+                  "learning_objectives": [
+                    "Predict molecular geometry using VSEPR and draw MO diagrams for homonuclear diatomics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 2,
+                      "section": "Chemical Bonding and Molecular Structure",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-chemical-thermodynamics",
+          "name": "Chemical Thermodynamics",
+          "chapter_number": "Unit 5",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 9,
+              "total_exam_marks": 70,
+              "weightage_percent": 12.86,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Chemical Thermodynamics",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Chemical Thermodynamics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-chemical-thermodynamics-laws-of-thermodynamics-gibbs-energy",
+              "name": "Laws of Thermodynamics & Gibbs Energy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Chemical Thermodynamics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-chemical-thermodynamics-laws-of-thermodynamics-gibbs-energy-thermodynamic-terms-first-law-du-dh-calorimetry-hess",
+                  "name": "Thermodynamic Terms, First Law (dU, dH), Calorimetry, Hess's Law, Reaction Enthalpies, Entropy, Spontaneity, Gibbs Free Energy",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-some-basic-concepts-of-chemistry-matter-mole-concept-stoichiometry-laws-of-chemical-combination-dalton-s-theory"
+                  ],
+                  "learning_objectives": [
+                    "Calculate enthalpy changes and predict spontaneity via dG = dH - TdS."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Chemical Thermodynamics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-equilibrium",
+          "name": "Equilibrium",
+          "chapter_number": "Unit 6",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Equilibrium",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Equilibrium",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-equilibrium-chemical-ionic-equilibrium",
+              "name": "Chemical & Ionic Equilibrium",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Equilibrium",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-equilibrium-chemical-ionic-equilibrium-dynamic-equilibrium-kc-kp-reaction-quotient-q-le-chatelier-s-principle-ac",
+                  "name": "Dynamic Equilibrium, Kc/Kp, Reaction Quotient Q, Le Chatelier's Principle, Acids/Bases, pH, Buffers, Solubility Product (Ksp)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-chemical-thermodynamics-laws-of-thermodynamics-gibbs-energy-thermodynamic-terms-first-law-du-dh-calorimetry-hess"
+                  ],
+                  "learning_objectives": [
+                    "Compute equilibrium constants, pH of buffers, and Ksp."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Equilibrium",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-redox-reactions",
+          "name": "Redox Reactions",
+          "chapter_number": "Unit 7",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 4,
+              "total_exam_marks": 70,
+              "weightage_percent": 5.71,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Redox Reactions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Redox Reactions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-redox-reactions-oxidation-reduction-balancing",
+              "name": "Oxidation-Reduction & Balancing",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Redox Reactions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-redox-reactions-oxidation-reduction-balancing-electron-transfer-oxidation-number-balancing-redox-reactions-elect",
+                  "name": "Electron Transfer, Oxidation Number, Balancing Redox Reactions, Electrode Processes",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-chemical-bonding-and-molecular-structure-bonding-theories-hybridisation-kossel-lewis-ionic-bond-bond-parameters"
+                  ],
+                  "learning_objectives": [
+                    "Balance redox equations by oxidation number and half-reaction methods."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Redox Reactions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques",
+          "name": "Organic Chemistry: Some Basic Principles and Techniques",
+          "chapter_number": "Unit 8",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 11,
+              "total_exam_marks": 70,
+              "weightage_percent": 15.71,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Organic Chemistry: Some Basic Principles and Techniques",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Organic Chemistry: Some Basic Principles and Techniques",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-organic-nomenclature-isomerism-mechanisms",
+              "name": "Organic Nomenclature, Isomerism & Mechanisms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Organic Chemistry: Some Basic Principles and Techniques",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-organic-nomenclature-isomerism-mechanisms-tetravalence-iup",
+                  "name": "Tetravalence, IUPAC Nomenclature, Structural/Stereoisomerism, Electronic Effects & Reaction Mechanisms, Purification, Qualitative/Quantitative Analysis",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-chemical-bonding-and-molecular-structure-bonding-theories-hybridisation-kossel-lewis-ionic-bond-bond-parameters"
+                  ],
+                  "learning_objectives": [
+                    "Name organic compounds, identify isomerism, and explain inductive/resonance effects."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Organic Chemistry: Some Basic Principles and Techniques",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-hydrocarbons",
+          "name": "Hydrocarbons",
+          "chapter_number": "Unit 9",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 70,
+              "weightage_percent": 14.29,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Hydrocarbons",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Hydrocarbons",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-hydrocarbons-alkanes-alkenes-alkynes-aromatic-hydrocarbons",
+              "name": "Alkanes, Alkenes, Alkynes & Aromatic Hydrocarbons",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Hydrocarbons",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-hydrocarbons-alkanes-alkenes-alkynes-aromatic-hydrocarbons-classification-conformations-preparation-reactions-ma",
+                  "name": "Classification, Conformations, Preparation, Reactions (Markovnikov, Ozonolysis, Electrophilic Aromatic Substitution), Carcinogenicity",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-organic-nomenclature-isomerism-mechanisms-tetravalence-iup"
+                  ],
+                  "learning_objectives": [
+                    "Predict reactions and mechanisms of saturated, unsaturated, and aromatic hydrocarbons."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Hydrocarbons",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-chemistry-formative-bridge-topics-class-xi-laboratory-syllabus-30-marks",
+          "name": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+          "chapter_number": "Formative-Only Topics & Practicals",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-chemistry-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-chemistry-formative-bridge-topics-class-xi-laboratory-syllabus-30-marks-formative-only-topics-p-3",
+              "name": "Formative-Only Topics (p.3)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-formative-bridge-topics-class-xi-laboratory-syllabus-30-marks-formative-only-topics-p-3-s-p-block-elements-trend",
+                  "name": "s & p Block Elements Trends and Qualitative Gaseous State (Ideal Gas & Deviations) — Formative Only",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Reinforce concepts without adding summative exam load."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ],
+              "extensions": {
+                "assessment_scope": "formative_only"
+              }
+            },
+            {
+              "id": "cbse-class11-chemistry-formative-bridge-topics-class-xi-laboratory-syllabus-30-marks-practical-syllabus-a-f-investigatory-projects-pp-4",
+              "name": "Practical Syllabus (A-F & Investigatory Projects, pp.4-6)",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-chemistry-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                  "page": 4,
+                  "section": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-chemistry-formative-bridge-topics-class-xi-laboratory-syllabus-30-marks-practical-syllabus-a-f-investigatory-projects-pp-4-basic-lab-techni",
+                  "name": "Basic Lab Techniques (A), Melting/Boiling Point & Crystallisation (B), pH & Common-Ion Experiments (C)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform purification and pH measurements."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-chemistry-formative-bridge-topics-class-xi-laboratory-syllabus-30-marks-practical-syllabus-a-f-investigatory-projects-pp-4-chemical-equilib",
+                  "name": "Chemical Equilibrium Shifts (D), Quantitative Titration Estimation (E: Oxalic Acid/NaOH, Na2CO3/HCl), Qualitative Salt & Element Analysis (F), and Investigatory Project",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class11-chemistry-some-basic-concepts-of-chemistry-matter-mole-concept-stoichiometry-laws-of-chemical-combination-dalton-s-theory"
+                  ],
+                  "learning_objectives": [
+                    "Perform volumetric titrations, cation/anion salt analysis, and Lassaigne's test."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-chemistry-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Chemistry Code 043 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Formative Bridge Topics & Class XI Laboratory Syllabus (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

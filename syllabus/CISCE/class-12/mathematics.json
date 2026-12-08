@@ -1,0 +1,867 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class12-mathematics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2027",
+    "publication_year": "2025",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "860",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": 0,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I: Theory (3 hours)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "Sum of unit marks equals 80."
+        },
+        {
+          "name": "Paper II: Project Work (Two Projects)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "Evaluated by Teacher and Visiting Examiner (in Class XII)."
+        }
+      ],
+      "passing_criteria": "ISC elective Mathematics (860); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2027-mathematics",
+        "document_title": "ISC 2027 Mathematics (860) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2027-mathematics.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class12-mathematics",
+      "name": "Mathematics (860)",
+      "canonical_subject": "Mathematics",
+      "subject_code": "860",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2027-mathematics",
+          "document_title": "ISC 2027 Mathematics (860) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+          "page": 11,
+          "section": "Mathematics (860)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class12-mathematics-relations-and-functions",
+          "name": "Relations and Functions",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 12,
+                  "section": "Relations and Functions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 12,
+              "section": "Relations and Functions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-relations-and-functions-relations-invertible-functions-inverse-trigonometry",
+              "name": "Relations, Invertible Functions & Inverse Trigonometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 12,
+                  "section": "Relations and Functions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-relations-and-functions-relations-invertible-functions-inverse-trigonometry-reflexive-symmetric-transitive-eq",
+                  "name": "Reflexive, Symmetric, Transitive, Equivalence Relations & One-One/Onto/Composite/Invertible Functions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Sketch graphs of inverse functions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 12,
+                      "section": "Relations and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-relations-and-functions-relations-invertible-functions-inverse-trigonometry-inverse-trigonometric-functions-p",
+                  "name": "Inverse Trigonometric Functions: Principal Value Branch, Domain/Range & Identities",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-relations-and-functions-relations-invertible-functions-inverse-trigonometry-reflexive-symmetric-transitive-eq"
+                  ],
+                  "learning_objectives": [
+                    "Apply 2sin^-1 x, 2cos^-1 x, 2tan^-1 x formulae"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 12,
+                      "section": "Relations and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 12,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 12,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-algebra-matrices-and-determinants",
+              "name": "Matrices and Determinants",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 12,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-algebra-matrices-and-determinants-matrices-up-to-3x3-types-multiplication-symmetric-skew-symmetric-adjoint-in",
+                  "name": "Matrices (up to 3x3): Types, Multiplication, Symmetric/Skew-Symmetric, Adjoint, Inverse & Martin's Rule",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve consistent/inconsistent systems AX=B"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 12,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-algebra-matrices-and-determinants-determinants-up-to-3x3-minors-cofactors-properties-triangle-area-collineari",
+                  "name": "Determinants (up to 3x3): Minors, Cofactors, Properties & Triangle Area/Collinearity",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-algebra-matrices-and-determinants-matrices-up-to-3x3-types-multiplication-symmetric-skew-symmetric-adjoint-in"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate determinant equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 12,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-calculus",
+          "name": "Calculus",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 35,
+              "total_exam_marks": 80,
+              "weightage_percent": 43.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 13,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 13,
+              "section": "Calculus",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-calculus-continuity-differentiability-applications-of-derivatives",
+              "name": "Continuity, Differentiability & Applications of Derivatives",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 13,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-calculus-continuity-differentiability-applications-of-derivatives-continuity-removable-discontinuity-chain-ru",
+                  "name": "Continuity, Removable Discontinuity, Chain Rule, Implicit/Parametric/Logarithmic & 2nd Order Derivatives",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-relations-and-functions-relations-invertible-functions-inverse-trigonometry-reflexive-symmetric-transitive-eq"
+                  ],
+                  "learning_objectives": [
+                    "Differentiate functions w.r.t. other functions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 13,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-calculus-continuity-differentiability-applications-of-derivatives-tangents-normals-rate-measure-increasing-de",
+                  "name": "Tangents/Normals, Rate Measure, Increasing/Decreasing, Maxima/Minima (1st & 2nd Derivative Tests)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-calculus-continuity-differentiability-applications-of-derivatives-continuity-removable-discontinuity-chain-ru"
+                  ],
+                  "learning_objectives": [
+                    "Solve optimization word problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 13,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class12-mathematics-calculus-integrals-area-under-curve-differential-equations",
+              "name": "Integrals, Area Under Curve & Differential Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 14,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-calculus-integrals-area-under-curve-differential-equations-indefinite-definite-integrals-substitution-partial",
+                  "name": "Indefinite & Definite Integrals (Substitution, Partial Fractions, By Parts, Special Forms & Properties)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-calculus-continuity-differentiability-applications-of-derivatives-continuity-removable-discontinuity-chain-ru"
+                  ],
+                  "learning_objectives": [
+                    "Apply even/odd and mirror definite integral properties"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 14,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-calculus-integrals-area-under-curve-differential-equations-application-of-integrals-area-bounded-by-lines-cir",
+                  "name": "Application of Integrals: Area Bounded by Lines, Circles, Parabolas, Ellipses & Modulus/Exp/Log Curves",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-calculus-integrals-area-under-curve-differential-equations-indefinite-definite-integrals-substitution-partial"
+                  ],
+                  "learning_objectives": [
+                    "Compute area enclosed between two curves"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 14,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-calculus-integrals-area-under-curve-differential-equations-differential-equations-order-degree-variable-separ",
+                  "name": "Differential Equations: Order, Degree, Variable Separable, Homogeneous & Linear (dy/dx + Py = Q)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-calculus-integrals-area-under-curve-differential-equations-indefinite-definite-integrals-substitution-partial"
+                  ],
+                  "learning_objectives": [
+                    "Form and solve 1st order 1st degree ODEs"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 14,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-vector-algebra",
+          "name": "Vector Algebra",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 5,
+              "total_exam_marks": 80,
+              "weightage_percent": 6.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 15,
+                  "section": "Vector Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 15,
+              "section": "Vector Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-vector-algebra-vectors-dot-cross-products",
+              "name": "Vectors, Dot & Cross Products",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 15,
+                  "section": "Vector Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-vector-algebra-vectors-dot-cross-products-position-vector-section-formula-scalar-dot-product-projection-vecto",
+                  "name": "Position Vector, Section Formula, Scalar (Dot) Product, Projection & Vector (Cross) Product",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute area of triangle/parallelogram and collinearity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 15,
+                      "section": "Vector Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-three-dimensional-geometry",
+          "name": "Three-Dimensional Geometry",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 80,
+              "weightage_percent": 7.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 15,
+                  "section": "Three-Dimensional Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 15,
+              "section": "Three-Dimensional Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-three-dimensional-geometry-direction-cosines-lines-planes-in-3d",
+              "name": "Direction Cosines, Lines & Planes in 3D",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 15,
+                  "section": "Three-Dimensional Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-three-dimensional-geometry-direction-cosines-lines-planes-in-3d-direction-cosines-ratios-cartesian-vector-lin",
+                  "name": "Direction Cosines/Ratios, Cartesian/Vector Lines, Skew Lines & Shortest Distance",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-vector-algebra-vectors-dot-cross-products-position-vector-section-formula-scalar-dot-product-projection-vecto"
+                  ],
+                  "learning_objectives": [
+                    "Compute point-to-line distance"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 15,
+                      "section": "Three-Dimensional Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-three-dimensional-geometry-direction-cosines-lines-planes-in-3d-cartesian-vector-equations-of-planes-line-pla",
+                  "name": "Cartesian & Vector Equations of Planes, Line-Plane Intersection, Angles & Point-to-Plane Distance",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-vector-algebra-vectors-dot-cross-products-position-vector-section-formula-scalar-dot-product-projection-vecto"
+                  ],
+                  "learning_objectives": [
+                    "Convert between normal, one-point, and intercept forms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 15,
+                      "section": "Three-Dimensional Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-linear-programming",
+          "name": "Linear Programming",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 5,
+              "total_exam_marks": 80,
+              "weightage_percent": 6.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 16,
+                  "section": "Linear Programming",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 16,
+              "section": "Linear Programming",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-linear-programming-graphical-linear-programming-2-variables",
+              "name": "Graphical Linear Programming (2 Variables)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 16,
+                  "section": "Linear Programming",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-linear-programming-graphical-linear-programming-2-variables-lp-formulation-constraints-objective-function-gra",
+                  "name": "LP Formulation, Constraints, Objective Function & Graphical Bounded/Unbounded Feasible Regions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-algebra-matrices-and-determinants-matrices-up-to-3x3-types-multiplication-symmetric-skew-symmetric-adjoint-in"
+                  ],
+                  "learning_objectives": [
+                    "Locate optimal corner-point solutions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 16,
+                      "section": "Linear Programming",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-probability",
+          "name": "Probability",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 9,
+              "total_exam_marks": 80,
+              "weightage_percent": 11.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 16,
+                  "section": "Probability",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 16,
+              "section": "Probability",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-probability-conditional-probability-bayes-theorem-random-variables",
+              "name": "Conditional Probability, Bayes' Theorem & Random Variables",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 16,
+                  "section": "Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-probability-conditional-probability-bayes-theorem-random-variables-conditional-probability-multiplication-the",
+                  "name": "Conditional Probability, Multiplication Theorem, Independent Events, Total Probability & Bayes' Theorem",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute posterior probabilities"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 16,
+                      "section": "Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-mathematics-probability-conditional-probability-bayes-theorem-random-variables-random-variable-probability-distribution-m",
+                  "name": "Random Variable, Probability Distribution & Mean",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-mathematics-probability-conditional-probability-bayes-theorem-random-variables-conditional-probability-multiplication-the"
+                  ],
+                  "learning_objectives": [
+                    "Tabulate discrete distributions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 16,
+                      "section": "Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-mathematics-paper-ii-project-work-two-projects",
+          "name": "Paper II: Project Work (Two Projects)",
+          "chapter_number": "II",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 16,
+                  "section": "Paper II: Project Work (Two Projects)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-mathematics",
+              "document_title": "ISC 2027 Mathematics (860) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+              "page": 16,
+              "section": "Paper II: Project Work (Two Projects)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-mathematics-paper-ii-project-work-two-projects-two-projects-evaluated-internally-by-visiting-examiner",
+              "name": "Two Projects Evaluated Internally & by Visiting Examiner",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-mathematics",
+                  "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                  "page": 16,
+                  "section": "Paper II: Project Work (Two Projects)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-mathematics-paper-ii-project-work-two-projects-two-projects-evaluated-internally-by-visiting-examiner-invertible-trig-gra",
+                  "name": "Invertible/Trig Graphs, Consistent Linear Systems, Optimization, Bayes, LP Diet/Transport & Bounded Areas",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks per project (7m teacher/visiting average + 3m Viva)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-mathematics",
+                      "document_title": "ISC 2027 Mathematics (860) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
+                      "page": 16,
+                      "section": "Paper II: Project Work (Two Projects)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class07-english-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 7,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class07-english-poorvi-2026-27",
+        "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class07-english-poorvi-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Poorvi: Textbook of English for Grade 7 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class07-english",
+      "name": "English (Poorvi)",
+      "canonical_subject": "English",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class07-english-poorvi-2026-27",
+          "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class07-english-unit-1-learning-together",
+          "name": "Unit 1: Learning Together",
+          "chapter_number": "Unit 1",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 13,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-unit-1-learning-together-the-day-the-river-spoke-story",
+              "name": "The Day the River Spoke (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 1: Learning Together",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-1-learning-together-the-day-the-river-spoke-story-reading-comprehension-and-appreciation-the-day-the-river-sp",
+                  "name": "Reading Comprehension and Appreciation: The Day the River Spoke",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'The Day the River Spoke'.",
+                    "Explore curiosity, girl-child education, and connection with nature."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-1-learning-together-the-day-the-river-spoke-story-vocabulary-grammar-in-context-and-expression-the-day-the-ri",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Day the River Spoke",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Day the River Spoke'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-1-learning-together-try-again-poem",
+              "name": "Try Again (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 1: Learning Together",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-1-learning-together-try-again-poem-reading-comprehension-and-appreciation-try-again",
+                  "name": "Reading Comprehension and Appreciation: Try Again",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'Try Again'.",
+                    "Appreciate perseverance and resilience in learning."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-1-learning-together-try-again-poem-vocabulary-grammar-in-context-and-expression-try-again",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Try Again",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Try Again'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-1-learning-together-three-days-to-see-essay-non-fiction",
+              "name": "Three Days to See (Essay / Non-fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 1: Learning Together",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-1-learning-together-three-days-to-see-essay-non-fiction-reading-comprehension-and-appreciation-three-days-to",
+                  "name": "Reading Comprehension and Appreciation: Three Days to See",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the essay / non-fiction 'Three Days to See'.",
+                    "Reflect on sensory appreciation and gratitude (Helen Keller)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-1-learning-together-three-days-to-see-essay-non-fiction-vocabulary-grammar-in-context-and-expression-three-da",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Three Days to See",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Three Days to See'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-english-unit-2-wit-and-humour",
+          "name": "Unit 2: Wit and Humour",
+          "chapter_number": "Unit 2",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 13,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-unit-2-wit-and-humour-animals-birds-and-dr-dolittle-story",
+              "name": "Animals, Birds, and Dr. Dolittle (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 2: Wit and Humour",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-2-wit-and-humour-animals-birds-and-dr-dolittle-story-reading-comprehension-and-appreciation-animals-birds-and",
+                  "name": "Reading Comprehension and Appreciation: Animals, Birds, and Dr. Dolittle",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'Animals, Birds, and Dr. Dolittle'.",
+                    "Analyse narrative humour and empathy with animals."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-2-wit-and-humour-animals-birds-and-dr-dolittle-story-vocabulary-grammar-in-context-and-expression-animals-bir",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Animals, Birds, and Dr. Dolittle",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Animals, Birds, and Dr. Dolittle'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-2-wit-and-humour-a-funny-man-poem",
+              "name": "A Funny Man (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 2: Wit and Humour",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-2-wit-and-humour-a-funny-man-poem-reading-comprehension-and-appreciation-a-funny-man",
+                  "name": "Reading Comprehension and Appreciation: A Funny Man",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'A Funny Man'.",
+                    "Appreciate comic verse, wordplay, and poetic rhythm."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-2-wit-and-humour-a-funny-man-poem-vocabulary-grammar-in-context-and-expression-a-funny-man",
+                  "name": "Vocabulary, Grammar in Context, and Expression: A Funny Man",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'A Funny Man'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-2-wit-and-humour-say-the-right-thing-play-conversation",
+              "name": "Say the Right Thing (Play / Conversation)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 2: Wit and Humour",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-2-wit-and-humour-say-the-right-thing-play-conversation-reading-comprehension-and-appreciation-say-the-right-t",
+                  "name": "Reading Comprehension and Appreciation: Say the Right Thing",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the play / conversation 'Say the Right Thing'.",
+                    "Understand social etiquette and dramatic dialogue."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-2-wit-and-humour-say-the-right-thing-play-conversation-vocabulary-grammar-in-context-and-expression-say-the-r",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Say the Right Thing",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Say the Right Thing'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-english-unit-3-dreams-and-discoveries",
+          "name": "Unit 3: Dreams and Discoveries",
+          "chapter_number": "Unit 3",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 13,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-unit-3-dreams-and-discoveries-my-brother-s-great-invention-story",
+              "name": "My Brother's Great Invention (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 3: Dreams and Discoveries",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-3-dreams-and-discoveries-my-brother-s-great-invention-story-reading-comprehension-and-appreciation-my-brother",
+                  "name": "Reading Comprehension and Appreciation: My Brother's Great Invention",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'My Brother's Great Invention'.",
+                    "Explore creativity, humour, and scientific curiosity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-3-dreams-and-discoveries-my-brother-s-great-invention-story-vocabulary-grammar-in-context-and-expression-my-b",
+                  "name": "Vocabulary, Grammar in Context, and Expression: My Brother's Great Invention",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'My Brother's Great Invention'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-3-dreams-and-discoveries-paper-boats-poem",
+              "name": "Paper Boats (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 3: Dreams and Discoveries",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-3-dreams-and-discoveries-paper-boats-poem-reading-comprehension-and-appreciation-paper-boats",
+                  "name": "Reading Comprehension and Appreciation: Paper Boats",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'Paper Boats'.",
+                    "Appreciate Rabindranath Tagore's lyrical imagination."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-3-dreams-and-discoveries-paper-boats-poem-vocabulary-grammar-in-context-and-expression-paper-boats",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Paper Boats",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Paper Boats'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-3-dreams-and-discoveries-north-south-east-west-travelogue-non-fiction",
+              "name": "North, South, East, West (Travelogue / Non-fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 3: Dreams and Discoveries",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-3-dreams-and-discoveries-north-south-east-west-travelogue-non-fiction-reading-comprehension-and-appreciation",
+                  "name": "Reading Comprehension and Appreciation: North, South, East, West",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the travelogue / non-fiction 'North, South, East, West'.",
+                    "Engage with geographical curiosity and descriptive prose."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-3-dreams-and-discoveries-north-south-east-west-travelogue-non-fiction-vocabulary-grammar-in-context-and-expre",
+                  "name": "Vocabulary, Grammar in Context, and Expression: North, South, East, West",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'North, South, East, West'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-english-unit-4-travel-and-adventure",
+          "name": "Unit 4: Travel and Adventure",
+          "chapter_number": "Unit 4",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 13,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-unit-4-travel-and-adventure-the-tunnel-story",
+              "name": "The Tunnel (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 4: Travel and Adventure",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-4-travel-and-adventure-the-tunnel-story-reading-comprehension-and-appreciation-the-tunnel",
+                  "name": "Reading Comprehension and Appreciation: The Tunnel",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'The Tunnel'.",
+                    "Analyse suspense, observation, and courage in Ruskin Bond's story."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-4-travel-and-adventure-the-tunnel-story-vocabulary-grammar-in-context-and-expression-the-tunnel",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Tunnel",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Tunnel'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-4-travel-and-adventure-travel-poem",
+              "name": "Travel (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 4: Travel and Adventure",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-4-travel-and-adventure-travel-poem-reading-comprehension-and-appreciation-travel",
+                  "name": "Reading Comprehension and Appreciation: Travel",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'Travel'.",
+                    "Explore longing, imagery, and poetic form."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-4-travel-and-adventure-travel-poem-vocabulary-grammar-in-context-and-expression-travel",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Travel",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Travel'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-4-travel-and-adventure-conquering-the-summit-non-fiction",
+              "name": "Conquering the Summit (Non-fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 4: Travel and Adventure",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-4-travel-and-adventure-conquering-the-summit-non-fiction-reading-comprehension-and-appreciation-conquering-th",
+                  "name": "Reading Comprehension and Appreciation: Conquering the Summit",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the non-fiction 'Conquering the Summit'.",
+                    "Understand mountaineering perseverance and teamwork."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-4-travel-and-adventure-conquering-the-summit-non-fiction-vocabulary-grammar-in-context-and-expression-conquer",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Conquering the Summit",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Conquering the Summit'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-english-unit-5-bravehearts",
+          "name": "Unit 5: Bravehearts",
+          "chapter_number": "Unit 5",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 13,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-unit-5-bravehearts-a-homage-to-our-brave-soldiers-epistolary-prose",
+              "name": "A Homage to Our Brave Soldiers (Epistolary Prose)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 5: Bravehearts",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-5-bravehearts-a-homage-to-our-brave-soldiers-epistolary-prose-reading-comprehension-and-appreciation-a-homage",
+                  "name": "Reading Comprehension and Appreciation: A Homage to Our Brave Soldiers",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the epistolary prose 'A Homage to Our Brave Soldiers'.",
+                    "Honour armed forces courage and national memory."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-5-bravehearts-a-homage-to-our-brave-soldiers-epistolary-prose-vocabulary-grammar-in-context-and-expression-a",
+                  "name": "Vocabulary, Grammar in Context, and Expression: A Homage to Our Brave Soldiers",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'A Homage to Our Brave Soldiers'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-5-bravehearts-my-dear-soldiers-poem",
+              "name": "My Dear Soldiers (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 5: Bravehearts",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-5-bravehearts-my-dear-soldiers-poem-reading-comprehension-and-appreciation-my-dear-soldiers",
+                  "name": "Reading Comprehension and Appreciation: My Dear Soldiers",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'My Dear Soldiers'.",
+                    "Appreciate tribute poetry and tone."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-5-bravehearts-my-dear-soldiers-poem-vocabulary-grammar-in-context-and-expression-my-dear-soldiers",
+                  "name": "Vocabulary, Grammar in Context, and Expression: My Dear Soldiers",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'My Dear Soldiers'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class07-english-unit-5-bravehearts-rani-abbakka-historical-narrative",
+              "name": "Rani Abbakka (Historical Narrative)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 13,
+                  "section": "Unit 5: Bravehearts",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-unit-5-bravehearts-rani-abbakka-historical-narrative-reading-comprehension-and-appreciation-rani-abbakka",
+                  "name": "Reading Comprehension and Appreciation: Rani Abbakka",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the historical narrative 'Rani Abbakka'.",
+                    "Learn about regional valour and resistance heritage."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-unit-5-bravehearts-rani-abbakka-historical-narrative-vocabulary-grammar-in-context-and-expression-rani-abbakka",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Rani Abbakka",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Rani Abbakka'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 13,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4",
+          "name": "Reading Comprehension and Literary Appreciation (NCF-SE CG-1, CG-4)",
+          "chapter_number": null,
+          "component_type": "reading",
+          "discipline": "Reading",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 5,
+              "section": "About the Book - Curricular Goals",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices",
+              "name": "Independent Reading and Literary Devices",
+              "component_type": "reading",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 5,
+                  "section": "Reading Comprehension and Literary Appreciation (NCF-SE CG-1, CG-4)",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-reading-comprehe",
+                  "name": "Reading Comprehension and Summarisation of Diverse Texts",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Develop independent reading comprehension and summarising skills across stories, poems, plays, essays, articles, and news reports."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-exploring-litera",
+                  "name": "Exploring Literary Devices and Forms",
+                  "component_type": "literature",
+                  "prerequisites": [
+                    "cbse-class07-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-reading-comprehe"
+                  ],
+                  "learning_objectives": [
+                    "Identify and appreciate rhyme, rhythm, imagery, simile, metaphor, alliteration, puns, and narrative forms."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class07-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6",
+          "name": "Writing, Speaking, Listening, and Linguistic Structures (NCF-SE CG-2, CG-3, CG-5, CG-6)",
+          "chapter_number": null,
+          "component_type": "writing",
+          "discipline": "Writing and Grammar",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class07-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+              "page": 5,
+              "section": "About the Book - Curricular Goals",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class07-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra",
+              "name": "Oral Communication, Writing, and Grammar",
+              "component_type": "writing",
+              "source_references": [
+                {
+                  "document_id": "ncert-class07-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                  "page": 5,
+                  "section": "Writing, Speaking, Listening, and Linguistic Structures (NCF-SE CG-2, CG-3, CG-5, CG-6)",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class07-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-expressive-and-r",
+                  "name": "Expressive and Reflective Writing",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write coherently about thoughts, feelings, and experiences of social events through guided prompts ('Let us write')."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-listening-speaki",
+                  "name": "Listening, Speaking, and Questioning Skills",
+                  "component_type": "activity",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Develop effective oral communication for questioning, describing, analysing, and responding ('Let us speak', 'Let us listen')."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class07-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-word-and-sentenc",
+                  "name": "Word and Sentence Structure and Language Games",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Recognise basic linguistic aspects (word and sentence structure, phonetics, wordplay) and apply them in oral and written expression."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class07-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 7 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

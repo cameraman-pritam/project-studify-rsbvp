@@ -1,0 +1,952 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class06-mathematics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2024",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+        "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class06-maths-ganita-prakash-prelims.pdf",
+        "publication_year": "2024",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Ganita Prakash: Textbook of Mathematics for Grade 6 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class06-mathematics",
+      "name": "Mathematics (Ganita Prakash)",
+      "canonical_subject": "Mathematics",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+          "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class06-mathematics-patterns-in-mathematics",
+          "name": "Patterns in Mathematics",
+          "chapter_number": "Chapter 1",
+          "component_type": "theory",
+          "discipline": "Number Patterns and Reasoning",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-patterns-in-mathematics-number-and-shape-sequences",
+              "name": "Number and Shape Sequences",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-patterns-in-mathematics-number-and-shape-sequences-what-is-mathematics-search-for-patterns",
+                  "name": "What is Mathematics? Search for Patterns",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Recognise mathematics as pattern discovery and explanation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-patterns-in-mathematics-number-and-shape-sequences-patterns-in-number-sequences",
+                  "name": "Patterns in Number Sequences",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-patterns-in-mathematics-number-and-shape-sequences-what-is-mathematics-search-for-patterns"
+                  ],
+                  "learning_objectives": [
+                    "Identify counting, even, odd, square, triangular, and Virahanka-like sequences."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-patterns-in-mathematics-number-and-shape-sequences-relations-among-number-and-shape-sequences",
+                  "name": "Relations Among Number and Shape Sequences",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-patterns-in-mathematics-number-and-shape-sequences-what-is-mathematics-search-for-patterns"
+                  ],
+                  "learning_objectives": [
+                    "Visualise sequences geometrically and relate shape sequences to number sequences."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-lines-and-angles",
+          "name": "Lines and Angles",
+          "chapter_number": "Chapter 2",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects",
+              "name": "Fundamental Geometric Objects",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-points-line-segments-rays-and-lines",
+                  "name": "Points, Line Segments, Rays, and Lines",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish points, line segments, rays, and infinite lines."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-angles-and-types-of-angles",
+                  "name": "Angles and Types of Angles",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-points-line-segments-rays-and-lines"
+                  ],
+                  "learning_objectives": [
+                    "Identify acute, right, obtuse, straight, and reflex angles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-measuring-angles-with-a-protractor",
+                  "name": "Measuring Angles with a Protractor",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-angles-and-types-of-angles"
+                  ],
+                  "learning_objectives": [
+                    "Measure and draw angles accurately using a protractor."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-number-play",
+          "name": "Number Play",
+          "chapter_number": "Chapter 3",
+          "component_type": "theory",
+          "discipline": "Arithmetic and Computational Thinking",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-number-play-number-explorations-and-puzzles",
+              "name": "Number Explorations and Puzzles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-number-play-number-explorations-and-puzzles-digits-place-value-and-number-puzzles",
+                  "name": "Digits, Place Value, and Number Puzzles",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore supercells, palindromic numbers, and digit patterns."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-number-play-number-explorations-and-puzzles-kaprekar-constant-collatz-conjecture-and-clock-calendar-patterns",
+                  "name": "Kaprekar Constant, Collatz Conjecture, and Clock/Calendar Patterns",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-number-play-number-explorations-and-puzzles-digits-place-value-and-number-puzzles"
+                  ],
+                  "learning_objectives": [
+                    "Investigate computational thinking puzzles and open mathematical questions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-data-handling-and-presentation",
+          "name": "Data Handling and Presentation",
+          "chapter_number": "Chapter 4",
+          "component_type": "theory",
+          "discipline": "Statistics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-data-handling-and-presentation-collecting-and-visualising-data",
+              "name": "Collecting and Visualising Data",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-data-handling-and-presentation-collecting-and-visualising-data-collecting-organising-and-tallying-data",
+                  "name": "Collecting, Organising, and Tallying Data",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Collect and tabulate raw categorical and numerical data."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-data-handling-and-presentation-collecting-and-visualising-data-pictographs-and-bar-graphs",
+                  "name": "Pictographs and Bar Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-data-handling-and-presentation-collecting-and-visualising-data-collecting-organising-and-tallying-data"
+                  ],
+                  "learning_objectives": [
+                    "Construct and interpret pictographs and bar graphs accurately."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-prime-time",
+          "name": "Prime Time",
+          "chapter_number": "Chapter 5",
+          "component_type": "theory",
+          "discipline": "Number Theory",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-prime-time-factors-multiples-and-primes",
+              "name": "Factors, Multiples, and Primes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-prime-time-factors-multiples-and-primes-common-multiples-and-common-factors",
+                  "name": "Common Multiples and Common Factors",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Find factors and multiples and identify common divisors/multiples."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-prime-time-factors-multiples-and-primes-prime-numbers-composite-numbers-and-sieve-of-eratosthenes",
+                  "name": "Prime Numbers, Composite Numbers, and Sieve of Eratosthenes",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-prime-time-factors-multiples-and-primes-common-multiples-and-common-factors"
+                  ],
+                  "learning_objectives": [
+                    "Classify prime and composite numbers."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-prime-time-factors-multiples-and-primes-prime-factorisation-and-divisibility-tests",
+                  "name": "Prime Factorisation and Divisibility Tests",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-prime-time-factors-multiples-and-primes-prime-numbers-composite-numbers-and-sieve-of-eratosthenes"
+                  ],
+                  "learning_objectives": [
+                    "Compute prime factorisation of whole numbers and apply divisibility rules."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-perimeter-and-area",
+          "name": "Perimeter and Area",
+          "chapter_number": "Chapter 6",
+          "component_type": "theory",
+          "discipline": "Mensuration",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-perimeter-and-area-mensuration-of-plane-figures",
+              "name": "Mensuration of Plane Figures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-perimeter-and-area-mensuration-of-plane-figures-perimeter-of-polygons-rectangles-and-squares",
+                  "name": "Perimeter of Polygons, Rectangles, and Squares",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-points-line-segments-rays-and-lines"
+                  ],
+                  "learning_objectives": [
+                    "Compute perimeters of regular and irregular rectilinear figures."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-perimeter-and-area-mensuration-of-plane-figures-area-of-rectangles-squares-and-composite-shapes",
+                  "name": "Area of Rectangles, Squares, and Composite Shapes",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-points-line-segments-rays-and-lines"
+                  ],
+                  "learning_objectives": [
+                    "Compute area using unit squares and rectangle/square formulas."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-fractions",
+          "name": "Fractions",
+          "chapter_number": "Chapter 7",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-fractions-fractional-units-and-operations",
+              "name": "Fractional Units and Operations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-fractions-fractional-units-and-operations-fractional-units-and-number-line-representation",
+                  "name": "Fractional Units and Number Line Representation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand fractions as parts of a whole and points on a number line."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-fractions-fractional-units-and-operations-equivalent-fractions-and-simplest-form",
+                  "name": "Equivalent Fractions and Simplest Form",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-fractions-fractional-units-and-operations-fractional-units-and-number-line-representation"
+                  ],
+                  "learning_objectives": [
+                    "Generate equivalent fractions and reduce fractions to simplest form."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-fractions-fractional-units-and-operations-comparing-adding-and-subtracting-fractions",
+                  "name": "Comparing, Adding, and Subtracting Fractions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-fractions-fractional-units-and-operations-equivalent-fractions-and-simplest-form"
+                  ],
+                  "learning_objectives": [
+                    "Compare fractions and perform addition and subtraction (including Brahmagupta's historical method)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 6,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-playing-with-constructions",
+          "name": "Playing with Constructions",
+          "chapter_number": "Chapter 8",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-playing-with-constructions-compass-and-ruler-constructions",
+              "name": "Compass and Ruler Constructions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-playing-with-constructions-compass-and-ruler-constructions-circles-and-curves-with-compass",
+                  "name": "Circles and Curves with Compass",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-points-line-segments-rays-and-lines"
+                  ],
+                  "learning_objectives": [
+                    "Construct circles and arcs of given radius using a compass."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 7,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-playing-with-constructions-compass-and-ruler-constructions-constructing-squares-rectangles-and-triangles",
+                  "name": "Constructing Squares, Rectangles, and Triangles",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-playing-with-constructions-compass-and-ruler-constructions-circles-and-curves-with-compass",
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-angles-and-types-of-angles"
+                  ],
+                  "learning_objectives": [
+                    "Construct rectilinear figures using ruler and compass."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 7,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-symmetry",
+          "name": "Symmetry",
+          "chapter_number": "Chapter 9",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-symmetry-line-and-rotational-symmetry",
+              "name": "Line and Rotational Symmetry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-symmetry-line-and-rotational-symmetry-line-of-symmetry-and-mirror-reflections",
+                  "name": "Line of Symmetry and Mirror Reflections",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-lines-and-angles-fundamental-geometric-objects-points-line-segments-rays-and-lines"
+                  ],
+                  "learning_objectives": [
+                    "Identify lines of symmetry in shapes and patterns."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 7,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-symmetry-line-and-rotational-symmetry-rotational-symmetry-and-order-of-rotation",
+                  "name": "Rotational Symmetry and Order of Rotation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-symmetry-line-and-rotational-symmetry-line-of-symmetry-and-mirror-reflections"
+                  ],
+                  "learning_objectives": [
+                    "Determine centres and angles of rotational symmetry."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 7,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-mathematics-the-other-side-of-zero",
+          "name": "The Other Side of Zero",
+          "chapter_number": "Chapter 10",
+          "component_type": "theory",
+          "discipline": "Number System",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+              "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-mathematics-the-other-side-of-zero-introduction-to-integers",
+              "name": "Introduction to Integers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                  "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-mathematics-the-other-side-of-zero-introduction-to-integers-negative-numbers-and-number-line-extension",
+                  "name": "Negative Numbers and Number Line Extension",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Represent positive and negative integers on a number line and in real contexts (elevation, temperature)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 7,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-mathematics-the-other-side-of-zero-introduction-to-integers-addition-and-subtraction-of-integers",
+                  "name": "Addition and Subtraction of Integers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-mathematics-the-other-side-of-zero-introduction-to-integers-negative-numbers-and-number-line-extension"
+                  ],
+                  "learning_objectives": [
+                    "Apply Brahmagupta's rules for adding and subtracting integers."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-maths-ganita-prakash-2026-27",
+                      "document_title": "Ganita Prakash — Textbook of Mathematics for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf",
+                      "page": 7,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

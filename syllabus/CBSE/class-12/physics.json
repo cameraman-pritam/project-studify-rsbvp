@@ -1,0 +1,987 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class12-physics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2025",
+    "examination": "All India Senior School Certificate Examination (AISSCE)",
+    "language": "English",
+    "subject_code": "042",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination",
+          "component_type": "theory",
+          "marks": 70,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Practical: Two Experiments (7+7) + Record (5) + Activity (3) + Project (3) + Viva (5)",
+          "component_type": "practical",
+          "marks": 30,
+          "duration_minutes": 180
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-physics-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-physics-2026-27.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CBSE Class XII Physics assigns marks to unit blocks: Units I-II (16), Units III-IV (17), Units V-VI (18), Units VII-VIII (12), Unit IX (7) = 70 theory marks.",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Physics Part I & II for Class XII (NCERT)",
+        "Laboratory Manual of Physics Class XII (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class12-physics",
+      "name": "Physics",
+      "canonical_subject": "Physics",
+      "subject_code": "042",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-physics-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class12-physics-electrostatics",
+          "name": "Electrostatics",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Electromagnetism",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 13,
+              "section": "Electrostatics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-electrostatics-ch-1-electric-charges-and-fields",
+              "name": "Ch 1: Electric Charges and Fields",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 13,
+                  "section": "Electrostatics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-electrostatics-ch-1-electric-charges-and-fields-coulomb-s-law-superposition-electric-field-lines-dipole-torque-ele",
+                  "name": "Coulomb's Law, Superposition, Electric Field & Lines, Dipole & Torque, Electric Flux, Gauss's Theorem & Applications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply Gauss's law to infinite wire, plane sheet, and spherical shell."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 13,
+                      "section": "Electrostatics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-physics-electrostatics-ch-2-electrostatic-potential-and-capacitance",
+              "name": "Ch 2: Electrostatic Potential and Capacitance",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 13,
+                  "section": "Electrostatics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-electrostatics-ch-2-electrostatic-potential-and-capacitance-potential-equipotential-surfaces-potential-energy-diel",
+                  "name": "Potential, Equipotential Surfaces, Potential Energy, Dielectrics, Parallel Plate Capacitor, Series/Parallel Capacitors, Stored Energy",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-electrostatics-ch-1-electric-charges-and-fields-coulomb-s-law-superposition-electric-field-lines-dipole-torque-ele"
+                  ],
+                  "learning_objectives": [
+                    "Compute capacitance and stored electrostatic energy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 13,
+                      "section": "Electrostatics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit I",
+                "Unit II"
+              ],
+              "combined_marks": 16
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-current-electricity",
+          "name": "Current Electricity",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Electromagnetism",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 13,
+              "section": "Current Electricity",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-current-electricity-ch-3-current-electricity",
+              "name": "Ch 3: Current Electricity",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 13,
+                  "section": "Current Electricity",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-current-electricity-ch-3-current-electricity-drift-velocity-mobility-ohm-s-law-v-i-characteristics-resistivity-cel",
+                  "name": "Drift Velocity, Mobility, Ohm's Law, V-I Characteristics, Resistivity, Cell EMF & Internal Resistance, Kirchhoff's Rules, Wheatstone Bridge",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-electrostatics-ch-1-electric-charges-and-fields-coulomb-s-law-superposition-electric-field-lines-dipole-torque-ele"
+                  ],
+                  "learning_objectives": [
+                    "Analyse DC circuits using Kirchhoff's rules and Wheatstone bridge."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 13,
+                      "section": "Current Electricity",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit I",
+                "Unit II"
+              ],
+              "combined_marks": 16
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-magnetic-effects-of-current-and-magnetism",
+          "name": "Magnetic Effects of Current and Magnetism",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Electromagnetism",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 13,
+              "section": "Magnetic Effects of Current and Magnetism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-magnetic-effects-of-current-and-magnetism-ch-4-moving-charges-and-magnetism",
+              "name": "Ch 4: Moving Charges and Magnetism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 13,
+                  "section": "Magnetic Effects of Current and Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-magnetic-effects-of-current-and-magnetism-ch-4-moving-charges-and-magnetism-oersted-biot-savart-law-ampere-s-circu",
+                  "name": "Oersted, Biot-Savart Law, Ampere's Circuital Law, Lorentz Force, Force Between Parallel Conductors, Moving Coil Galvanometer",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-current-electricity-ch-3-current-electricity-drift-velocity-mobility-ohm-s-law-v-i-characteristics-resistivity-cel"
+                  ],
+                  "learning_objectives": [
+                    "Calculate magnetic fields and convert galvanometer to ammeter/voltmeter."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 13,
+                      "section": "Magnetic Effects of Current and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-physics-magnetic-effects-of-current-and-magnetism-ch-5-magnetism-and-matter",
+              "name": "Ch 5: Magnetism and Matter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 14,
+                  "section": "Magnetic Effects of Current and Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-magnetic-effects-of-current-and-magnetism-ch-5-magnetism-and-matter-bar-magnet-as-equivalent-solenoid-magnetic-dip",
+                  "name": "Bar Magnet as Equivalent Solenoid, Magnetic Dipole Field/Torque (Qualitative), Para-, Dia-, Ferromagnetic Materials",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-magnetic-effects-of-current-and-magnetism-ch-4-moving-charges-and-magnetism-oersted-biot-savart-law-ampere-s-circu"
+                  ],
+                  "learning_objectives": [
+                    "Classify magnetic materials and temperature dependence."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 14,
+                      "section": "Magnetic Effects of Current and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit III",
+                "Unit IV"
+              ],
+              "combined_marks": 17
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-electromagnetic-induction-and-alternating-currents",
+          "name": "Electromagnetic Induction and Alternating Currents",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Electromagnetism",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 14,
+              "section": "Electromagnetic Induction and Alternating Currents",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-electromagnetic-induction-and-alternating-currents-ch-6-electromagnetic-induction",
+              "name": "Ch 6: Electromagnetic Induction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 14,
+                  "section": "Electromagnetic Induction and Alternating Currents",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-electromagnetic-induction-and-alternating-currents-ch-6-electromagnetic-induction-faraday-s-laws-induced-emf-lenz",
+                  "name": "Faraday's Laws, Induced EMF, Lenz's Law, Self and Mutual Induction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-magnetic-effects-of-current-and-magnetism-ch-4-moving-charges-and-magnetism-oersted-biot-savart-law-ampere-s-circu"
+                  ],
+                  "learning_objectives": [
+                    "Apply Faraday-Lenz law and compute self/mutual inductance."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 14,
+                      "section": "Electromagnetic Induction and Alternating Currents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-physics-electromagnetic-induction-and-alternating-currents-ch-7-alternating-current",
+              "name": "Ch 7: Alternating Current",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 14,
+                  "section": "Electromagnetic Induction and Alternating Currents",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-electromagnetic-induction-and-alternating-currents-ch-7-alternating-current-peak-rms-ac-reactance-impedance-lcr-se",
+                  "name": "Peak & RMS AC, Reactance, Impedance, LCR Series Phasors, Resonance, Power Factor, AC Generator, Transformer",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-electromagnetic-induction-and-alternating-currents-ch-6-electromagnetic-induction-faraday-s-laws-induced-emf-lenz"
+                  ],
+                  "learning_objectives": [
+                    "Analyse LCR resonance circuits and transformers."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 14,
+                      "section": "Electromagnetic Induction and Alternating Currents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit III",
+                "Unit IV"
+              ],
+              "combined_marks": 17
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-electromagnetic-waves",
+          "name": "Electromagnetic Waves",
+          "chapter_number": "Unit V",
+          "component_type": "theory",
+          "discipline": "Optics & EM Waves",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 14,
+              "section": "Electromagnetic Waves",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-electromagnetic-waves-ch-8-electromagnetic-waves",
+              "name": "Ch 8: Electromagnetic Waves",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 14,
+                  "section": "Electromagnetic Waves",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-electromagnetic-waves-ch-8-electromagnetic-waves-displacement-current-characteristics-transverse-nature-of-em-wave",
+                  "name": "Displacement Current, Characteristics & Transverse Nature of EM Waves, Electromagnetic Spectrum & Uses",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-electromagnetic-induction-and-alternating-currents-ch-6-electromagnetic-induction-faraday-s-laws-induced-emf-lenz"
+                  ],
+                  "learning_objectives": [
+                    "Describe properties and applications of the electromagnetic spectrum."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 14,
+                      "section": "Electromagnetic Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit V",
+                "Unit VI"
+              ],
+              "combined_marks": 18
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-optics",
+          "name": "Optics",
+          "chapter_number": "Unit VI",
+          "component_type": "theory",
+          "discipline": "Optics & EM Waves",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 15,
+              "section": "Optics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-optics-ch-9-ray-optics-and-optical-instruments",
+              "name": "Ch 9: Ray Optics and Optical Instruments",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 15,
+                  "section": "Optics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-optics-ch-9-ray-optics-and-optical-instruments-spherical-mirrors-total-internal-reflection-optical-fibres-lens-mak",
+                  "name": "Spherical Mirrors, Total Internal Reflection, Optical Fibres, Lens Maker's Formula, Prism, Microscopes & Telescopes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply mirror/lens equations and compute magnifying power of optical instruments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 15,
+                      "section": "Optics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-physics-optics-ch-10-wave-optics",
+              "name": "Ch 10: Wave Optics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 15,
+                  "section": "Optics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-optics-ch-10-wave-optics-wavefront-huygens-principle-young-s-double-slit-interference-fringe-width-single-slit-dif",
+                  "name": "Wavefront, Huygens' Principle, Young's Double Slit Interference, Fringe Width, Single-Slit Diffraction (Qualitative)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-electromagnetic-waves-ch-8-electromagnetic-waves-displacement-current-characteristics-transverse-nature-of-em-wave"
+                  ],
+                  "learning_objectives": [
+                    "Explain interference and diffraction using wave optics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 15,
+                      "section": "Optics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit V",
+                "Unit VI"
+              ],
+              "combined_marks": 18
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-dual-nature-of-radiation-and-matter",
+          "name": "Dual Nature of Radiation and Matter",
+          "chapter_number": "Unit VII",
+          "component_type": "theory",
+          "discipline": "Modern Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 15,
+              "section": "Dual Nature of Radiation and Matter",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-dual-nature-of-radiation-and-matter-ch-11-dual-nature-of-radiation-and-matter",
+              "name": "Ch 11: Dual Nature of Radiation and Matter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 15,
+                  "section": "Dual Nature of Radiation and Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-dual-nature-of-radiation-and-matter-ch-11-dual-nature-of-radiation-and-matter-photoelectric-effect-einstein-s-phot",
+                  "name": "Photoelectric Effect, Einstein's Photoelectric Equation, Matter Waves, de Broglie Relation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse photoelectric thresholds and calculate de Broglie wavelengths."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 15,
+                      "section": "Dual Nature of Radiation and Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit VII",
+                "Unit VIII"
+              ],
+              "combined_marks": 12
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-atoms-and-nuclei",
+          "name": "Atoms and Nuclei",
+          "chapter_number": "Unit VIII",
+          "component_type": "theory",
+          "discipline": "Modern Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 15,
+              "section": "Atoms and Nuclei",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-atoms-and-nuclei-ch-12-atoms",
+              "name": "Ch 12: Atoms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 15,
+                  "section": "Atoms and Nuclei",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-atoms-and-nuclei-ch-12-atoms-rutherford-scattering-bohr-model-of-hydrogen-radius-velocity-energy-hydrogen-line-spe",
+                  "name": "Rutherford Scattering, Bohr Model of Hydrogen (Radius, Velocity, Energy), Hydrogen Line Spectra",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-dual-nature-of-radiation-and-matter-ch-11-dual-nature-of-radiation-and-matter-photoelectric-effect-einstein-s-phot"
+                  ],
+                  "learning_objectives": [
+                    "Calculate Bohr orbit radii and spectral transitions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 15,
+                      "section": "Atoms and Nuclei",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-physics-atoms-and-nuclei-ch-13-nuclei",
+              "name": "Ch 13: Nuclei",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 15,
+                  "section": "Atoms and Nuclei",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-atoms-and-nuclei-ch-13-nuclei-nuclear-composition-size-nuclear-force-mass-energy-relation-mass-defect-binding-ener",
+                  "name": "Nuclear Composition & Size, Nuclear Force, Mass-Energy Relation, Mass Defect, Binding Energy per Nucleon, Fission & Fusion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-physics-dual-nature-of-radiation-and-matter-ch-11-dual-nature-of-radiation-and-matter-photoelectric-effect-einstein-s-phot"
+                  ],
+                  "learning_objectives": [
+                    "Explain nuclear stability via binding energy curve and nuclear reactions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 15,
+                      "section": "Atoms and Nuclei",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit VII",
+                "Unit VIII"
+              ],
+              "combined_marks": 12
+            }
+          }
+        },
+        {
+          "id": "cbse-class12-physics-electronic-devices",
+          "name": "Electronic Devices",
+          "chapter_number": "Unit IX",
+          "component_type": "theory",
+          "discipline": "Electronics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 7,
+              "total_exam_marks": 70,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 16,
+                  "section": "Electronic Devices",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 16,
+              "section": "Electronic Devices",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-electronic-devices-ch-14-semiconductor-electronics-materials-devices-and-simple-circuits",
+              "name": "Ch 14: Semiconductor Electronics: Materials, Devices and Simple Circuits",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 16,
+                  "section": "Electronic Devices",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-electronic-devices-ch-14-semiconductor-electronics-materials-devices-and-simple-circuits-energy-bands-conductors-s",
+                  "name": "Energy Bands (Conductors/Semiconductors/Insulators), Intrinsic & Extrinsic (p/n-type), p-n Junction Diode, Forward/Reverse I-V, Rectifier",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain semiconductor doping and diode rectification."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 16,
+                      "section": "Electronic Devices",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-physics-class-xii-physics-practicals-activities-investigatory-project-30-marks",
+          "name": "Class XII Physics Practicals, Activities & Investigatory Project (30 Marks)",
+          "chapter_number": "Practicals",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 17,
+              "section": "Class XII Physics Practicals, Activities & Investigatory Project (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-physics-class-xii-physics-practicals-activities-investigatory-project-30-marks-section-a-b-experiments-8-experiments-activ",
+              "name": "Section A & B Experiments (8+ Experiments), Activities (6+) & Project",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 17,
+                  "section": "Class XII Physics Practicals, Activities & Investigatory Project (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-physics-class-xii-physics-practicals-activities-investigatory-project-30-marks-section-a-b-experiments-8-experiments-activ-section-a-experi",
+                  "name": "Section A Experiments (6 listed: Resistivity V-I Graph, Metre Bridge Resistance & Series/Parallel, Galvanometer Half-Deflection & Conversion, AC Mains Frequency with Sonometer)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class12-physics-current-electricity-ch-3-current-electricity-drift-velocity-mobility-ohm-s-law-v-i-characteristics-resistivity-cel"
+                  ],
+                  "learning_objectives": [
+                    "Perform at least 4 Section A electrical experiments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 17,
+                      "section": "Class XII Physics Practicals, Activities & Investigatory Project (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-physics-class-xii-physics-practicals-activities-investigatory-project-30-marks-section-a-b-experiments-8-experiments-activ-section-b-experi",
+                  "name": "Section B Experiments (9 listed: Concave Mirror u-v, Convex Mirror, Convex Lens, Concave Lens, Prism Minimum Deviation, Glass Slab Travelling Microscope, Liquid Refractive Index, p-n Diode I-V)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform at least 4 Section B optics & semiconductor experiments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 17,
+                      "section": "Class XII Physics Practicals, Activities & Investigatory Project (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-physics-class-xii-physics-practicals-activities-investigatory-project-30-marks-section-a-b-experiments-8-experiments-activ-activities-secti",
+                  "name": "Activities (Section A: 6 listed; Section B: 7 listed) & 8 Suggested Investigatory Projects",
+                  "component_type": "project",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Complete at least 3 activities per section and one investigatory project."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 17,
+                      "section": "Class XII Physics Practicals, Activities & Investigatory Project (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class12-mathematics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Senior School Certificate Examination (AISSCE)",
+    "language": "English",
+    "subject_code": "041",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination",
+          "component_type": "theory",
+          "marks": 80,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Periodic Tests (Best 2 of 3)",
+          "component_type": "internal_assessment",
+          "marks": 10
+        },
+        {
+          "name": "Mathematics Activities (10 NCERT Lab Manual activities + Year-end test + Viva)",
+          "component_type": "practical",
+          "marks": 10
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-mathematics-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-mathematics-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Mathematics Part I & II for Class XII (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class12-mathematics",
+      "name": "Mathematics",
+      "canonical_subject": "Mathematics",
+      "subject_code": "041",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-mathematics-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class12-mathematics-relations-and-functions",
+          "name": "Relations and Functions",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Relations and Functions",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 8,
+              "total_exam_marks": 80,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Relations and Functions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 7,
+              "section": "Relations and Functions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-relations-and-functions-relations-and-functions",
+              "name": "Relations and Functions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Relations and Functions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-relations-and-functions-relations-and-functions-reflexive-symmetric-transitive-equivalence-relations-one-one-a",
+                  "name": "Reflexive, Symmetric, Transitive, Equivalence Relations; One-One and Onto Functions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Verify equivalence relations and bijectivity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Relations and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-relations-and-functions-inverse-trigonometric-functions",
+              "name": "Inverse Trigonometric Functions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Relations and Functions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-relations-and-functions-inverse-trigonometric-functions-definition-domain-range-principal-value-branch-and-gra",
+                  "name": "Definition, Domain, Range, Principal Value Branch, and Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-relations-and-functions-relations-and-functions-reflexive-symmetric-transitive-equivalence-relations-one-one-a"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate principal values and sketch inverse trig graphs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Relations and Functions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 7,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-algebra-matrices",
+              "name": "Matrices",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-algebra-matrices-types-transpose-symmetric-skew-symmetric-addition-multiplication-non-commutativity-invertible",
+                  "name": "Types, Transpose, Symmetric/Skew-Symmetric, Addition, Multiplication, Non-Commutativity, Invertible Matrices",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform matrix algebra and prove uniqueness of matrix inverse."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-algebra-determinants",
+              "name": "Determinants",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-algebra-determinants-determinant-up-to-3x3-minors-cofactors-area-of-triangle-adjoint-inverse-solving-linear-sy",
+                  "name": "Determinant up to 3x3, Minors, Cofactors, Area of Triangle, Adjoint, Inverse, Solving Linear Systems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-algebra-matrices-types-transpose-symmetric-skew-symmetric-addition-multiplication-non-commutativity-invertible"
+                  ],
+                  "learning_objectives": [
+                    "Solve linear systems X = A^-1 B and test consistency."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-mathematics-calculus",
+          "name": "Calculus",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Calculus",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 35,
+              "total_exam_marks": 80,
+              "weightage_percent": 43.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 8,
+              "section": "Calculus",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-calculus-continuity-and-differentiability",
+              "name": "Continuity and Differentiability",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-calculus-continuity-and-differentiability-continuity-chain-rule-inverse-trig-implicit-logarithmic-parametric-d",
+                  "name": "Continuity, Chain Rule, Inverse Trig/Implicit/Logarithmic/Parametric Differentiation, Second-Order Derivatives",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-relations-and-functions-inverse-trigonometric-functions-definition-domain-range-principal-value-branch-and-gra"
+                  ],
+                  "learning_objectives": [
+                    "Differentiate composite, implicit, parametric, and inverse trig functions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-calculus-applications-of-derivatives",
+              "name": "Applications of Derivatives",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-calculus-applications-of-derivatives-rate-of-change-increasing-decreasing-functions-maxima-minima-first-second",
+                  "name": "Rate of Change, Increasing/Decreasing Functions, Maxima & Minima (First & Second Derivative Tests)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-calculus-continuity-and-differentiability-continuity-chain-rule-inverse-trig-implicit-logarithmic-parametric-d"
+                  ],
+                  "learning_objectives": [
+                    "Solve optimisation and monotonicity problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-calculus-integrals",
+              "name": "Integrals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-calculus-integrals-indefinite-integrals-substitution-partial-fractions-parts-standard-forms-definite-integrals",
+                  "name": "Indefinite Integrals (Substitution, Partial Fractions, Parts, Standard Forms) & Definite Integrals (FTC & Properties)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-calculus-continuity-and-differentiability-continuity-chain-rule-inverse-trig-implicit-logarithmic-parametric-d"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate indefinite and definite integrals using standard techniques and properties."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-calculus-application-of-the-integrals",
+              "name": "Application of the Integrals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-calculus-application-of-the-integrals-area-under-simple-curves-lines-circles-parabolas-ellipses-in-standard-fo",
+                  "name": "Area Under Simple Curves (Lines, Circles, Parabolas, Ellipses in Standard Form)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-calculus-integrals-indefinite-integrals-substitution-partial-fractions-parts-standard-forms-definite-integrals"
+                  ],
+                  "learning_objectives": [
+                    "Compute bounded planar areas using definite integration."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-calculus-differential-equations",
+              "name": "Differential Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 8,
+                  "section": "Calculus",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-calculus-differential-equations-order-degree-general-particular-solutions-variable-separable-homogeneous-linea",
+                  "name": "Order & Degree, General/Particular Solutions, Variable Separable, Homogeneous & Linear ODEs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-calculus-integrals-indefinite-integrals-substitution-partial-fractions-parts-standard-forms-definite-integrals"
+                  ],
+                  "learning_objectives": [
+                    "Solve first-order differential equations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 8,
+                      "section": "Calculus",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-mathematics-vectors-and-three-dimensional-geometry",
+          "name": "Vectors and Three-Dimensional Geometry",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Vectors and 3D Geometry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 14,
+              "total_exam_marks": 80,
+              "weightage_percent": 17.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Vectors and Three-Dimensional Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Vectors and Three-Dimensional Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-vectors-and-three-dimensional-geometry-vectors",
+              "name": "Vectors",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Vectors and Three-Dimensional Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-vectors-and-three-dimensional-geometry-vectors-scalars-vectors-direction-cosines-ratios-addition-scalar-vector",
+                  "name": "Scalars/Vectors, Direction Cosines/Ratios, Addition, Scalar & Vector Products",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply dot and cross products geometrically and algebraically."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Vectors and Three-Dimensional Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-mathematics-vectors-and-three-dimensional-geometry-three-dimensional-geometry",
+              "name": "Three-Dimensional Geometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Vectors and Three-Dimensional Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-vectors-and-three-dimensional-geometry-three-dimensional-geometry-direction-cosines-ratios-of-line-vector-cart",
+                  "name": "Direction Cosines/Ratios of Line, Vector & Cartesian Line Equations, Skew Lines, Shortest Distance, Angle",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-mathematics-vectors-and-three-dimensional-geometry-vectors-scalars-vectors-direction-cosines-ratios-addition-scalar-vector"
+                  ],
+                  "learning_objectives": [
+                    "Compute angle and shortest distance between 3D lines."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Vectors and Three-Dimensional Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-mathematics-linear-programming",
+          "name": "Linear Programming",
+          "chapter_number": "Unit V",
+          "component_type": "theory",
+          "discipline": "Linear Programming",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 5,
+              "total_exam_marks": 80,
+              "weightage_percent": 6.25,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Linear Programming",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Linear Programming",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-linear-programming-linear-programming-problem-lpp",
+              "name": "Linear Programming Problem (LPP)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Linear Programming",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-linear-programming-linear-programming-problem-lpp-constraints-objective-function-graphical-method-bounded-unbo",
+                  "name": "Constraints, Objective Function, Graphical Method, Bounded/Unbounded Feasible Regions, Optimal Solutions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve two-variable LPPs up to three non-trivial constraints."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Linear Programming",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-mathematics-probability",
+          "name": "Probability",
+          "chapter_number": "Unit VI",
+          "component_type": "theory",
+          "discipline": "Probability",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 8,
+              "total_exam_marks": 80,
+              "weightage_percent": 10.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Probability",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 9,
+              "section": "Probability",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-probability-probability",
+              "name": "Probability",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 9,
+                  "section": "Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-probability-probability-conditional-probability-multiplication-theorem-independent-events-total-probability-ba",
+                  "name": "Conditional Probability, Multiplication Theorem, Independent Events, Total Probability, Bayes' Theorem",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute posterior probabilities using Bayes' theorem."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 9,
+                      "section": "Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-mathematics-mathematics-activities-10-lab-manual-activities",
+          "name": "Mathematics Activities (10 Lab Manual Activities)",
+          "chapter_number": "Internal Assessment",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-mathematics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+              "page": 12,
+              "section": "Mathematics Activities (10 Lab Manual Activities)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-mathematics-mathematics-activities-10-lab-manual-activities-activity-record-year-end-test-viva",
+              "name": "Activity Record, Year-End Test & Viva",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-mathematics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                  "page": 12,
+                  "section": "Mathematics Activities (10 Lab Manual Activities)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-mathematics-mathematics-activities-10-lab-manual-activities-activity-record-year-end-test-viva-10-activities-from-ncert-cl",
+                  "name": "10 Activities from NCERT Class XII Mathematics Lab Manual (10 marks)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Complete lab activities, record book, practical test, and viva."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-mathematics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Mathematics Code 041 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+                      "page": 12,
+                      "section": "Mathematics Activities (10 Lab Manual Activities)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

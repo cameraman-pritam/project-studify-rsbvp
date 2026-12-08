@@ -1,0 +1,968 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class08-social-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 8,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+        "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class08-sst-exploring-society-p1-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      },
+      {
+        "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+        "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+        "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class08-sst-exploring-society-p2-prelims.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Part 2 Chapter 4 ('The Role of the Judiciary in Our Society') reflects the March 2026 revised NCERT edition (Order No. 15-5/2026-NCERT).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Exploring Society: India and Beyond — Grade 8 Part 1 (NCERT)",
+        "Exploring Society: India and Beyond — Grade 8 Part 2 (NCERT, Revised Mar 2026)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class08-social-science",
+      "name": "Social Science (Exploring Society: India and Beyond Parts 1 & 2)",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+          "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        },
+        {
+          "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+          "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+          "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class08-social-science-natural-resources-and-their-use",
+          "name": "Natural Resources and Their Use",
+          "chapter_number": "Part 1 - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-natural-resources-and-their-use-types-and-sustainable-management-of-natural-resources",
+              "name": "Types and Sustainable Management of Natural Resources",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-natural-resources-and-their-use-types-and-sustainable-management-of-natural-resources-renewable-and-non-ren",
+                  "name": "Renewable and Non-Renewable Resources; Resource Distribution",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify natural resources and evaluate sustainable vs over-exploitative use."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-reshaping-india-s-political-map",
+          "name": "Reshaping India's Political Map",
+          "chapter_number": "Part 1 - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-reshaping-india-s-political-map-medieval-india-delhi-sultanate-to-regional-kingdoms",
+              "name": "Medieval India: Delhi Sultanate to Regional Kingdoms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-reshaping-india-s-political-map-medieval-india-delhi-sultanate-to-regional-kingdoms-political-transitions-f",
+                  "name": "Political Transitions from 13th to 17th Centuries",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace political shifts across Delhi Sultanate, Vijayanagara, and Mughal empires."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-the-rise-of-the-marathas",
+          "name": "The Rise of the Marathas",
+          "chapter_number": "Part 1 - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-the-rise-of-the-marathas-maratha-swarajya-and-confederacy",
+              "name": "Maratha Swarajya and Confederacy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-the-rise-of-the-marathas-maratha-swarajya-and-confederacy-chhatrapati-shivaji-maharaj-administration-and-ma",
+                  "name": "Chhatrapati Shivaji Maharaj, Administration, and Maratha Expansion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-social-science-reshaping-india-s-political-map-medieval-india-delhi-sultanate-to-regional-kingdoms-political-transitions-f"
+                  ],
+                  "learning_objectives": [
+                    "Analyse Maratha governance, military strategy, and cultural patronage."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-the-colonial-era-in-india",
+          "name": "The Colonial Era in India",
+          "chapter_number": "Part 1 - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-the-colonial-era-in-india-british-colonial-rule-and-economic-impact",
+              "name": "British Colonial Rule and Economic Impact",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-the-colonial-era-in-india-british-colonial-rule-and-economic-impact-east-india-company-expansion-revenue-po",
+                  "name": "East India Company Expansion, Revenue Policies, and Deindustrialisation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-social-science-reshaping-india-s-political-map-medieval-india-delhi-sultanate-to-regional-kingdoms-political-transitions-f"
+                  ],
+                  "learning_objectives": [
+                    "Examine how colonial policies transformed Indian economy, forests, and society."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-universal-franchise-and-india-s-electoral-system",
+          "name": "Universal Franchise and India's Electoral System",
+          "chapter_number": "Part 1 - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-universal-franchise-and-india-s-electoral-system-elections-and-voting-rights",
+              "name": "Elections and Voting Rights",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-universal-franchise-and-india-s-electoral-system-elections-and-voting-rights-universal-adult-franchise-elec",
+                  "name": "Universal Adult Franchise, Election Commission, and Electoral Process",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain how free and fair elections operate in India."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-the-parliamentary-system-legislature-and-executive",
+          "name": "The Parliamentary System: Legislature and Executive",
+          "chapter_number": "Part 1 - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-the-parliamentary-system-legislature-and-executive-union-parliament-and-executive",
+              "name": "Union Parliament and Executive",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-the-parliamentary-system-legislature-and-executive-union-parliament-and-executive-lok-sabha-rajya-sabha-law",
+                  "name": "Lok Sabha, Rajya Sabha, Lawmaking, and Council of Ministers",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain parliamentary accountability, legislative procedure, and executive roles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-factors-of-production",
+          "name": "Factors of Production",
+          "chapter_number": "Part 1 - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+              "page": 21,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-factors-of-production-land-labour-capital-and-entrepreneurship",
+              "name": "Land, Labour, Capital, and Entrepreneurship",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                  "page": 21,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-factors-of-production-land-labour-capital-and-entrepreneurship-four-factors-of-production-and-technology",
+                  "name": "Four Factors of Production and Technology",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify land, labour, physical/human capital, and entrepreneurship in production."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p1-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 1 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf",
+                      "page": 21,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-world-geography-some-glimpses",
+          "name": "World Geography: Some Glimpses",
+          "chapter_number": "Part 2 - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-world-geography-some-glimpses-global-physiography-and-regions",
+              "name": "Global Physiography and Regions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-world-geography-some-glimpses-global-physiography-and-regions-major-world-regions-resources-and-human-envir",
+                  "name": "Major World Regions, Resources, and Human-Environment Linkages",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine key geographical features and regions across continents."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-india-s-long-road-to-independence",
+          "name": "India's Long Road to Independence",
+          "chapter_number": "Part 2 - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-india-s-long-road-to-independence-indian-national-movement",
+              "name": "Indian National Movement",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-india-s-long-road-to-independence-indian-national-movement-early-resistance-1857-socio-religious-reform-and",
+                  "name": "Early Resistance, 1857, Socio-Religious Reform, and Gandhian Mass Movements",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-social-science-the-colonial-era-in-india-british-colonial-rule-and-economic-impact-east-india-company-expansion-revenue-po"
+                  ],
+                  "learning_objectives": [
+                    "Trace key phases of the freedom struggle leading to 1947 Independence."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-a-journey-through-indian-architecture",
+          "name": "A Journey Through Indian Architecture",
+          "chapter_number": "Part 2 - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Theme C — Cultural Heritage",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-a-journey-through-indian-architecture-architectural-heritage-of-india",
+              "name": "Architectural Heritage of India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-a-journey-through-indian-architecture-architectural-heritage-of-india-rock-cut-caves-temple-styles-nagara-d",
+                  "name": "Rock-Cut Caves, Temple Styles (Nagara, Dravida, Vesara), Indo-Islamic, and Colonial Architecture",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify stylistic features and cultural synthesis in Indian architecture."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-the-role-of-the-judiciary-in-our-society",
+          "name": "The Role of the Judiciary in Our Society",
+          "chapter_number": "Part 2 - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-the-role-of-the-judiciary-in-our-society-indian-judicial-system",
+              "name": "Indian Judicial System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-the-role-of-the-judiciary-in-our-society-indian-judicial-system-independence-of-judiciary-court-hierarchy-r",
+                  "name": "Independence of Judiciary, Court Hierarchy, Rule of Law, and Judicial Review",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-social-science-the-parliamentary-system-legislature-and-executive-union-parliament-and-executive-lok-sabha-rajya-sabha-law"
+                  ],
+                  "learning_objectives": [
+                    "Explain the structure and constitutional role of the Supreme Court, High Courts, and district courts (March 2026 revised NCERT chapter)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-citizenship-rights-and-duties",
+          "name": "Citizenship: Rights and Duties",
+          "chapter_number": "Part 2 - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-citizenship-rights-and-duties-constitutional-citizenship",
+              "name": "Constitutional Citizenship",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-citizenship-rights-and-duties-constitutional-citizenship-fundamental-rights-fundamental-duties-and-civic-re",
+                  "name": "Fundamental Rights, Fundamental Duties, and Civic Responsibility",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-social-science-the-parliamentary-system-legislature-and-executive-union-parliament-and-executive-lok-sabha-rajya-sabha-law"
+                  ],
+                  "learning_objectives": [
+                    "Relate constitutional rights and duties to active democratic citizenship."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-dynamics-of-population",
+          "name": "Dynamics of Population",
+          "chapter_number": "Part 2 - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics / Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-dynamics-of-population-demography-and-human-resources",
+              "name": "Demography and Human Resources",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-dynamics-of-population-demography-and-human-resources-population-distribution-density-growth-age-compositio",
+                  "name": "Population Distribution, Density, Growth, Age Composition, and Human Capital",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret demographic indicators and population-development links."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-india-s-urban-landscape",
+          "name": "India's Urban Landscape",
+          "chapter_number": "Part 2 - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics / Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-india-s-urban-landscape-urbanisation-and-sustainable-cities",
+              "name": "Urbanisation and Sustainable Cities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-india-s-urban-landscape-urbanisation-and-sustainable-cities-urban-growth-planning-challenges-migration-and",
+                  "name": "Urban Growth, Planning Challenges, Migration, and Infrastructure",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse drivers and sustainability challenges of Indian urbanisation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-social-science-cultural-currents-13th-to-17th-centuries",
+          "name": "Cultural Currents: 13th to 17th Centuries",
+          "chapter_number": "Part 2 - Chapter 8",
+          "component_type": "theory",
+          "discipline": "Theme C — Cultural Heritage",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+              "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+              "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+              "page": 17,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-social-science-cultural-currents-13th-to-17th-centuries-bhakti-sufi-and-literary-traditions",
+              "name": "Bhakti, Sufi, and Literary Traditions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                  "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                  "page": 17,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-social-science-cultural-currents-13th-to-17th-centuries-bhakti-sufi-and-literary-traditions-bhakti-and-sufi-movements-regi",
+                  "name": "Bhakti and Sufi Movements, Regional Languages, Music, and Painting",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-social-science-reshaping-india-s-political-map-medieval-india-delhi-sultanate-to-regional-kingdoms-political-transitions-f"
+                  ],
+                  "learning_objectives": [
+                    "Examine devotional traditions and cultural synthesis between the 13th and 17th centuries."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-sst-exploring-society-p2-2026-27",
+                      "document_title": "Exploring Society: India and Beyond Grade 8 Part 2 (NCERT, Jan 2026; Revised Mar 2026)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf",
+                      "page": 17,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

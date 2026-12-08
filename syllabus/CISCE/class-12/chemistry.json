@@ -1,0 +1,1020 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class12-chemistry-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2027",
+    "publication_year": "2025",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "862",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 15,
+    "internal_assessment_marks": 15,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I: Theory (3 hours)",
+          "component_type": "theory",
+          "marks": 70,
+          "notes": "Physical + Inorganic + Organic branch weightages sum to 70."
+        },
+        {
+          "name": "Paper II: Practical Examination (3 hours)",
+          "component_type": "practical",
+          "marks": 15,
+          "notes": "Volumetric + Rate/Organic/pH + Salt Analysis."
+        },
+        {
+          "name": "Project Work",
+          "component_type": "internal_assessment",
+          "marks": 10,
+          "notes": "Evaluated by Teacher and Visiting Examiner (in Class XII)."
+        },
+        {
+          "name": "Practical File",
+          "component_type": "internal_assessment",
+          "marks": 5,
+          "notes": "Maintained through the academic year."
+        }
+      ],
+      "passing_criteria": "ISC elective Chemistry (862); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2027-chemistry",
+        "document_title": "ISC 2027 Chemistry (862) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2027-chemistry.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class12-chemistry",
+      "name": "Chemistry (862)",
+      "canonical_subject": "Chemistry",
+      "subject_code": "862",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 15,
+      "internal_assessment_marks": 15,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2027-chemistry",
+          "document_title": "ISC 2027 Chemistry (862) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+          "page": 14,
+          "section": "Chemistry (862)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class12-chemistry-solutions",
+          "name": "Solutions",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 15,
+              "section": "Solutions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-solutions-concentration-laws-colligative-properties",
+              "name": "Concentration, Laws & Colligative Properties",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 15,
+                  "section": "Solutions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-solutions-concentration-laws-colligative-properties-concentration-terms-henry-s-law-raoult-s-law-ideal-non-idea",
+                  "name": "Concentration Terms, Henry's Law, Raoult's Law (Ideal/Non-Ideal Solutions) & Azeotropes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Draw positive/negative deviation curves"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 15,
+                      "section": "Solutions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-solutions-concentration-laws-colligative-properties-colligative-properties-rlvp-dtf-dtb-osmotic-pressure-revers",
+                  "name": "Colligative Properties (RLVP, dTf, dTb, Osmotic Pressure), Reverse Osmosis & van't Hoff Factor",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-solutions-concentration-laws-colligative-properties-concentration-terms-henry-s-law-raoult-s-law-ideal-non-idea"
+                  ],
+                  "learning_objectives": [
+                    "Calculate abnormal molar mass and degree of dissociation/association"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 15,
+                      "section": "Solutions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-electrochemistry",
+          "name": "Electrochemistry",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 15,
+              "section": "Electrochemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-electrochemistry-cells-nernst-equation-conductance-faraday-batteries",
+              "name": "Cells, Nernst Equation, Conductance, Faraday & Batteries",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 15,
+                  "section": "Electrochemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-electrochemistry-cells-nernst-equation-conductance-faraday-batteries-galvanic-cells-she-electrochemical-series",
+                  "name": "Galvanic Cells, SHE, Electrochemical Series, Nernst Equation & Gibbs Energy (dG=-nFE)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Predict reaction feasibility and equilibrium constant"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 15,
+                      "section": "Electrochemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-electrochemistry-cells-nernst-equation-conductance-faraday-batteries-specific-equivalent-molar-conductivity-koh",
+                  "name": "Specific/Equivalent/Molar Conductivity, Kohlrausch's Law & Faraday's Laws of Electrolysis",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-electrochemistry-cells-nernst-equation-conductance-faraday-batteries-galvanic-cells-she-electrochemical-series"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish strong vs weak electrolyte dilution graphs"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 15,
+                      "section": "Electrochemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-electrochemistry-cells-nernst-equation-conductance-faraday-batteries-primary-secondary-cells-leclanche-mercury",
+                  "name": "Primary/Secondary Cells (Leclanche, Mercury, Lead Storage), Fuel Cells & Corrosion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-electrochemistry-cells-nernst-equation-conductance-faraday-batteries-galvanic-cells-she-electrochemical-series"
+                  ],
+                  "learning_objectives": [
+                    "Explain electrochemical corrosion mechanism"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 15,
+                      "section": "Electrochemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-chemical-kinetics",
+          "name": "Chemical Kinetics",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 16,
+              "section": "Chemical Kinetics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-chemical-kinetics-rate-law-order-molecularity-half-life-arrhenius",
+              "name": "Rate Law, Order/Molecularity, Half-Life & Arrhenius",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 16,
+                  "section": "Chemical Kinetics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-chemical-kinetics-rate-law-order-molecularity-half-life-arrhenius-average-instantaneous-rate-rate-law-integrate",
+                  "name": "Average/Instantaneous Rate, Rate Law, Integrated Equations & Half-Life (Zero & First Order)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-solutions-concentration-laws-colligative-properties-concentration-terms-henry-s-law-raoult-s-law-ideal-non-idea"
+                  ],
+                  "learning_objectives": [
+                    "Derive first-order rate constant and half-life"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 16,
+                      "section": "Chemical Kinetics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-chemical-kinetics-rate-law-order-molecularity-half-life-arrhenius-molecularity-vs-order-collision-theory-activa",
+                  "name": "Molecularity vs Order, Collision Theory, Activation Energy & Arrhenius Equation (k = A e^-Ea/RT)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-solutions-concentration-laws-colligative-properties-concentration-terms-henry-s-law-raoult-s-law-ideal-non-idea"
+                  ],
+                  "learning_objectives": [
+                    "Extract Ea from ln k vs 1/T slope"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 16,
+                      "section": "Chemical Kinetics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-d-and-f-block-elements",
+          "name": "d- and f-Block Elements",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Inorganic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 17,
+              "section": "d- and f-Block Elements",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-d-and-f-block-elements-transition-metals-kmno4-k2cr2o7-lanthanoids-actinoids",
+              "name": "Transition Metals, KMnO4, K2Cr2O7 & Lanthanoids/Actinoids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 17,
+                  "section": "d- and f-Block Elements",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-d-and-f-block-elements-transition-metals-kmno4-k2cr2o7-lanthanoids-actinoids-3d-4d-5d-trends-oxidation-states-c",
+                  "name": "3d/4d/5d Trends (Oxidation States, Colour, Magnetic Moment, Alloys), KMnO4 & K2Cr2O7",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain chromate-dichromate pH interconversion and oxidising reactions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 17,
+                      "section": "d- and f-Block Elements",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-d-and-f-block-elements-transition-metals-kmno4-k2cr2o7-lanthanoids-actinoids-lanthanoids-lanthanoid-contraction",
+                  "name": "Lanthanoids (Lanthanoid Contraction) & Actinoids",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-d-and-f-block-elements-transition-metals-kmno4-k2cr2o7-lanthanoids-actinoids-3d-4d-5d-trends-oxidation-states-c"
+                  ],
+                  "learning_objectives": [
+                    "Compare oxidation states and reactivity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 17,
+                      "section": "d- and f-Block Elements",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-coordination-compounds",
+          "name": "Coordination Compounds",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Inorganic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 17,
+              "section": "Coordination Compounds",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-coordination-compounds-ligands-iupac-isomerism-vbt-crystal-field-theory",
+              "name": "Ligands, IUPAC, Isomerism, VBT & Crystal Field Theory",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 18,
+                  "section": "Coordination Compounds",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-coordination-compounds-ligands-iupac-isomerism-vbt-crystal-field-theory-werner-s-theory-ligands-coordination-nu",
+                  "name": "Werner's Theory, Ligands, Coordination Number, IUPAC Nomenclature & Structural/Stereoisomerism",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-d-and-f-block-elements-transition-metals-kmno4-k2cr2o7-lanthanoids-actinoids-3d-4d-5d-trends-oxidation-states-c"
+                  ],
+                  "learning_objectives": [
+                    "Contrast double salts and complex compounds"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 18,
+                      "section": "Coordination Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-coordination-compounds-ligands-iupac-isomerism-vbt-crystal-field-theory-valence-bond-theory-hybridisation-spin",
+                  "name": "Valence Bond Theory (Hybridisation, Spin/Geometry) & Crystal Field Theory (Octahedral/Tetrahedral Splitting)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-d-and-f-block-elements-transition-metals-kmno4-k2cr2o7-lanthanoids-actinoids-3d-4d-5d-trends-oxidation-states-c"
+                  ],
+                  "learning_objectives": [
+                    "Explain colour, magnetism, and biological/extraction applications"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 18,
+                      "section": "Coordination Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-haloalkanes-and-haloarenes",
+          "name": "Haloalkanes and Haloarenes",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 18,
+              "section": "Haloalkanes and Haloarenes",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens",
+              "name": "Nomenclature, Reactions, SN1/SN2 & Polyhalogens",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 18,
+                  "section": "Haloalkanes and Haloarenes",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels",
+                  "name": "Haloalkanes: C-X Bond, Preparation (Finkelstein/Swarts), SN1/SN2 Mechanisms & Saytzeff Elimination",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain optical rotation and Grignard prep"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 18,
+                      "section": "Haloalkanes and Haloarenes",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloarenes-sandmeyer-gattermann-electrop",
+                  "name": "Haloarenes (Sandmeyer/Gattermann), Electrophilic/Nucleophilic Substitution & DDT/Freons/CHCl3/CHI3",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Examine environmental effects of polyhalogens"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 18,
+                      "section": "Haloalkanes and Haloarenes",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-alcohols-phenols-and-ethers",
+          "name": "Alcohols, Phenols and Ethers",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 19,
+              "section": "Alcohols, Phenols and Ethers",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-alcohols-phenols-and-ethers-preparations-properties-lucas-test-mechanisms",
+              "name": "Preparations, Properties, Lucas Test & Mechanisms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 19,
+                  "section": "Alcohols, Phenols and Ethers",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-alcohols-phenols-and-ethers-preparations-properties-lucas-test-mechanisms-alcohols-classification-hydration-hyd",
+                  "name": "Alcohols: Classification, Hydration, Hydroboration-Oxidation, Fermentation, Dehydration Mechanism & Lucas Test",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish 1/2/3 deg alcohols"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 19,
+                      "section": "Alcohols, Phenols and Ethers",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-alcohols-phenols-and-ethers-preparations-properties-lucas-test-mechanisms-phenols-dow-cumene-prep-acidity-kolbe",
+                  "name": "Phenols (Dow/Cumene Prep, Acidity, Kolbe, Reimer-Tiemann, FeCl3 Test) & Ethers (Williamson Synthesis)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Explain anisole electrophilic substitution"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 19,
+                      "section": "Alcohols, Phenols and Ethers",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-aldehydes-ketones-and-carboxylic-acids",
+          "name": "Aldehydes, Ketones and Carboxylic Acids",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 20,
+              "section": "Aldehydes, Ketones and Carboxylic Acids",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-aldehydes-ketones-and-carboxylic-acids-carbonyl-compounds-carboxylic-acids",
+              "name": "Carbonyl Compounds & Carboxylic Acids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 20,
+                  "section": "Aldehydes, Ketones and Carboxylic Acids",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-aldehydes-ketones-and-carboxylic-acids-carbonyl-compounds-carboxylic-acids-aldehydes-ketones-rosenmund-stephen",
+                  "name": "Aldehydes/Ketones: Rosenmund/Stephen Prep, Nucleophilic Addition, Aldol, Cannizzaro, Clemmensen & Iodoform",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Include Benzaldehyde (Perkin, Benzoin, Etard) and chemical tests"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 20,
+                      "section": "Aldehydes, Ketones and Carboxylic Acids",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-aldehydes-ketones-and-carboxylic-acids-carbonyl-compounds-carboxylic-acids-carboxylic-acids-preparation-substit",
+                  "name": "Carboxylic Acids: Preparation, Substituent Effects on Acidity, HVZ Reaction & Benzoic Acid Derivatives",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish formic, acetic, and benzoic acids"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 20,
+                      "section": "Aldehydes, Ketones and Carboxylic Acids",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-organic-compounds-containing-nitrogen",
+          "name": "Organic Compounds Containing Nitrogen",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 21,
+              "section": "Organic Compounds Containing Nitrogen",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-organic-compounds-containing-nitrogen-amines-aniline-cyanides-diazonium-salts",
+              "name": "Amines, Aniline, Cyanides & Diazonium Salts",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 21,
+                  "section": "Organic Compounds Containing Nitrogen",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-organic-compounds-containing-nitrogen-amines-aniline-cyanides-diazonium-salts-aliphatic-amines-aniline-gabriel",
+                  "name": "Aliphatic Amines & Aniline: Gabriel Phthalimide, Hofmann Degradation, Basicity Order, Carbylamine & Hinsberg Test",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Compare basic strength in gas vs aqueous phase"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 21,
+                      "section": "Organic Compounds Containing Nitrogen",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-organic-compounds-containing-nitrogen-amines-aniline-cyanides-diazonium-salts-cyanides-isocyanides-benzene-diaz",
+                  "name": "Cyanides, Isocyanides & Benzene Diazonium Salts (Sandmeyer, Gattermann, Balz-Schiemann, Coupling)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Synthesize azo dyes and substituted arenes"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 21,
+                      "section": "Organic Compounds Containing Nitrogen",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-biomolecules",
+          "name": "Biomolecules",
+          "chapter_number": "10",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 21,
+              "section": "Biomolecules",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-biomolecules-carbohydrates-proteins-vitamins-nucleic-acids",
+              "name": "Carbohydrates, Proteins, Vitamins & Nucleic Acids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 22,
+                  "section": "Biomolecules",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-biomolecules-carbohydrates-proteins-vitamins-nucleic-acids-monosaccharides-glucose-fructose-cyclic-open-structu",
+                  "name": "Monosaccharides (Glucose/Fructose Cyclic/Open Structures), Disaccharides (Sucrose/Maltose/Lactose) & Polysaccharides",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Contrast reducing vs non-reducing sugars"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 22,
+                      "section": "Biomolecules",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-chemistry-biomolecules-carbohydrates-proteins-vitamins-nucleic-acids-amino-acids-zwitter-ion-protein-structure-1-4-deg-de",
+                  "name": "Amino Acids (Zwitter Ion), Protein Structure (1-4 deg, Denaturation), Vitamins (A,B,C,D,E,K) & DNA/RNA",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-chemistry-haloalkanes-and-haloarenes-nomenclature-reactions-sn1-sn2-polyhalogens-haloalkanes-c-x-bond-preparation-finkels"
+                  ],
+                  "learning_objectives": [
+                    "Compare DNA and RNA composition"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 22,
+                      "section": "Biomolecules",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-chemistry-paper-ii-practical-work-project-work-practical-file",
+          "name": "Paper II: Practical Work, Project Work & Practical File",
+          "chapter_number": "II",
+          "component_type": "mixed",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 100,
+              "weightage_percent": 30.0,
+              "status": "officially_verified",
+              "notes": "Paper II Practical (15m) + Project Work (10m) + Practical File (5m) = 30 marks.",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 22,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-chemistry",
+              "document_title": "ISC 2027 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+              "page": 22,
+              "section": "Paper II: Practical Work, Project Work & Practical File",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-chemistry-paper-ii-practical-work-project-work-practical-file-redox-titration-kinetics-organic-tests-electrochemistry-qua",
+              "name": "Redox Titration, Kinetics, Organic Tests, Electrochemistry & Qualitative Analysis",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 22,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-paper-ii-practical-work-project-work-practical-file-redox-titration-kinetics-organic-tests-electrochemistry-qua-kmno4-vs-mohr-sa",
+                  "name": "KMnO4 vs Mohr Salt/Oxalic Acid Titration, Rate of Reaction, Functional Groups, Carbs/Proteins, pH, Voltaic Cell & Single Salt Analysis",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "3h Practical exam (15m) with Formal Group III/H2S/Na2CO3 extract protocol"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 22,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class12-chemistry-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m",
+              "name": "Project Work (10m) & Practical File (5m)",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-chemistry",
+                  "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                  "page": 24,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-chemistry-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m-investigative-chemistry",
+                  "name": "Investigative Chemistry Project & Lab Record Evaluated by Visiting Examiner",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks Project + 5 marks Practical File = 15 marks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-chemistry",
+                      "document_title": "ISC 2027 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
+                      "page": 24,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

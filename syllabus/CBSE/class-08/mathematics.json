@@ -1,0 +1,1116 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class08-mathematics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 8,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+        "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class08-maths-ganita-prakash-p1-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      },
+      {
+        "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+        "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+        "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class08-maths-ganita-prakash-p2-prelims.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Ganita Prakash Grade 8 Part I (NCERT)",
+        "Ganita Prakash Grade 8 Part II (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class08-mathematics",
+      "name": "Mathematics (Ganita Prakash Parts I & II)",
+      "canonical_subject": "Mathematics",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+          "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        },
+        {
+          "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+          "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+          "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class08-mathematics-a-square-and-a-cube",
+          "name": "A Square and A Cube",
+          "chapter_number": "Part I - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Number System",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-a-square-and-a-cube-squares-cubes-and-roots",
+              "name": "Squares, Cubes, and Roots",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-a-square-and-a-cube-squares-cubes-and-roots-properties-of-square-numbers-and-square-roots",
+                  "name": "Properties of Square Numbers and Square Roots",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify perfect squares and compute square roots."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-a-square-and-a-cube-squares-cubes-and-roots-perfect-cubes-and-cube-roots",
+                  "name": "Perfect Cubes and Cube Roots",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-a-square-and-a-cube-squares-cubes-and-roots-properties-of-square-numbers-and-square-roots"
+                  ],
+                  "learning_objectives": [
+                    "Identify cubic numbers and compute cube roots."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-power-play",
+          "name": "Power Play",
+          "chapter_number": "Part I - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Number System",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-power-play-exponents-and-powers",
+              "name": "Exponents and Powers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-power-play-exponents-and-powers-laws-of-exponents-positive-zero-and-negative-powers",
+                  "name": "Laws of Exponents (Positive, Zero, and Negative Powers)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-a-square-and-a-cube-squares-cubes-and-roots-properties-of-square-numbers-and-square-roots"
+                  ],
+                  "learning_objectives": [
+                    "Apply exponent laws to simplify expressions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-power-play-exponents-and-powers-scientific-notation-for-very-large-and-very-small-numbers",
+                  "name": "Scientific Notation for Very Large and Very Small Numbers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-power-play-exponents-and-powers-laws-of-exponents-positive-zero-and-negative-powers"
+                  ],
+                  "learning_objectives": [
+                    "Express quantities in standard scientific form."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-a-story-of-numbers",
+          "name": "A Story of Numbers",
+          "chapter_number": "Part I - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Number System / History of Mathematics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-a-story-of-numbers-history-of-number-systems",
+              "name": "History of Number Systems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-a-story-of-numbers-history-of-number-systems-evolution-of-numeration-across-civilisations-and-place-value-base",
+                  "name": "Evolution of Numeration Across Civilisations and Place-Value Base Systems",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare Egyptian, Roman, Mayan, Babylonian, and Hindu-Arabic decimal place-value systems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-quadrilaterals",
+          "name": "Quadrilaterals",
+          "chapter_number": "Part I - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-quadrilaterals-properties-of-4-sided-polygons",
+              "name": "Properties of 4-Sided Polygons",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-quadrilaterals-properties-of-4-sided-polygons-angle-sum-and-classification-of-quadrilaterals",
+                  "name": "Angle Sum and Classification of Quadrilaterals",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify trapezium, kite, parallelogram, rhombus, rectangle, and square."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-quadrilaterals-properties-of-4-sided-polygons-properties-of-parallelograms-rectangles-rhombuses-and-squares",
+                  "name": "Properties of Parallelograms, Rectangles, Rhombuses, and Squares",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-quadrilaterals-properties-of-4-sided-polygons-angle-sum-and-classification-of-quadrilaterals"
+                  ],
+                  "learning_objectives": [
+                    "Prove and apply side, angle, and diagonal properties of quadrilaterals."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-number-play",
+          "name": "Number Play",
+          "chapter_number": "Part I - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Computational Thinking",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-number-play-divisibility-and-algebraic-puzzles",
+              "name": "Divisibility and Algebraic Puzzles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-number-play-divisibility-and-algebraic-puzzles-number-properties-parity-and-divisibility-proof-techniques",
+                  "name": "Number Properties, Parity, and Divisibility Proof Techniques",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Use algebraic representation to justify number tricks and divisibility rules."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-we-distribute-yet-things-multiply",
+          "name": "We Distribute, Yet Things Multiply",
+          "chapter_number": "Part I - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-we-distribute-yet-things-multiply-algebraic-multiplication-and-identities",
+              "name": "Algebraic Multiplication and Identities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-we-distribute-yet-things-multiply-algebraic-multiplication-and-identities-distributive-property-and-multiplica",
+                  "name": "Distributive Property and Multiplication of Polynomials",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Multiply monomials, binomials, and algebraic expressions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-we-distribute-yet-things-multiply-algebraic-multiplication-and-identities-standard-algebraic-identities-and-ge",
+                  "name": "Standard Algebraic Identities and Geometric Visualisation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-we-distribute-yet-things-multiply-algebraic-multiplication-and-identities-distributive-property-and-multiplica"
+                  ],
+                  "learning_objectives": [
+                    "Derive and apply (a+b)^2, (a-b)^2, and a^2-b^2."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-proportional-reasoning-1",
+          "name": "Proportional Reasoning-1",
+          "chapter_number": "Part I - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+              "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-proportional-reasoning-1-direct-proportion-and-ratios",
+              "name": "Direct Proportion and Ratios",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                  "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-proportional-reasoning-1-direct-proportion-and-ratios-ratios-unit-rates-and-direct-variation",
+                  "name": "Ratios, Unit Rates, and Direct Variation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve direct proportion problems using tables, ratios, and graphs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p1-2026-27",
+                      "document_title": "Ganita Prakash Part I — Textbook of Mathematics for Grade 8 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-fractions-in-disguise",
+          "name": "Fractions in Disguise",
+          "chapter_number": "Part II - Chapter 1",
+          "component_type": "theory",
+          "discipline": "Arithmetic",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-fractions-in-disguise-percentages-and-financial-applications",
+              "name": "Percentages and Financial Applications",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-fractions-in-disguise-percentages-and-financial-applications-conversions-between-fractions-decimals-and-percen",
+                  "name": "Conversions Between Fractions, Decimals, and Percentages",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute percentage increase/decrease and comparisons."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-fractions-in-disguise-percentages-and-financial-applications-discount-profit-loss-tax-and-compound-interest-id",
+                  "name": "Discount, Profit/Loss, Tax, and Compound Interest Ideas",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-fractions-in-disguise-percentages-and-financial-applications-conversions-between-fractions-decimals-and-percen"
+                  ],
+                  "learning_objectives": [
+                    "Apply percentages to commercial and financial contexts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-the-baudhayana-pythagoras-theorem",
+          "name": "The Baudhayana-Pythagoras Theorem",
+          "chapter_number": "Part II - Chapter 2",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-the-baudhayana-pythagoras-theorem-right-angled-triangles-theorem",
+              "name": "Right-Angled Triangles Theorem",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-the-baudhayana-pythagoras-theorem-right-angled-triangles-theorem-statement-geometric-proofs-and-pythagorean-tr",
+                  "name": "Statement, Geometric Proofs, and Pythagorean Triples",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-a-square-and-a-cube-squares-cubes-and-roots-properties-of-square-numbers-and-square-roots"
+                  ],
+                  "learning_objectives": [
+                    "Understand Baudhayana's Sulbasutra formulation and Pythagoras theorem."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-the-baudhayana-pythagoras-theorem-right-angled-triangles-theorem-applications-of-baudhayana-pythagoras-theorem",
+                  "name": "Applications of Baudhayana-Pythagoras Theorem",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-the-baudhayana-pythagoras-theorem-right-angled-triangles-theorem-statement-geometric-proofs-and-pythagorean-tr"
+                  ],
+                  "learning_objectives": [
+                    "Compute unknown sides and distances in right-angled triangle problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-proportional-reasoning-2",
+          "name": "Proportional Reasoning-2",
+          "chapter_number": "Part II - Chapter 3",
+          "component_type": "theory",
+          "discipline": "Arithmetic & Data",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-proportional-reasoning-2-pie-charts-and-inverse-proportion",
+              "name": "Pie Charts and Inverse Proportion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-proportional-reasoning-2-pie-charts-and-inverse-proportion-constructing-and-interpreting-pie-charts",
+                  "name": "Constructing and Interpreting Pie Charts",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-proportional-reasoning-1-direct-proportion-and-ratios-ratios-unit-rates-and-direct-variation",
+                    "cbse-class08-mathematics-fractions-in-disguise-percentages-and-financial-applications-conversions-between-fractions-decimals-and-percen"
+                  ],
+                  "learning_objectives": [
+                    "Represent proportional data using sector angles in pie charts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-proportional-reasoning-2-pie-charts-and-inverse-proportion-inverse-proportion",
+                  "name": "Inverse Proportion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-proportional-reasoning-1-direct-proportion-and-ratios-ratios-unit-rates-and-direct-variation"
+                  ],
+                  "learning_objectives": [
+                    "Model and solve inverse variation problems (xy = k)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-exploring-some-geometric-themes",
+          "name": "Exploring Some Geometric Themes",
+          "chapter_number": "Part II - Chapter 4",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-exploring-some-geometric-themes-3d-geometry-and-fractals",
+              "name": "3D Geometry and Fractals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-exploring-some-geometric-themes-3d-geometry-and-fractals-visualising-3d-solids-nets-and-euler-s-formula",
+                  "name": "Visualising 3D Solids, Nets, and Euler's Formula",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Relate faces, edges, and vertices of polyhedra."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-exploring-some-geometric-themes-3d-geometry-and-fractals-introduction-to-self-similarity-and-fractals",
+                  "name": "Introduction to Self-Similarity and Fractals",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore iterative geometric patterns and fractal structures."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-tales-by-dots-and-lines",
+          "name": "Tales by Dots and Lines",
+          "chapter_number": "Part II - Chapter 5",
+          "component_type": "theory",
+          "discipline": "Statistics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-tales-by-dots-and-lines-arithmetic-mean-and-line-graphs",
+              "name": "Arithmetic Mean and Line Graphs",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-tales-by-dots-and-lines-arithmetic-mean-and-line-graphs-weighted-arithmetic-mean-and-data-interpretation",
+                  "name": "Weighted/Arithmetic Mean and Data Interpretation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret arithmetic mean as balance point and summary measure."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-tales-by-dots-and-lines-arithmetic-mean-and-line-graphs-line-graphs-for-time-series-and-continuous-data",
+                  "name": "Line Graphs for Time-Series and Continuous Data",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Plot and interpret line graphs."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-algebra-play",
+          "name": "Algebra Play",
+          "chapter_number": "Part II - Chapter 6",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-algebra-play-algebraic-modelling-and-factorisation",
+              "name": "Algebraic Modelling and Factorisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-algebra-play-algebraic-modelling-and-factorisation-modelling-situations-with-algebraic-expressions-and-equatio",
+                  "name": "Modelling Situations with Algebraic Expressions and Equations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-we-distribute-yet-things-multiply-algebraic-multiplication-and-identities-distributive-property-and-multiplica"
+                  ],
+                  "learning_objectives": [
+                    "Formulate and solve algebraic models of puzzles and real scenarios."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class08-mathematics-area",
+          "name": "Area",
+          "chapter_number": "Part II - Chapter 7",
+          "component_type": "theory",
+          "discipline": "Mensuration",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+              "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+              "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class08-mathematics-area-areas-of-triangles-and-quadrilaterals",
+              "name": "Areas of Triangles and Quadrilaterals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                  "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                  "page": 15,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class08-mathematics-area-areas-of-triangles-and-quadrilaterals-area-of-parallelograms-and-triangles",
+                  "name": "Area of Parallelograms and Triangles",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-quadrilaterals-properties-of-4-sided-polygons-angle-sum-and-classification-of-quadrilaterals"
+                  ],
+                  "learning_objectives": [
+                    "Derive and compute areas of parallelograms and triangles."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class08-mathematics-area-areas-of-triangles-and-quadrilaterals-area-of-trapeziums-rhombuses-and-general-polygons",
+                  "name": "Area of Trapeziums, Rhombuses, and General Polygons",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class08-mathematics-area-areas-of-triangles-and-quadrilaterals-area-of-parallelograms-and-triangles"
+                  ],
+                  "learning_objectives": [
+                    "Decompose polygons to find areas of trapeziums and quadrilaterals."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class08-maths-ganita-prakash-p2-2026-27",
+                      "document_title": "Ganita Prakash Part II — Textbook of Mathematics for Grade 8 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf",
+                      "page": 5,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1052 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class09-english-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2026",
+    "examination": "Secondary Stage Phase I Annual Examination (Class IX)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Section A: Reading Skills",
+          "component_type": "reading",
+          "marks": 20
+        },
+        {
+          "name": "Section B: Grammar (10) & Writing Skills (20)",
+          "component_type": "writing",
+          "marks": 30
+        },
+        {
+          "name": "Section C: Language through Literature",
+          "component_type": "literature",
+          "marks": 30
+        },
+        {
+          "name": "Internal Assessment (Periodic Tests 5, Multiple Assessment 5, Portfolio 5, Subject Enrichment ALS/IKS 5)",
+          "component_type": "internal_assessment",
+          "marks": 20
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class09-english-2026-27",
+        "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-09-english-ll-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "ncert-class09-english-kaveri-2026-27",
+        "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+        "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class09-english-kaveri-prelims.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Class IX 2026-27 English follows the NCF-SE 2023 R1/R2 common framework and prescribes NCERT 'Kaveri' textbook. Section-wise marks (20+30+30=80) apply to the written exam; Internal Assessment (20 marks) is separate.",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Kaveri: Textbook of English for Grade 9 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class09-english",
+      "name": "English Language (Kaveri — R1 & R2)",
+      "canonical_subject": "English",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class09-english-2026-27",
+          "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        },
+        {
+          "document_id": "ncert-class09-english-kaveri-2026-27",
+          "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+          "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+          "page": null,
+          "section": "Supporting Prescribed Document",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class09-english-reading-skills",
+          "name": "Reading Skills",
+          "chapter_number": "Section A",
+          "component_type": "reading",
+          "discipline": "Reading",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Reading Skills",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-english-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+              "page": 12,
+              "section": "Reading Skills",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-english-reading-skills-unseen-passages-comprehension",
+              "name": "Unseen Passages Comprehension",
+              "component_type": "reading",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Reading Skills",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-reading-skills-unseen-passages-comprehension-descriptive-discursive-literary-unseen-passage-400-450-words",
+                  "name": "Descriptive / Discursive / Literary Unseen Passage (400-450 words)",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify main ideas, infer meanings, evaluate author's tone and vocabulary."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Reading Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-reading-skills-unseen-passages-comprehension-case-based-factual-passage-with-visual-statistical-inputs-200-250-wor",
+                  "name": "Case-Based Factual Passage with Visual/Statistical Inputs (200-250 words)",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret charts/tables, distinguish facts vs opinions, and draw conclusions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Reading Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-english-writing-skills-and-grammar",
+          "name": "Writing Skills and Grammar",
+          "chapter_number": "Section B",
+          "component_type": "mixed",
+          "discipline": "Writing & Grammar",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 80,
+              "weightage_percent": 37.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Writing Skills and Grammar",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-english-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+              "page": 13,
+              "section": "Writing Skills and Grammar",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures",
+              "name": "Grammar and Structures",
+              "component_type": "grammar",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Writing Skills and Grammar",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-sequence-of-tenses",
+                  "name": "Sequence of Tenses",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Use sequence of tenses accurately across contexts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-modal-auxiliaries",
+                  "name": "Modal Auxiliaries",
+                  "component_type": "grammar",
+                  "prerequisites": [
+                    "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-sequence-of-tenses"
+                  ],
+                  "learning_objectives": [
+                    "Express ability, obligation, permission, possibility, and advice."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-reported-speech-statements-questions-commands-requests",
+                  "name": "Reported Speech (Statements, Questions, Commands, Requests)",
+                  "component_type": "grammar",
+                  "prerequisites": [
+                    "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-sequence-of-tenses"
+                  ],
+                  "learning_objectives": [
+                    "Transform direct speech into reported speech in extended texts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-conditional-clauses-type-1",
+                  "name": "Conditional Clauses (Type 1)",
+                  "component_type": "grammar",
+                  "prerequisites": [
+                    "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-sequence-of-tenses"
+                  ],
+                  "learning_objectives": [
+                    "Construct Type 1 conditional sentences for real possibilities."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-subject-verb-concord-and-determiners",
+                  "name": "Subject-Verb Concord and Determiners",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply subject-verb agreement and determiners precisely."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-clauses-noun-clause-and-relative-clause",
+                  "name": "Clauses (Noun Clause and Relative Clause)",
+                  "component_type": "grammar",
+                  "prerequisites": [
+                    "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-sequence-of-tenses"
+                  ],
+                  "learning_objectives": [
+                    "Combine and construct complex sentences using noun and relative clauses."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-editing-omitting-sentence-rearrangement-and-transformation",
+                  "name": "Editing/Omitting, Sentence Rearrangement, and Transformation",
+                  "component_type": "grammar",
+                  "prerequisites": [
+                    "cbse-class09-english-writing-skills-and-grammar-grammar-and-structures-sequence-of-tenses"
+                  ],
+                  "learning_objectives": [
+                    "Apply grammar rules in editing, gap-filling, and transformation tasks."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-writing-skills-and-grammar-writing-skills",
+              "name": "Writing Skills",
+              "component_type": "writing",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Writing Skills and Grammar",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-writing-skills-short-writing-notice-informal-invitation-and-poster-up-to-50-words",
+                  "name": "Short Writing: Notice, Informal Invitation, and Poster (up to 50 words)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Draft concise notices, invitations, and posters for real-life situations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-writing-skills-formal-correspondence-letter-to-the-editor-and-formal-email-120-150-word",
+                  "name": "Formal Correspondence: Letter to the Editor and Formal Email (120-150 words)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Present structured viewpoints and suggestions in formal correspondence."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-writing-skills-factual-description-speech-and-magazine-article-120-150-words",
+                  "name": "Factual Description, Speech, and Magazine Article (120-150 words)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compose factual descriptions, speeches, and articles from verbal/visual cues."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-writing-skills-and-grammar-writing-skills-descriptive-and-narrative-essay-150-250-words",
+                  "name": "Descriptive and Narrative Essay (150-250 words)",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write well-structured descriptive and narrative essays with coherence."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Writing Skills and Grammar",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-english-language-through-literature-kaveri",
+          "name": "Language through Literature (Kaveri)",
+          "chapter_number": "Section C",
+          "component_type": "literature",
+          "discipline": "Literature",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 80,
+              "weightage_percent": 37.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-english-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+              "page": 12,
+              "section": "Language through Literature (Kaveri)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-1-how-i-taught-my-grandmother-to-read-bharat-our-land",
+              "name": "Unit 1: How I Taught My Grandmother to Read / Bharat Our Land",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-1-how-i-taught-my-grandmother-to-read-bharat-our-land-prose-drama-article",
+                  "name": "Prose/Drama/Article: How I Taught My Grandmother to Read",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-1-how-i-taught-my-grandmother-to-read-bharat-our-land-poetry-bharat-our-la",
+                  "name": "Poetry: Bharat Our Land",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-2-the-pot-maker-gifts-of-grace",
+              "name": "Unit 2: The Pot Maker / Gifts of Grace",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-2-the-pot-maker-gifts-of-grace-prose-drama-article-the-pot-maker",
+                  "name": "Prose/Drama/Article: The Pot Maker",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-2-the-pot-maker-gifts-of-grace-poetry-gifts-of-grace-honouring-our-vocatio",
+                  "name": "Poetry: Gifts of Grace: Honouring Our Vocations",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-3-winds-of-change-canvas-of-soil",
+              "name": "Unit 3: Winds of Change / Canvas of Soil",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-3-winds-of-change-canvas-of-soil-prose-drama-article-winds-of-change",
+                  "name": "Prose/Drama/Article: Winds of Change",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-3-winds-of-change-canvas-of-soil-poetry-canvas-of-soil",
+                  "name": "Poetry: Canvas of Soil",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-4-vitamin-m-i-cannot-remember-my-mother",
+              "name": "Unit 4: Vitamin-M / I Cannot Remember My Mother",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-4-vitamin-m-i-cannot-remember-my-mother-prose-drama-article-vitamin-m",
+                  "name": "Prose/Drama/Article: Vitamin-M",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-4-vitamin-m-i-cannot-remember-my-mother-poetry-i-cannot-remember-my-mother",
+                  "name": "Poetry: I Cannot Remember My Mother",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-5-the-world-of-limitless-possibilities-nine-gold-medals",
+              "name": "Unit 5: The World of Limitless Possibilities / Nine Gold Medals",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-5-the-world-of-limitless-possibilities-nine-gold-medals-prose-drama-articl",
+                  "name": "Prose/Drama/Article: The World of Limitless Possibilities",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-5-the-world-of-limitless-possibilities-nine-gold-medals-poetry-nine-gold-m",
+                  "name": "Poetry: Nine Gold Medals",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-6-twin-melodies-a-friend-found-in-music",
+              "name": "Unit 6: Twin Melodies / A Friend Found in Music",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-6-twin-melodies-a-friend-found-in-music-prose-drama-article-twin-melodies",
+                  "name": "Prose/Drama/Article: Twin Melodies",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-6-twin-melodies-a-friend-found-in-music-poetry-a-friend-found-in-music",
+                  "name": "Poetry: A Friend Found in Music",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-7-carrier-of-words-words",
+              "name": "Unit 7: Carrier of Words / Words",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-7-carrier-of-words-words-prose-drama-article-carrier-of-words",
+                  "name": "Prose/Drama/Article: Carrier of Words",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-7-carrier-of-words-words-poetry-words",
+                  "name": "Poetry: Words",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class09-english-language-through-literature-kaveri-unit-8-follow-that-dream-believe-in-yourself",
+              "name": "Unit 8: Follow That Dream / Believe in Yourself",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class09-english-kaveri-2026-27",
+                  "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                  "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                  "page": 17,
+                  "section": "Language through Literature (Kaveri)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-8-follow-that-dream-believe-in-yourself-prose-drama-article-follow-that-dr",
+                  "name": "Prose/Drama/Article: Follow That Dream",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and critically analyse theme, character, and context."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-language-through-literature-kaveri-unit-8-follow-that-dream-believe-in-yourself-poetry-believe-in-yourself",
+                  "name": "Poetry: Believe in Yourself",
+                  "component_type": "literature",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret poetic imagery, literary devices, tone, and central idea."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class09-english-kaveri-2026-27",
+                      "document_title": "Kaveri — Textbook of English for Grade 9 (NCERT)",
+                      "url": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+                      "page": 17,
+                      "section": "Language through Literature (Kaveri)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-english-internal-assessment-oral-skills-listening-speaking",
+          "name": "Internal Assessment & Oral Skills (Listening & Speaking)",
+          "chapter_number": "Section D",
+          "component_type": "internal_assessment",
+          "discipline": "Internal Assessment",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class09-english-2026-27",
+              "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+              "page": 14,
+              "section": "Internal Assessment & Oral Skills (Listening & Speaking)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-english-internal-assessment-oral-skills-listening-speaking-als-portfolio-and-subject-enrichment",
+              "name": "ALS, Portfolio, and Subject Enrichment",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-english-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                  "page": 14,
+                  "section": "Internal Assessment & Oral Skills (Listening & Speaking)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-english-internal-assessment-oral-skills-listening-speaking-als-portfolio-and-subject-enrichment-assessment-of-listening-an",
+                  "name": "Assessment of Listening and Speaking Skills (ALS / Art / IKS / Tech Integrated)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Demonstrate oral fluency, active listening, debate, and presentation skills."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 14,
+                      "section": "Internal Assessment & Oral Skills (Listening & Speaking)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class09-english-internal-assessment-oral-skills-listening-speaking-als-portfolio-and-subject-enrichment-periodic-pen-and-paper-tes",
+                  "name": "Periodic Pen-and-Paper Tests, Multiple Assessment, and Portfolio",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Maintain reflective writing samples, quizzes, and classwork portfolios."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-english-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — English Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf",
+                      "page": 14,
+                      "section": "Internal Assessment & Oral Skills (Listening & Speaking)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

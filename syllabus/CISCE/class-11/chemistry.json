@@ -1,0 +1,897 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class11-chemistry-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2028 (Class XI Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "862",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 15,
+    "internal_assessment_marks": 15,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I: Theory (3 hours)",
+          "component_type": "theory",
+          "marks": 70,
+          "notes": "Physical + Inorganic + Organic branch weightages sum to 70."
+        },
+        {
+          "name": "Paper II: Practical Examination (3 hours)",
+          "component_type": "practical",
+          "marks": 15,
+          "notes": "Volumetric + Rate/Organic/pH + Salt Analysis."
+        },
+        {
+          "name": "Project Work",
+          "component_type": "internal_assessment",
+          "marks": 10,
+          "notes": "Evaluated by Teacher and Visiting Examiner (in Class XII)."
+        },
+        {
+          "name": "Practical File",
+          "component_type": "internal_assessment",
+          "marks": 5,
+          "notes": "Maintained through the academic year."
+        }
+      ],
+      "passing_criteria": "ISC elective Chemistry (862); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2028-chemistry",
+        "document_title": "ISC 2028 Chemistry (862) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2028-chemistry.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class11-chemistry",
+      "name": "Chemistry (862)",
+      "canonical_subject": "Chemistry",
+      "subject_code": "862",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 15,
+      "internal_assessment_marks": 15,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2028-chemistry",
+          "document_title": "ISC 2028 Chemistry (862) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+          "page": 4,
+          "section": "Chemistry (862)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class11-chemistry-some-basic-concepts-of-chemistry",
+          "name": "Some Basic Concepts of Chemistry",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 5,
+              "section": "Some Basic Concepts of Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents",
+              "name": "Mole Concept, Stoichiometry & Volumetric Equivalents",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 5,
+                  "section": "Some Basic Concepts of Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents-significant-figures-laws-of",
+                  "name": "Significant Figures, Laws of Chemical Combination, Mole Concept, Empirical Formula & Limiting Reagent",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve mass/volume stoichiometry and normality/molarity equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 5,
+                      "section": "Some Basic Concepts of Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-structure-of-atom",
+          "name": "Structure of Atom",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 5,
+              "section": "Structure of Atom",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model",
+              "name": "Atomic Models & Quantum Mechanical Model",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 6,
+                  "section": "Structure of Atom",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model-rutherford-bohr-model-hydrogen-spectra-de-broglie-heis",
+                  "name": "Rutherford, Bohr Model (Hydrogen Spectra), de Broglie, Heisenberg & Schrodinger Orbitals",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents-significant-figures-laws-of"
+                  ],
+                  "learning_objectives": [
+                    "Apply Aufbau, Pauli, Hund's rule and (n+l) rule"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 6,
+                      "section": "Structure of Atom",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-classification-of-elements-and-periodicity-in-properties",
+          "name": "Classification of Elements and Periodicity in Properties",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 6,
+              "section": "Classification of Elements and Periodicity in Properties",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-classification-of-elements-and-periodicity-in-properties-periodic-law-trends-s-p-d-f-blocks",
+              "name": "Periodic Law & Trends (s, p, d, f Blocks)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 6,
+                  "section": "Classification of Elements and Periodicity in Properties",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-classification-of-elements-and-periodicity-in-properties-periodic-law-trends-s-p-d-f-blocks-mendeleev-vs-modern",
+                  "name": "Mendeleev vs Modern Law, IUPAC Z>100, Atomic/Ionic Radii, IE, EGE, EN & Diagonal Relationship",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model-rutherford-bohr-model-hydrogen-spectra-de-broglie-heis"
+                  ],
+                  "learning_objectives": [
+                    "Explain periodicity via screening and nuclear charge"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 6,
+                      "section": "Classification of Elements and Periodicity in Properties",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-chemical-bonding-and-molecular-structure",
+          "name": "Chemical Bonding and Molecular Structure",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 7,
+              "section": "Chemical Bonding and Molecular Structure",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-chemical-bonding-and-molecular-structure-ionic-covalent-vsepr-hybridisation-mot",
+              "name": "Ionic, Covalent, VSEPR, Hybridisation & MOT",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 7,
+                  "section": "Chemical Bonding and Molecular Structure",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-chemical-bonding-and-molecular-structure-ionic-covalent-vsepr-hybridisation-mot-born-haber-cycle-fajan-s-rules",
+                  "name": "Born-Haber Cycle, Fajan's Rules, VSEPR, Hybridisation (sp, sp2, sp3, d-orbitals), Resonance & H-Bonding",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-classification-of-elements-and-periodicity-in-properties-periodic-law-trends-s-p-d-f-blocks-mendeleev-vs-modern"
+                  ],
+                  "learning_objectives": [
+                    "Draw Lewis structures and formal charges"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 7,
+                      "section": "Chemical Bonding and Molecular Structure",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-chemistry-chemical-bonding-and-molecular-structure-ionic-covalent-vsepr-hybridisation-mot-molecular-orbital-theory-h2-to",
+                  "name": "Molecular Orbital Theory (H2 to Ne2): Bond Order & Paramagnetism of O2",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model-rutherford-bohr-model-hydrogen-spectra-de-broglie-heis"
+                  ],
+                  "learning_objectives": [
+                    "Compare relative stabilities of O2/N2 ions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 7,
+                      "section": "Chemical Bonding and Molecular Structure",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-chemical-thermodynamics",
+          "name": "Chemical Thermodynamics",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 8,
+              "section": "Chemical Thermodynamics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-chemical-thermodynamics-first-second-third-laws-enthalpy-gibbs-free-energy",
+              "name": "First, Second & Third Laws, Enthalpy & Gibbs Free Energy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 8,
+                  "section": "Chemical Thermodynamics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-chemical-thermodynamics-first-second-third-laws-enthalpy-gibbs-free-energy-first-law-enthalpies-formation-combu",
+                  "name": "First Law, Enthalpies (Formation, Combustion, Bond, Hess's Law) & Cp-Cv=R",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents-significant-figures-laws-of"
+                  ],
+                  "learning_objectives": [
+                    "Calculate reversible vs irreversible work and Hess cycles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 8,
+                      "section": "Chemical Thermodynamics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-chemistry-chemical-thermodynamics-first-second-third-laws-enthalpy-gibbs-free-energy-second-law-entropy-gibbs-free-energy",
+                  "name": "Second Law, Entropy, Gibbs Free Energy (dG) & Third Law",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents-significant-figures-laws-of"
+                  ],
+                  "learning_objectives": [
+                    "Predict reaction spontaneity from dG and equilibrium constant"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 8,
+                      "section": "Chemical Thermodynamics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-equilibrium",
+          "name": "Equilibrium",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Physical Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 9,
+              "section": "Equilibrium",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-equilibrium-chemical-equilibrium-le-chatelier-s-principle",
+              "name": "Chemical Equilibrium & Le Chatelier's Principle",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 9,
+                  "section": "Equilibrium",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-equilibrium-chemical-equilibrium-le-chatelier-s-principle-law-of-mass-action-kp-kc-rt-dn-le-chatelier-applicati",
+                  "name": "Law of Mass Action, Kp = Kc(RT)^dn & Le Chatelier Applications (Haber, Contact)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents-significant-figures-laws-of"
+                  ],
+                  "learning_objectives": [
+                    "Analyze T, P, catalyst, inert gas shifts"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 9,
+                      "section": "Equilibrium",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-chemistry-equilibrium-ionic-equilibrium-ph-buffers-solubility-product",
+              "name": "Ionic Equilibrium (pH, Buffers & Solubility Product)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 10,
+                  "section": "Equilibrium",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-equilibrium-ionic-equilibrium-ph-buffers-solubility-product-ostwald-s-dilution-law-arrhenius-bronsted-lewis-aci",
+                  "name": "Ostwald's Dilution Law, Arrhenius/Bronsted/Lewis Acids-Bases, pH, Buffers (Henderson) & Ksp",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-some-basic-concepts-of-chemistry-mole-concept-stoichiometry-volumetric-equivalents-significant-figures-laws-of"
+                  ],
+                  "learning_objectives": [
+                    "Solve pH, common ion effect, salt hydrolysis & Group II-IV qualitative Ksp problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 10,
+                      "section": "Equilibrium",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-redox-reactions",
+          "name": "Redox Reactions",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Inorganic Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 70,
+              "weightage_percent": 8.57,
+              "status": "officially_verified",
+              "notes": "Listed under Inorganic Chemistry (6 marks) in ISC 2028.",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 10,
+                  "section": "Redox Reactions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 10,
+              "section": "Redox Reactions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-redox-reactions-oxidation-number-balancing-redox-equations",
+              "name": "Oxidation Number & Balancing Redox Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 10,
+                  "section": "Redox Reactions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-redox-reactions-oxidation-number-balancing-redox-equations-oxidation-states-electron-transfer-balancing-via-oxi",
+                  "name": "Oxidation States, Electron Transfer & Balancing via Oxidation Number / Ion-Electron Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-classification-of-elements-and-periodicity-in-properties-periodic-law-trends-s-p-d-f-blocks-mendeleev-vs-modern"
+                  ],
+                  "learning_objectives": [
+                    "Balance redox equations in acidic and basic media"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 10,
+                      "section": "Redox Reactions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques",
+          "name": "Organic Chemistry - Some Basic Principles and Techniques",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 10,
+              "section": "Organic Chemistry - Some Basic Principles and Techniques",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms",
+              "name": "IUPAC, Isomerism, Lassaigne's Test & Reaction Mechanisms",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 11,
+                  "section": "Organic Chemistry - Some Basic Principles and Techniques",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-classification-i",
+                  "name": "Classification, IUPAC Nomenclature, Structural/Geometrical/Optical Isomerism",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-structure-of-atom-atomic-models-quantum-mechanical-model-rutherford-bohr-model-hydrogen-spectra-de-broglie-heis"
+                  ],
+                  "learning_objectives": [
+                    "Identify chiral centres, racemic mixtures, meso forms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Organic Chemistry - Some Basic Principles and Techniques",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-qualitative-lass",
+                  "name": "Qualitative (Lassaigne) & Quantitative (Liebig, Kjeldahl, Carius) Analysis",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-classification-i"
+                  ],
+                  "learning_objectives": [
+                    "Compute empirical elemental percentages"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Organic Chemistry - Some Basic Principles and Techniques",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-electronic-effec",
+                  "name": "Electronic Effects (Inductive, Electromeric, Resonance, Hyperconjugation) & SN1/SN2/E1/E2 Mechanisms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-classification-i"
+                  ],
+                  "learning_objectives": [
+                    "Compare stability of free radicals, carbocations, carbanions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Organic Chemistry - Some Basic Principles and Techniques",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-hydrocarbons",
+          "name": "Hydrocarbons",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": "Organic Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 11,
+              "section": "Hydrocarbons",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-hydrocarbons-alkanes-alkenes-alkynes-aromatic-hydrocarbons",
+              "name": "Alkanes, Alkenes, Alkynes & Aromatic Hydrocarbons",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 11,
+                  "section": "Hydrocarbons",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-hydrocarbons-alkanes-alkenes-alkynes-aromatic-hydrocarbons-alkanes-conformations-wurtz-free-radical-halogenatio",
+                  "name": "Alkanes (Conformations, Wurtz, Free-Radical Halogenation), Alkenes (Markownikoff/Saytzeff/Ozonolysis) & Alkynes",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-classification-i"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish alkanes, alkenes, alkynes chemically"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Hydrocarbons",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-chemistry-hydrocarbons-alkanes-alkenes-alkynes-aromatic-hydrocarbons-benzene-resonance-aromaticity-electrophilic-substitu",
+                  "name": "Benzene: Resonance, Aromaticity & Electrophilic Substitution (Halogenation, Nitration, Sulphonation, Friedel-Crafts)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-chemistry-organic-chemistry-some-basic-principles-and-techniques-iupac-isomerism-lassaigne-s-test-reaction-mechanisms-classification-i"
+                  ],
+                  "learning_objectives": [
+                    "Predict o-/p-/m- directive influence"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Hydrocarbons",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-chemistry-paper-ii-practical-work-project-work-practical-file",
+          "name": "Paper II: Practical Work, Project Work & Practical File",
+          "chapter_number": "II",
+          "component_type": "mixed",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 100,
+              "weightage_percent": 30.0,
+              "status": "officially_verified",
+              "notes": "Paper II Practical (15m) + Project Work (10m) + Practical File (5m) = 30 marks.",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 13,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-chemistry",
+              "document_title": "ISC 2028 Chemistry (862) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+              "page": 13,
+              "section": "Paper II: Practical Work, Project Work & Practical File",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-chemistry-paper-ii-practical-work-project-work-practical-file-titrations-qualitative-analysis-preparations-chromatography",
+              "name": "Titrations, Qualitative Analysis, Preparations & Chromatography",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 13,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-paper-ii-practical-work-project-work-practical-file-titrations-qualitative-analysis-preparations-chromatography-acid-base-titrat",
+                  "name": "Acid-Base Titration, Single Salt Qualitative Analysis (12 Anions, 13 Cations), Potash Alum/Mohr Salt Prep & Paper Chromatography",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "15 marks Practical exam (3 hours)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 13,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-chemistry-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m",
+              "name": "Project Work (10m) & Practical File (5m)",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-chemistry",
+                  "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                  "page": 14,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-chemistry-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m-chemistry-investigative",
+                  "name": "Chemistry Investigative Project & Practical File Record",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks Project + 5 marks File = 15 marks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-chemistry",
+                      "document_title": "ISC 2028 Chemistry (862) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/19.-Chemistry.pdf",
+                      "page": 14,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1311 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class09-social-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2026",
+    "examination": "Secondary Stage Phase I Annual Examination (Class IX)",
+    "language": "English",
+    "subject_code": "087",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Annual Written Theory Examination",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "Theme-wise mark split pending CBSE course structure circular (p.14)."
+        },
+        {
+          "name": "Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Multiple Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Subject Enrichment Activity (Interdisciplinary Project)",
+          "component_type": "project",
+          "marks": 5
+        },
+        {
+          "name": "Portfolio",
+          "component_type": "internal_assessment",
+          "marks": 5
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class09-social-science-2026-27",
+        "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-09-social-science-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "Class IX 2026-27 Social Science follows the NCF-SE 2023 Part 1 & Part 2 thematic syllabus; instructional hours are converted to curriculum_emphasis.periods while theme-wise exam marks are null per PDF p.14 ('Course Structure will be provided shortly').",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Social Science - Part 1 (NCERT)",
+        "Social Science - Part 2 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class09-social-science",
+      "name": "Social Science",
+      "canonical_subject": "Social Science",
+      "subject_code": "087",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class09-social-science-2026-27",
+          "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class09-social-science-theme-1-understanding-social-science",
+          "name": "Theme 1: Understanding Social Science",
+          "chapter_number": "Part 1 - Theme 1",
+          "component_type": "theory",
+          "discipline": "General",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 4,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Theme 1: Understanding Social Science",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 8,
+              "section": "Theme 1: Understanding Social Science",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-1-understanding-social-science-understanding-social-science",
+              "name": "Understanding Social Science",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Theme 1: Understanding Social Science",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-1-understanding-social-science-understanding-social-science-meaning-scope-and-relevance-of-social-sci",
+                  "name": "Meaning, scope, and relevance of Social Science from an Indian perspective",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 1: Understanding Social Science."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 8,
+                      "section": "Theme 1: Understanding Social Science",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-2-shaping-of-the-earth-s-surface",
+          "name": "Theme 2: Shaping of the Earth's Surface",
+          "chapter_number": "Part 1 - Theme 2",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 8,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Theme 2: Shaping of the Earth's Surface",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 8,
+              "section": "Theme 2: Shaping of the Earth's Surface",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-2-shaping-of-the-earth-s-surface-shaping-of-the-earth-s-surface",
+              "name": "Shaping of the Earth's Surface",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Theme 2: Shaping of the Earth's Surface",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-2-shaping-of-the-earth-s-surface-shaping-of-the-earth-s-surface-plate-tectonics-earth-s-interior-weat",
+                  "name": "Plate tectonics, Earth's interior, weathering, erosion, agents of gradation, and landforms/disasters (earthquakes, landslides, GLOF)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 2: Shaping of the Earth's Surface."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 8,
+                      "section": "Theme 2: Shaping of the Earth's Surface",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-3-atmosphere-and-climate",
+          "name": "Theme 3: Atmosphere and Climate",
+          "chapter_number": "Part 1 - Theme 3",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 7,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Theme 3: Atmosphere and Climate",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 8,
+              "section": "Theme 3: Atmosphere and Climate",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-3-atmosphere-and-climate-atmosphere-and-climate",
+              "name": "Atmosphere and Climate",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 8,
+                  "section": "Theme 3: Atmosphere and Climate",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-3-atmosphere-and-climate-atmosphere-and-climate-atmospheric-layers-weather-climate-elements-indian-mo",
+                  "name": "Atmospheric layers, weather/climate elements, Indian monsoons, climate change, floods, carbon footprint",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 3: Atmosphere and Climate."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 8,
+                      "section": "Theme 3: Atmosphere and Climate",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-4-early-humans-and-beginning-of-civilisation",
+          "name": "Theme 4: Early Humans and Beginning of Civilisation",
+          "chapter_number": "Part 1 - Theme 4",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 9,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 9,
+                  "section": "Theme 4: Early Humans and Beginning of Civilisation",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 9,
+              "section": "Theme 4: Early Humans and Beginning of Civilisation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-4-early-humans-and-beginning-of-civilisation-early-humans-and-beginning-of-civilisation",
+              "name": "Early Humans and Beginning of Civilisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 9,
+                  "section": "Theme 4: Early Humans and Beginning of Civilisation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-4-early-humans-and-beginning-of-civilisation-early-humans-and-beginning-of-civilisation-palaeolithic-mes",
+                  "name": "Palaeolithic, Mesolithic, Neolithic revolutions, Harappan, Mesopotamian, Egyptian, and Chinese civilisations",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 4: Early Humans and Beginning of Civilisation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 9,
+                      "section": "Theme 4: Early Humans and Beginning of Civilisation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-5-state-and-society-upto-1000-ce",
+          "name": "Theme 5: State and Society (upto 1000 CE)",
+          "chapter_number": "Part 1 - Theme 5",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 9,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 9,
+                  "section": "Theme 5: State and Society (upto 1000 CE)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 9,
+              "section": "Theme 5: State and Society (upto 1000 CE)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-5-state-and-society-upto-1000-ce-state-and-society-upto-1000-ce",
+              "name": "State and Society (upto 1000 CE)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 9,
+                  "section": "Theme 5: State and Society (upto 1000 CE)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-5-state-and-society-upto-1000-ce-state-and-society-upto-1000-ce-vedic-age-polity-society-early-empire",
+                  "name": "Vedic Age polity/society, early empire administration, educational heritage, guilds, and trade routes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 5: State and Society (upto 1000 CE)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 9,
+                      "section": "Theme 5: State and Society (upto 1000 CE)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-6-democracy",
+          "name": "Theme 6: Democracy",
+          "chapter_number": "Part 1 - Theme 6",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 9,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Theme 6: Democracy",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 10,
+              "section": "Theme 6: Democracy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-6-democracy-democracy",
+              "name": "Democracy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Theme 6: Democracy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-6-democracy-democracy-meaning-types-of-democracy-roots-in-india-challenges-parliamentary-vs-president",
+                  "name": "Meaning/types of democracy, roots in India, challenges, parliamentary vs presidential systems",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 6: Democracy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 10,
+                      "section": "Theme 6: Democracy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-7-elections",
+          "name": "Theme 7: Elections",
+          "chapter_number": "Part 1 - Theme 7",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 9,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Theme 7: Elections",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 10,
+              "section": "Theme 7: Elections",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-7-elections-elections",
+              "name": "Elections",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Theme 7: Elections",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-7-elections-elections-electoral-systems-delimitation-commission-election-commission-of-india-represen",
+                  "name": "Electoral systems, Delimitation Commission, Election Commission of India, Representation of People Acts, Party System, Anti-Defection Law",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 7: Elections."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 10,
+                      "section": "Theme 7: Elections",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-8-building-blocks-in-economics",
+          "name": "Theme 8: Building Blocks in Economics",
+          "chapter_number": "Part 1 - Theme 8",
+          "component_type": "theory",
+          "discipline": "Economics",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 7,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Theme 8: Building Blocks in Economics",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 10,
+              "section": "Theme 8: Building Blocks in Economics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-8-building-blocks-in-economics-building-blocks-in-economics",
+              "name": "Building Blocks in Economics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 10,
+                  "section": "Theme 8: Building Blocks in Economics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-8-building-blocks-in-economics-building-blocks-in-economics-scarcity-opportunity-cost-three-central-e",
+                  "name": "Scarcity, opportunity cost, three central economic problems, market vs centrally planned vs mixed systems, welfare economy",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 8: Building Blocks in Economics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 10,
+                      "section": "Theme 8: Building Blocks in Economics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-9-the-price-puzzle-what-drives-the-market",
+          "name": "Theme 9: The Price Puzzle: What Drives the Market",
+          "chapter_number": "Part 1 - Theme 9",
+          "component_type": "theory",
+          "discipline": "Economics",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 8,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 11,
+                  "section": "Theme 9: The Price Puzzle: What Drives the Market",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 11,
+              "section": "Theme 9: The Price Puzzle: What Drives the Market",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-9-the-price-puzzle-what-drives-the-market-the-price-puzzle-what-drives-the-market",
+              "name": "The Price Puzzle: What Drives the Market",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 11,
+                  "section": "Theme 9: The Price Puzzle: What Drives the Market",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-9-the-price-puzzle-what-drives-the-market-the-price-puzzle-what-drives-the-market-laws-of-demand-and",
+                  "name": "Laws of demand and supply, equilibrium, price ceilings, market failures (externalities, info asymmetry, public goods)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 9: The Price Puzzle: What Drives the Market."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 11,
+                      "section": "Theme 9: The Price Puzzle: What Drives the Market",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-1-oceans-and-life",
+          "name": "Theme 1: Oceans and Life",
+          "chapter_number": "Part 2 - Theme 1",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 7,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 11,
+                  "section": "Theme 1: Oceans and Life",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 11,
+              "section": "Theme 1: Oceans and Life",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-1-oceans-and-life-oceans-and-life",
+              "name": "Oceans and Life",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 11,
+                  "section": "Theme 1: Oceans and Life",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-1-oceans-and-life-oceans-and-life-ocean-relief-waves-tides-currents-marine-resources-cyclones-tsunami",
+                  "name": "Ocean relief, waves/tides/currents, marine resources, cyclones/tsunamis early warning, international maritime rules",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 1: Oceans and Life."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 11,
+                      "section": "Theme 1: Oceans and Life",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-2-life-on-earth",
+          "name": "Theme 2: Life on Earth",
+          "chapter_number": "Part 2 - Theme 2",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 7,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Theme 2: Life on Earth",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 12,
+              "section": "Theme 2: Life on Earth",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-2-life-on-earth-life-on-earth",
+              "name": "Life on Earth",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Theme 2: Life on Earth",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-2-life-on-earth-life-on-earth-world-biomes-biosphere-reserves-in-india-forest-wildlife-conservation-e",
+                  "name": "World biomes, biosphere reserves in India, forest/wildlife conservation, ecotourism, forest fire prevention",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 2: Life on Earth."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Theme 2: Life on Earth",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-3-resistance-and-resilience-1000-ce-1700-ce",
+          "name": "Theme 3: Resistance and Resilience (1000 CE - 1700 CE)",
+          "chapter_number": "Part 2 - Theme 3",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 9,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Theme 3: Resistance and Resilience (1000 CE - 1700 CE)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 12,
+              "section": "Theme 3: Resistance and Resilience (1000 CE - 1700 CE)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-3-resistance-and-resilience-1000-ce-1700-ce-resistance-and-resilience-1000-ce-1700-ce",
+              "name": "Resistance and Resilience (1000 CE - 1700 CE)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Theme 3: Resistance and Resilience (1000 CE - 1700 CE)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-3-resistance-and-resilience-1000-ce-1700-ce-resistance-and-resilience-1000-ce-1700-ce-sovereignty-and",
+                  "name": "Sovereignty and alliances, art and architecture, Bhakti tradition, forts and fortifications, Indian economy",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 3: Resistance and Resilience (1000 CE - 1700 CE)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Theme 3: Resistance and Resilience (1000 CE - 1700 CE)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-4-india-and-the-world-i-1900-bce-1200-ce",
+          "name": "Theme 4: India and the World-I (1900 BCE - 1200 CE)",
+          "chapter_number": "Part 2 - Theme 4",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 8,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Theme 4: India and the World-I (1900 BCE - 1200 CE)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 12,
+              "section": "Theme 4: India and the World-I (1900 BCE - 1200 CE)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-4-india-and-the-world-i-1900-bce-1200-ce-india-and-the-world-i-1900-bce-1200-ce",
+              "name": "India and the World-I (1900 BCE - 1200 CE)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 12,
+                  "section": "Theme 4: India and the World-I (1900 BCE - 1200 CE)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-4-india-and-the-world-i-1900-bce-1200-ce-india-and-the-world-i-1900-bce-1200-ce-trade-with-mesopotami",
+                  "name": "Trade with Mesopotamia, Greece, Rome, China, SE Asia; cultural connections and Indian Knowledge Systems",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 4: India and the World-I (1900 BCE - 1200 CE)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 12,
+                      "section": "Theme 4: India and the World-I (1900 BCE - 1200 CE)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-5-authority",
+          "name": "Theme 5: Authority",
+          "chapter_number": "Part 2 - Theme 5",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 10,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Theme 5: Authority",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 13,
+              "section": "Theme 5: Authority",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-5-authority-authority",
+              "name": "Authority",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Theme 5: Authority",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-5-authority-authority-roots-of-authority-in-kautilya-and-shukraniti-danda-nyaya-bala-constitutional-j",
+                  "name": "Roots of authority in Kautilya and Shukraniti (danda, nyaya, bala), constitutional justice/security, citizen role",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 5: Authority."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Theme 5: Authority",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-6-from-ideas-to-startups",
+          "name": "Theme 6: From Ideas to Startups",
+          "chapter_number": "Part 2 - Theme 6",
+          "component_type": "theory",
+          "discipline": "Economics",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 8,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Theme 6: From Ideas to Startups",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 13,
+              "section": "Theme 6: From Ideas to Startups",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-6-from-ideas-to-startups-from-ideas-to-startups",
+              "name": "From Ideas to Startups",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 13,
+                  "section": "Theme 6: From Ideas to Startups",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-6-from-ideas-to-startups-from-ideas-to-startups-entrepreneurship-creative-destruction-india-s-startup",
+                  "name": "Entrepreneurship, creative destruction, India's startup ecosystem, Make in India, MSMEs, business plans, basic accounting",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 6: From Ideas to Startups."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 13,
+                      "section": "Theme 6: From Ideas to Startups",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-theme-7-smart-ways-to-manage-your-finances",
+          "name": "Theme 7: Smart Ways to Manage Your Finances",
+          "chapter_number": "Part 2 - Theme 7",
+          "component_type": "theory",
+          "discipline": "Economics",
+          "description": null,
+          "importance": {
+            "curriculum_emphasis": {
+              "periods": 6,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 14,
+                  "section": "Theme 7: Smart Ways to Manage Your Finances",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 14,
+              "section": "Theme 7: Smart Ways to Manage Your Finances",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-theme-7-smart-ways-to-manage-your-finances-smart-ways-to-manage-your-finances",
+              "name": "Smart Ways to Manage Your Finances",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 14,
+                  "section": "Theme 7: Smart Ways to Manage Your Finances",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-theme-7-smart-ways-to-manage-your-finances-smart-ways-to-manage-your-finances-personal-financial-management",
+                  "name": "Personal financial management, inflation, simple vs compound interest, budgeting, savings/investments, insurance, income tax",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Master concepts and competencies for Theme 7: Smart Ways to Manage Your Finances."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 14,
+                      "section": "Theme 7: Smart Ways to Manage Your Finances",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class09-social-science-internal-assessment-interdisciplinary-project",
+          "name": "Internal Assessment & Interdisciplinary Project",
+          "chapter_number": "Internal Assessment",
+          "component_type": "internal_assessment",
+          "discipline": "Internal Assessment",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class09-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+              "page": 14,
+              "section": "Internal Assessment & Interdisciplinary Project",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class09-social-science-internal-assessment-interdisciplinary-project-periodic-multiple-subject-enrichment-portfolio",
+              "name": "Periodic, Multiple, Subject Enrichment & Portfolio",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "cbse-class09-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                  "page": 14,
+                  "section": "Internal Assessment & Interdisciplinary Project",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class09-social-science-internal-assessment-interdisciplinary-project-periodic-multiple-subject-enrichment-portfolio-periodic-pen-pap",
+                  "name": "Periodic Pen-Paper Test (5), Multiple Assessment & IDP (5), Subject Enrichment Project (5), Portfolio (5)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Complete field reports, interdisciplinary projects, and portfolios."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class09-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class IX (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+                      "page": 14,
+                      "section": "Internal Assessment & Interdisciplinary Project",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

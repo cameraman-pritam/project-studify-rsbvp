@@ -11,11 +11,10 @@ import {
   BarChart3,
   BookOpen,
   Settings,
-  Flame,
   Menu,
   X,
   User,
-  GraduationCap
+  GraduationCap,
 } from "lucide-react"
 
 export function Navbar() {
@@ -26,11 +25,11 @@ export function Navbar() {
   const navLinks = [
     { to: "/", label: "Overview", icon: Sparkles },
     { to: "/dashboard", label: "Dashboard", icon: GraduationCap },
-    { to: "/timeline", label: "Timeline", icon: Calendar },
-    { to: "/practice", label: "Daily DPP", icon: Layers },
-    { to: "/analytics", label: "Knowledge DAG", icon: BarChart3 },
+    { to: "/timeline", label: "Schedule", icon: Calendar },
+    { to: "/practice", label: "Answer & Eval", icon: Layers },
+    { to: "/analytics", label: "Progress", icon: BarChart3 },
     { to: "/syllabus", label: "Syllabus", icon: BookOpen },
-    { to: "/settings", label: "Core Config", icon: Settings },
+    { to: "/settings", label: "Settings", icon: Settings },
   ]
 
   const isActive = (path) => {
@@ -38,27 +37,28 @@ export function Navbar() {
     return location.pathname.startsWith(path)
   }
 
+  const syllabusLabel = (profile?.target_syllabus_id || "jee").toUpperCase()
+  const firstName = (profile?.name || "Student").split(" ")[0]
+
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-xl transition-all">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        <div className="flex items-center gap-6">
-          <Link to="/" className="flex items-center gap-2.5 group">
-            <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-slate-950 font-black shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
+    <header className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-xl">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-4 min-w-0">
+          <Link to="/" className="flex items-center gap-2 group shrink-0">
+            <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-slate-950 font-black shadow-lg shadow-emerald-500/20">
               S
             </div>
-            <div>
-              <div className="flex items-center gap-1.5">
-                <span className="font-bold text-slate-100 tracking-tight text-lg group-hover:text-emerald-400 transition-colors">
-                  Studify
-                </span>
-                <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-                  RSBVP '26
-                </span>
-              </div>
+            <div className="flex items-center gap-1.5">
+              <span className="font-bold text-slate-100 tracking-tight text-lg group-hover:text-emerald-400 transition-colors">
+                Studify
+              </span>
+              <span className="hidden xs:inline-block text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                C++ Core
+              </span>
             </div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => {
               const Icon = link.icon
               const active = isActive(link.to)
@@ -66,7 +66,7 @@ export function Navbar() {
                 <Link
                   key={link.to}
                   to={link.to}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-all ${
+                  className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-sm font-medium transition-all whitespace-nowrap ${
                     active
                       ? "text-emerald-400 bg-emerald-500/10 font-semibold"
                       : "text-slate-400 hover:text-slate-100 hover:bg-slate-800/50"
@@ -80,29 +80,28 @@ export function Navbar() {
           </nav>
         </div>
 
-        <div className="hidden sm:flex items-center gap-3">
+        <div className="hidden md:flex items-center gap-2.5 shrink-0">
           <BackendStatusBadge />
-
-          <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs text-amber-300 font-mono">
-            <Flame className="w-3.5 h-3.5 fill-amber-400 text-amber-400 animate-pulse" />
-            <span>{profile.streak} Days</span>
-          </div>
 
           <Link to="/auth">
             <Button variant="outline" size="sm" className="gap-2 border-slate-700">
               <User className="w-3.5 h-3.5 text-emerald-400" />
-              <span className="max-w-[100px] truncate">{profile.name.split(" ")[0]}</span>
-              <Badge variant="default" className="text-[10px] px-1.5 py-0">
-                {profile.targetExam.toUpperCase()}
+              <span className="max-w-[96px] truncate">{firstName}</span>
+              <Badge variant="default" className="text-[10px] px-1.5 py-0 max-w-[80px] truncate">
+                {syllabusLabel}
               </Badge>
             </Button>
           </Link>
         </div>
 
-        <div className="flex sm:hidden items-center gap-2">
+        <div className="flex lg:hidden items-center gap-2 shrink-0">
+          <div className="hidden sm:block md:hidden">
+            <BackendStatusBadge />
+          </div>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800"
+            aria-label="Toggle navigation menu"
+            className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 cursor-pointer"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -110,34 +109,36 @@ export function Navbar() {
       </div>
 
       {mobileMenuOpen && (
-        <div className="sm:hidden border-b border-slate-800 bg-slate-950/95 px-4 pt-2 pb-6 space-y-2">
+        <div className="lg:hidden border-b border-slate-800 bg-slate-950/95 px-4 pt-2 pb-5 space-y-2">
           <div className="py-2 border-b border-slate-800 mb-2">
             <BackendStatusBadge />
           </div>
-          {navLinks.map((link) => {
-            const Icon = link.icon
-            const active = isActive(link.to)
-            return (
-              <Link
-                key={link.to}
-                to={link.to}
-                onClick={() => setMobileMenuOpen(false)}
-                className={`flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium ${
-                  active
-                    ? "text-emerald-400 bg-emerald-500/10 font-semibold"
-                    : "text-slate-300 hover:bg-slate-800"
-                }`}
-              >
-                <Icon className="w-4 h-4" />
-                {link.label}
-              </Link>
-            )
-          })}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-1">
+            {navLinks.map((link) => {
+              const Icon = link.icon
+              const active = isActive(link.to)
+              return (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-medium ${
+                    active
+                      ? "text-emerald-400 bg-emerald-500/10 font-semibold"
+                      : "text-slate-300 hover:bg-slate-800"
+                  }`}
+                >
+                  <Icon className="w-4 h-4 shrink-0" />
+                  {link.label}
+                </Link>
+              )
+            })}
+          </div>
           <div className="pt-2">
             <Link to="/auth" onClick={() => setMobileMenuOpen(false)}>
               <Button className="w-full justify-center gap-2">
                 <User className="w-4 h-4" />
-                Student Profile ({profile.name})
+                Profile ({profile?.name || "Student"})
               </Button>
             </Link>
           </div>

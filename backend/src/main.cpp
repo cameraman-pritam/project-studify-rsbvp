@@ -1,71 +1,96 @@
-#include "answer_grader_ann.hpp"
-#include <crow.h>
-#include <mutex>
+#include "api_server.hpp"
+#include <cstdlib>
+#include <filesystem>
+#include <iostream>
+#include <memory>
 #include <string>
 
-int main() {
-  crow::SimpleApp app;
+namespace fs = std::filesystem;
 
-  grader::AnswerGraderNet model(grader::kNumFeatures, 64);
-  float lr = 0.002f;
-  const std::string model_file = "grader_model.bin";
+namespace {
 
-  if (!grader::loadGraderBinary(model, model_file, lr)) {
-    std::cerr << "[WARN] No " << model_file
-              << " found yet; running with untrained weights.\n";
+std::string resolveModelPath() {
+  if (const char *env_p = std::getenv("STUDIFY_MODEL_PATH")) {
+    if (std::string(env_p).size() > 0) {
+      return std::string(env_p);
+    }
   }
-  model->eval();
+  const std::vector<std::string> candidates = {
+      "/app/models/grader_model.bin",
+      "models/grader_model.bin",
+      "backend/models/grader_model.bin",
+      "../models/grader_model.bin",
+  };
+  for (const auto &c : candidates) {
+    if (fs::exists(c)) {
+      return fs::weakly_canonical(c).string();
+    }
+  }
+  return "models/grader_model.bin";
+}
 
-  std::mutex infer_mutex;
+std::string resolveDbPath() {
+  if (const char *env_p = std::getenv("STUDIFY_DB_PATH")) {
+    if (std::string(env_p).size() > 0) {
+      return std::string(env_p);
+    }
+  }
+  if (fs::exists("/app/data") || fs::exists("/app")) {
+    if (fs::exists("/app/syllabus")) {
+      return "/app/data/studify.db";
+    }
+  }
+  if (fs::exists("backend")) {
+    return "backend/data/studify.db";
+  }
+  return "data/studify.db";
+}
 
-  CROW_ROUTE(app, "/grade")
-      .methods(crow::HTTPMethod::POST,
-               crow::HTTPMethod::OPTIONS)([&](const crow::request &req) {
-        crow::response res;
-        res.add_header("Access-Control-Allow-Origin", "*");
-        res.add_header("Access-Control-Allow-Methods", "POST, OPTIONS");
-        res.add_header("Access-Control-Allow-Headers", "Content-Type");
+} // namespace
 
-        if (req.method == crow::HTTPMethod::OPTIONS) {
-          res.code = 204;
-          return res;
-        }
+int main() {
+  const std::string bind_addr =
+      std::getenv("STUDIFY_BIND_ADDR") ? std::getenv("STUDIFY_BIND_ADDR") : "0.0.0.0";
+  const uint16_t port =
+      std::getenv("STUDIFY_PORT")
+          ? static_cast<uint16_t>(std::stoi(std::getenv("STUDIFY_PORT")))
+          : 8080;
 
-        auto body = crow::json::load(req.body);
-        if (!body || !body.has("reference_answer") ||
-            !body.has("student_answer")) {
-          res.code = 400;
-          res.write(
-              R"({"error":"Expected JSON with reference_answer and student_answer"})");
-          return res;
-        }
+  const std::string db_path = resolveDbPath();
+  const std::string model_path = resolveModelPath();
+  const fs::path syllabus_root = studify::resolveSyllabusRoot();
 
-        std::string ref_ans = body["reference_answer"].s();
-        std::string stu_ans = body["student_answer"].s();
+  std::cout << "[BOOT] Project Studify C++ Backend\n";
+  std::cout << "[INIT] SQLite DB: " << db_path << "\n";
+  auto store = std::make_shared<studify::persistence::SqlitePersistenceStore>(db_path);
 
-        auto feats = grader::extractPairFeatures(ref_ans, stu_ans);
-        float score_0_1 = 0.0f;
+  auto syllabi = std::make_shared<studify::SyllabusRegistry>();
+  syllabi->loadFromDirectory(syllabus_root);
+  std::cout << "[INIT] Syllabi loaded: " << syllabi->listSummaries().size()
+            << " (root=" << (syllabus_root.empty() ? "built-in fallback" : syllabus_root.string())
+            << ")\n";
 
-        {
-          std::lock_guard<std::mutex> lock(infer_mutex);
-          torch::NoGradGuard no_grad;
-          torch::Tensor x =
-              torch::from_blob(feats.data(), {1, grader::kNumFeatures},
-                               torch::kFloat32)
-                  .clone();
-          score_0_1 = model->forward(x).item<float>();
-        }
+  auto engine = std::make_shared<studify::SchedulingEngine>();
 
-        crow::json::wvalue out;
-        out["similarity"] = score_0_1;
-        out["score_100"] = score_0_1 * 100.0f;
+  auto ann = std::make_shared<studify::api::AnnServiceState>();
+  if (torch::cuda::is_available()) {
+    ann->device = torch::Device(torch::kCUDA);
+  }
+  if (studify::api::StudifyApiController::loadAnnCheckpoint(*ann, model_path, store.get())) {
+    std::cout << "[INIT] Loaded trained ANN checkpoint: " << model_path
+              << " (version=" << ann->model_version
+              << ", in_dim=" << ann->input_dim << ")\n";
+  } else {
+    std::cout << "[WARN] Trained ANN checkpoint not found or invalid at '" << model_path
+              << "'. /api/v1/answers/compare will report MODEL_NOT_READY (503) until trained.\n";
+  }
 
-        res.code = 200;
-        res.add_header("Content-Type", "application/json");
-        res.write(out.dump());
-        return res;
-      });
+  studify::api::StudifyApp app;
+  studify::api::StudifyApiController controller(syllabi, engine, store, ann);
+  controller.registerRoutes(app);
 
-  app.port(8080).multithreaded().run();
+  std::cout << "[LISTEN] Crow C++ HTTP server binding to " << bind_addr << ":"
+            << port << "\n";
+  app.bindaddr(bind_addr).port(port).multithreaded().run();
   return 0;
 }

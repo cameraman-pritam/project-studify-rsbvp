@@ -1,0 +1,956 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class11-computer-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2028 (Class XI Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "868",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": 0,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I Theory - Section A (Hardware)",
+          "component_type": "theory",
+          "marks": 25,
+          "notes": "Numeration, encodings, propositional logic, adders."
+        },
+        {
+          "name": "Paper I Theory - Section B (Java OOP & Files)",
+          "component_type": "theory",
+          "marks": 30,
+          "notes": "Java 5+ classes, arrays, strings, file handling."
+        },
+        {
+          "name": "Paper I Theory - Section C (Python & Ethics)",
+          "component_type": "theory",
+          "marks": 15,
+          "notes": "Python basics + AI/IoT/Cyber Security/Licensing."
+        },
+        {
+          "name": "Paper II Practical (3h)",
+          "component_type": "practical",
+          "marks": 30,
+          "notes": "15m Terminal Java Exam + 10m Assignments (15 Java, 5 Python) + 5m Project."
+        }
+      ],
+      "passing_criteria": "ISC elective Computer Science (868); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2028-computer-science",
+        "document_title": "ISC 2028 Computer Science (868) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2028-computer-science.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)",
+      "programming_language": "Java & Python"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class11-computer-science",
+      "name": "Computer Science (868)",
+      "canonical_subject": "Computer Science",
+      "subject_code": "868",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": 0,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2028-computer-science",
+          "document_title": "ISC 2028 Computer Science (868) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+          "page": 6,
+          "section": "Computer Science (868)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class11-computer-science-system-of-numeration",
+          "name": "System of Numeration",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Computer Hardware",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 6,
+              "section": "System of Numeration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-system-of-numeration-number-systems-conversions",
+              "name": "Number Systems & Conversions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 6,
+                  "section": "System of Numeration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-system-of-numeration-number-systems-conversions-binary-octal-decimal-hexadecimal-bases-inter-conversions",
+                  "name": "Binary, Octal, Decimal, Hexadecimal Bases & Inter-Conversions (Fractional Included)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform base arithmetic accurately"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 6,
+                      "section": "System of Numeration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-encodings",
+          "name": "Encodings",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Computer Hardware",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 6,
+              "section": "Encodings",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-encodings-sign-magnitude-1-s-2-s-complement-character-codes",
+              "name": "Sign-Magnitude, 1's/2's Complement & Character Codes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 6,
+                  "section": "Encodings",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-encodings-sign-magnitude-1-s-2-s-complement-character-codes-signed-representation-bcd-ascii-iscii-unicod",
+                  "name": "Signed Representation, BCD, ASCII, ISCII & Unicode (UTF-8)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-system-of-numeration-number-systems-conversions-binary-octal-decimal-hexadecimal-bases-inter-conversions"
+                  ],
+                  "learning_objectives": [
+                    "Compute 2's complement subtraction"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 6,
+                      "section": "Encodings",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-propositional-logic-hardware-implementation-arithmetic-operations",
+          "name": "Propositional Logic, Hardware Implementation & Arithmetic Operations",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Computer Hardware",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 6,
+              "section": "Propositional Logic, Hardware Implementation & Arithmetic Operations",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-propositional-logic-hardware-implementation-arithmetic-operations-logic-connectives-truth-tables-gates-b",
+              "name": "Logic Connectives, Truth Tables, Gates & Binary Adders",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 6,
+                  "section": "Propositional Logic, Hardware Implementation & Arithmetic Operations",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-propositional-logic-hardware-implementation-arithmetic-operations-logic-connectives-truth-tables-gates-b-propositional-va",
+                  "name": "Propositional Variables, Connectives (~, ^, v, =>, <=>), Tautology/Contradiction & Equivalence Laws",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Verify logical equivalences via truth tables"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 6,
+                      "section": "Propositional Logic, Hardware Implementation & Arithmetic Operations",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-computer-science-propositional-logic-hardware-implementation-arithmetic-operations-logic-connectives-truth-tables-gates-b-logic-gates-not",
+                  "name": "Logic Gates (NOT, AND, OR, NAND, NOR, XOR, XNOR), Half Adder, Full Adder & Full-Adder Binary Addition",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-system-of-numeration-number-systems-conversions-binary-octal-decimal-hexadecimal-bases-inter-conversions",
+                    "cisce-class11-computer-science-propositional-logic-hardware-implementation-arithmetic-operations-logic-connectives-truth-tables-gates-b-propositional-va"
+                  ],
+                  "learning_objectives": [
+                    "Implement binary arithmetic circuits"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 6,
+                      "section": "Propositional Logic, Hardware Implementation & Arithmetic Operations",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java",
+          "name": "Introduction to Object Oriented Programming using Java",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 7,
+              "section": "Introduction to Object Oriented Programming using Java",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem",
+              "name": "OOP Principles & Java Ecosystem",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 7,
+                  "section": "Introduction to Object Oriented Programming using Java",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc",
+                  "name": "Objects, Classes, Encapsulation, Inheritance, Polymorphism, Abstraction & Java Compilation (Bytecode/JVM)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare procedural vs object-oriented design"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 7,
+                      "section": "Introduction to Object Oriented Programming using Java",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-objects",
+          "name": "Objects",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 7,
+              "section": "Objects",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-objects-objects-constructors-attributes-behaviour",
+              "name": "Objects, Constructors & Attributes/Behaviour",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 7,
+                  "section": "Objects",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-objects-objects-constructors-attributes-behaviour-class-instantiation-default-parameterized-constructors",
+                  "name": "Class Instantiation, Default/Parameterized Constructors & Modeling Real-World Entities",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Implement classes with constructors"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 7,
+                      "section": "Objects",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-primitive-values-wrapper-classes-types-and-casting",
+          "name": "Primitive Values, Wrapper Classes, Types and Casting",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 7,
+              "section": "Primitive Values, Wrapper Classes, Types and Casting",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-primitive-values-wrapper-classes-types-and-casting-java-primitives-wrappers-coercion",
+              "name": "Java Primitives, Wrappers & Coercion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 7,
+                  "section": "Primitive Values, Wrapper Classes, Types and Casting",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-primitive-values-wrapper-classes-types-and-casting-java-primitives-wrappers-coercion-byte-short-int-long",
+                  "name": "byte, short, int, long, float, double, boolean, char; Wrapper Classes & Explicit/Implicit Casting",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Convert between primitives and wrapper objects"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 7,
+                      "section": "Primitive Values, Wrapper Classes, Types and Casting",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-variables-and-expressions",
+          "name": "Variables and Expressions",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 8,
+              "section": "Variables and Expressions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-variables-and-expressions-constants-operators-precedence",
+              "name": "Constants, Operators & Precedence",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 8,
+                  "section": "Variables and Expressions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-variables-and-expressions-constants-operators-precedence-named-constants-final-arithmetic-logical-bitwis",
+                  "name": "Named Constants (final), Arithmetic/Logical/Bitwise Operators, Associativity & Assignment",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate complex Java expressions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 8,
+                      "section": "Variables and Expressions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-statements-and-scope",
+          "name": "Statements and Scope",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 8,
+              "section": "Statements and Scope",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-statements-and-scope-control-flow-block-scope",
+              "name": "Control Flow & Block Scope",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 8,
+                  "section": "Statements and Scope",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-statements-and-scope-control-flow-block-scope-if-else-switch-ternary-for-while-do-while-loops-break-cont",
+                  "name": "if/else/switch/ternary, for/while/do-while Loops, break/continue & Variable Visibility",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Trace nested loops and variable lifetime"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 8,
+                      "section": "Statements and Scope",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-methods-and-constructors",
+          "name": "Methods and Constructors",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 8,
+              "section": "Methods and Constructors",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-methods-and-constructors-method-overloading-static-members-this-operator",
+              "name": "Method Overloading, Static Members & 'this' Operator",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 8,
+                  "section": "Methods and Constructors",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-methods-and-constructors-method-overloading-static-members-this-operator-formal-vs-actual-parameters-pas",
+                  "name": "Formal vs Actual Parameters (Pass by Value vs Reference), static Methods & Constructors",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Design algorithmic methods"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 8,
+                      "section": "Methods and Constructors",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-arrays-and-strings",
+          "name": "Arrays and Strings",
+          "chapter_number": "10",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 8,
+              "section": "Arrays and Strings",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-arrays-and-strings-1d-2d-arrays-searching-sorting-string-library",
+              "name": "1D/2D Arrays, Searching, Sorting & String Library",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 8,
+                  "section": "Arrays and Strings",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-arrays-and-strings-1d-2d-arrays-searching-sorting-string-library-1d-2d-arrays-linear-binary-search-bubbl",
+                  "name": "1D/2D Arrays, Linear/Binary Search, Bubble/Selection/Insertion Sort & String Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Process matrices and string manipulations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 8,
+                      "section": "Arrays and Strings",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-basic-input-output-and-text-file-handling",
+          "name": "Basic Input/Output and Text File Handling",
+          "chapter_number": "11",
+          "component_type": "theory",
+          "discipline": "Java Programming",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 8,
+              "section": "Basic Input/Output and Text File Handling",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-basic-input-output-and-text-file-handling-scanner-stringtokenizer-character-streams",
+              "name": "Scanner, StringTokenizer & Character Streams",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 8,
+                  "section": "Basic Input/Output and Text File Handling",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-basic-input-output-and-text-file-handling-scanner-stringtokenizer-character-streams-scanner-stringtokeni",
+                  "name": "Scanner, StringTokenizer Delimiters, IO Exceptions & FileReader/FileWriter Text Files",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Create, read, write, append, and search text files"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 8,
+                      "section": "Basic Input/Output and Text File Handling",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-introduction-to-python",
+          "name": "Introduction to Python",
+          "chapter_number": "12",
+          "component_type": "theory",
+          "discipline": "Python & Computing Ethics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 9,
+              "section": "Introduction to Python",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-introduction-to-python-python-fundamentals-types-operators-control-flow",
+              "name": "Python Fundamentals, Types, Operators & Control Flow",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 9,
+                  "section": "Introduction to Python",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-introduction-to-python-python-fundamentals-types-operators-control-flow-python-character-set-tokens-muta",
+                  "name": "Python Character Set, Tokens, Mutable/Immutable Types (int, float, complex, str, list, tuple, dict, None), Operators & if/for/while",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-computer-science-introduction-to-object-oriented-programming-using-java-oop-principles-java-ecosystem-objects-classes-enc"
+                  ],
+                  "learning_objectives": [
+                    "Write interactive and script-mode Python programs"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 9,
+                      "section": "Introduction to Python",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-trends-in-computing-and-ethical-issues",
+          "name": "Trends in Computing and Ethical Issues",
+          "chapter_number": "13",
+          "component_type": "theory",
+          "discipline": "Python & Computing Ethics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 9,
+              "section": "Trends in Computing and Ethical Issues",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-trends-in-computing-and-ethical-issues-ai-iot-vr-ar-cyber-security-open-source",
+              "name": "AI, IoT, VR/AR, Cyber Security & Open Source",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 9,
+                  "section": "Trends in Computing and Ethical Issues",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-trends-in-computing-and-ethical-issues-ai-iot-vr-ar-cyber-security-open-source-ai-iot-vr-ar-cyber-securi",
+                  "name": "AI, IoT, VR/AR, Cyber Security (Phishing, Spam, Privacy, Digital Arrest), IP, Copyright/Patents & FSF/GPL/BSD Licensing",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Debate social and ethical impacts of computing"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 9,
+                      "section": "Trends in Computing and Ethical Issues",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-computer-science-paper-ii-practical-work-java-python-project",
+          "name": "Paper II: Practical Work (Java + Python + Project)",
+          "chapter_number": "II",
+          "component_type": "practical",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 100,
+              "weightage_percent": 30.0,
+              "status": "officially_verified",
+              "notes": "15m Terminal Java Execution + 10m Lab Assignments + 5m Project = 30 marks.",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 10,
+                  "section": "Paper II: Practical Work (Java + Python + Project)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-computer-science",
+              "document_title": "ISC 2028 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+              "page": 10,
+              "section": "Paper II: Practical Work (Java + Python + Project)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-computer-science-paper-ii-practical-work-java-python-project-terminal-programming-exam-continuous-lab-assignments",
+              "name": "Terminal Programming Exam & Continuous Lab Assignments",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-computer-science",
+                  "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                  "page": 10,
+                  "section": "Paper II: Practical Work (Java + Python + Project)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-computer-science-paper-ii-practical-work-java-python-project-terminal-programming-exam-continuous-lab-assignments-3h-java-lab-exam",
+                  "name": "3h Java Lab Exam (15m: Planning 90m + Execution 90m), 20 Lab Assignments (15 Java + 5 Python: 10m) & Project (5m)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluated internally by school in Class XI"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-computer-science",
+                      "document_title": "ISC 2028 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/25.-Computer-Science.pdf",
+                      "page": 10,
+                      "section": "Paper II: Practical Work (Java + Python + Project)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "programming_language": "Java (JDK 6+) & Python 3.13+"
+      }
+    }
+  ]
+}

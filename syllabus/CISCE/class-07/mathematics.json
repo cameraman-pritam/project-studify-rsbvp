@@ -1,0 +1,663 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class07-mathematics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 7,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VII (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class07-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "Official CISCE Upper Primary Mathematics curriculum for Class VII (pages 115-123).",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class07-mathematics",
+      "name": "Mathematics",
+      "canonical_subject": "Mathematics",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class07-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 115,
+          "section": "Mathematics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class07-mathematics-number-system",
+          "name": "Number System",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 116,
+              "section": "Number System",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets",
+              "name": "Integers, Rational Numbers, Decimals, Exponents & Sets",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 116,
+                  "section": "Number System",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-multiplication-division-of-integers-and-closu",
+                  "name": "Multiplication & Division of Integers and Closure/Distributive Properties",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve multi-operation integer word problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 116,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-rational-numbers-number-line-operations-decim",
+                  "name": "Rational Numbers: Number Line, Operations & Decimal Representation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-multiplication-division-of-integers-and-closu"
+                  ],
+                  "learning_objectives": [
+                    "Operate on rational numbers and decimal fractions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 116,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-fractions-as-operators-reciprocals-mixed-oper",
+                  "name": "Fractions as Operators, Reciprocals & Mixed Operations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-rational-numbers-number-line-operations-decim"
+                  ],
+                  "learning_objectives": [
+                    "Visualize fraction multiplication/division"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 116,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-exponents-natural-number-powers-laws-of-expon",
+                  "name": "Exponents (Natural Number Powers) & Laws of Exponents",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-rational-numbers-number-line-operations-decim"
+                  ],
+                  "learning_objectives": [
+                    "Apply exponent laws in daily life problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 116,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-equal-equivalent-universal-sets-cardinality",
+                  "name": "Equal, Equivalent, Universal Sets & Cardinality",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify sets and compute cardinal numbers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 116,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-mathematics-ratio-and-proportion",
+          "name": "Ratio and Proportion",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 118,
+              "section": "Ratio and Proportion",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-mathematics-ratio-and-proportion-commercial-arithmetic-speed",
+              "name": "Commercial Arithmetic & Speed",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 118,
+                  "section": "Ratio and Proportion",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-ratio-and-proportion-commercial-arithmetic-speed-ratio-proportion-revision-unitary-method-percentage-conversi",
+                  "name": "Ratio/Proportion Revision, Unitary Method & Percentage Conversion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-number-system-integers-rational-numbers-decimals-exponents-sets-rational-numbers-number-line-operations-decim"
+                  ],
+                  "learning_objectives": [
+                    "Convert fractions and decimals to percentages"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 118,
+                      "section": "Ratio and Proportion",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-ratio-and-proportion-commercial-arithmetic-speed-profit-loss-single-transaction-simple-interest-speed-distanc",
+                  "name": "Profit & Loss (Single Transaction), Simple Interest & Speed-Distance-Time",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-ratio-and-proportion-commercial-arithmetic-speed-ratio-proportion-revision-unitary-method-percentage-conversi"
+                  ],
+                  "learning_objectives": [
+                    "Calculate simple interest in complete years"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 118,
+                      "section": "Ratio and Proportion",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 119,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-mathematics-algebra-expressions-equations-inequalities",
+              "name": "Expressions, Equations & Inequalities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 119,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-algebra-expressions-equations-inequalities-algebraic-terminology-addition-subtraction-of-integral-coefficient",
+                  "name": "Algebraic Terminology & Addition/Subtraction of Integral-Coefficient Expressions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Generate expressions in one or two variables"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 119,
+                      "section": "Algebra",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-algebra-expressions-equations-inequalities-two-operation-linear-equations-simple-inequalities-in-one-variable",
+                  "name": "Two-Operation Linear Equations & Simple Inequalities (<, >) in One Variable",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-algebra-expressions-equations-inequalities-algebraic-terminology-addition-subtraction-of-integral-coefficient"
+                  ],
+                  "learning_objectives": [
+                    "Solve contextual equations and simple inequalities"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 119,
+                      "section": "Algebra",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-mathematics-geometry",
+          "name": "Geometry",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 120,
+              "section": "Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification",
+              "name": "Angles, Parallel Lines, Triangles & Pythagoras Verification",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 120,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification-angle-pairs-parallel-lines-cut-by-a-transver",
+                  "name": "Angle Pairs & Parallel Lines Cut by a Transversal",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Verify alternate, corresponding, interior/exterior angle relations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 120,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification-triangle-angle-sum-exterior-angle-property-p",
+                  "name": "Triangle Angle Sum, Exterior Angle Property & Pythagoras Theorem Verification",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification-angle-pairs-parallel-lines-cut-by-a-transver"
+                  ],
+                  "learning_objectives": [
+                    "Verify right-triangle side relations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 120,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class07-mathematics-geometry-symmetry-3d-to-2d-congruence-constructions",
+              "name": "Symmetry, 3D-to-2D, Congruence & Constructions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 121,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-geometry-symmetry-3d-to-2d-congruence-constructions-rotational-symmetry-90-120-180-deg-3d-nets-visual-mapping",
+                  "name": "Rotational Symmetry (90/120/180 deg) & 3D Nets/Visual Mapping",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification-angle-pairs-parallel-lines-cut-by-a-transver"
+                  ],
+                  "learning_objectives": [
+                    "Count vertices, edges, faces and map spaces"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 121,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-geometry-symmetry-3d-to-2d-congruence-constructions-congruence-criteria-construction-of-parallel-lines-and-tr",
+                  "name": "Congruence Criteria & Construction of Parallel Lines and Triangles",
+                  "component_type": "activity",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification-angle-pairs-parallel-lines-cut-by-a-transver"
+                  ],
+                  "learning_objectives": [
+                    "Construct triangles from SSS, SAS, ASA conditions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 121,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-mathematics-mensuration",
+          "name": "Mensuration",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 122,
+              "section": "Mensuration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-mathematics-mensuration-circumference-areas-of-plane-figures",
+              "name": "Circumference & Areas of Plane Figures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 122,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-mensuration-circumference-areas-of-plane-figures-circumference-of-circle-area-of-square-rectangle-triangle-pa",
+                  "name": "Circumference of Circle & Area of Square, Rectangle, Triangle, Parallelogram, Circle & Rings",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class07-mathematics-geometry-angles-parallel-lines-triangles-pythagoras-verification-angle-pairs-parallel-lines-cut-by-a-transver"
+                  ],
+                  "learning_objectives": [
+                    "Calculate area of combined plane figures"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 122,
+                      "section": "Mensuration",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class07-mathematics-data-handling",
+          "name": "Data Handling",
+          "chapter_number": "Theme 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class07-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 123,
+              "section": "Data Handling",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class07-mathematics-data-handling-mean-median-mode-bar-graphs-experimental-chance",
+              "name": "Mean, Median, Mode, Bar Graphs & Experimental Chance",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class07-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 123,
+                  "section": "Data Handling",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class07-mathematics-data-handling-mean-median-mode-bar-graphs-experimental-chance-mean-median-and-mode-of-ungrouped-data-bar-grap",
+                  "name": "Mean, Median and Mode of Ungrouped Data & Bar Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Construct bar graphs and interpret central tendency"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 123,
+                      "section": "Data Handling",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class07-mathematics-data-handling-mean-median-mode-bar-graphs-experimental-chance-feel-of-probability-through-coin-and-die-experi",
+                  "name": "Feel of Probability Through Coin and Die Experiments",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Tabulate frequencies and observe randomness"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class07-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 123,
+                      "section": "Data Handling",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

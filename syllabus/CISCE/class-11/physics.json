@@ -1,0 +1,1033 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class11-physics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2028 (Class XI Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "861",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 15,
+    "internal_assessment_marks": 15,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I: Theory (3 hours)",
+          "component_type": "theory",
+          "marks": 70,
+          "notes": "SI units compulsory; grouped weightages sum to 70."
+        },
+        {
+          "name": "Paper II: Practical Examination (3 hours)",
+          "component_type": "practical",
+          "marks": 15,
+          "notes": "Experiments and graph analysis."
+        },
+        {
+          "name": "Project Work",
+          "component_type": "internal_assessment",
+          "marks": 10,
+          "notes": "Assessed by Visiting Examiner in Class XII."
+        },
+        {
+          "name": "Practical File",
+          "component_type": "internal_assessment",
+          "marks": 5,
+          "notes": "Annual lab record."
+        }
+      ],
+      "passing_criteria": "ISC elective Physics (861); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2028-physics",
+        "document_title": "ISC 2028 Physics (861) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2028-physics.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class11-physics",
+      "name": "Physics (861)",
+      "canonical_subject": "Physics",
+      "subject_code": "861",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 15,
+      "internal_assessment_marks": 15,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2028-physics",
+          "document_title": "ISC 2028 Physics (861) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+          "page": 4,
+          "section": "Physics (861)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class11-physics-physical-world-and-measurement",
+          "name": "Physical World and Measurement",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 5,
+              "section": "Physical World and Measurement",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-physical-world-and-measurement-si-units-significant-figures-dimensional-analysis",
+              "name": "SI Units, Significant Figures & Dimensional Analysis",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 5,
+                  "section": "Physical World and Measurement",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-physical-world-and-measurement-si-units-significant-figures-dimensional-analysis-si-base-derived-units-significan",
+                  "name": "SI Base/Derived Units, Significant Figures, Order of Magnitude & Dimensional Analysis",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Check dimensional homogeneity and convert units"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 5,
+                      "section": "Physical World and Measurement",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-kinematics",
+          "name": "Kinematics",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 5,
+              "section": "Kinematics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-kinematics-motion-in-a-straight-line",
+              "name": "Motion in a Straight Line",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 5,
+                  "section": "Kinematics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-kinematics-motion-in-a-straight-line-frames-of-reference-calculus-of-motion-dx-dt-integral-v-dt-graphs-free-fall",
+                  "name": "Frames of Reference, Calculus of Motion (dx/dt, integral v dt), Graphs & Free Fall",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-physical-world-and-measurement-si-units-significant-figures-dimensional-analysis-si-base-derived-units-significan"
+                  ],
+                  "learning_objectives": [
+                    "Derive kinematic equations analytically and graphically"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 5,
+                      "section": "Kinematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-physics-kinematics-motion-in-a-plane",
+              "name": "Motion in a Plane",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 6,
+                  "section": "Kinematics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-kinematics-motion-in-a-plane-vector-algebra-unit-vectors-dot-cross-products-relative-projectile-motion-uniform-ci",
+                  "name": "Vector Algebra (Unit Vectors, Dot/Cross Products), Relative/Projectile Motion & Uniform Circular Motion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-kinematics-motion-in-a-straight-line-frames-of-reference-calculus-of-motion-dx-dt-integral-v-dt-graphs-free-fall"
+                  ],
+                  "learning_objectives": [
+                    "Derive projectile trajectory, range, time of flight"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 6,
+                      "section": "Kinematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-laws-of-motion",
+          "name": "Laws of Motion",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 6,
+              "section": "Laws of Motion",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics",
+              "name": "Newton's Laws, Momentum, Friction & Circular Dynamics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 6,
+                  "section": "Laws of Motion",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-newton-s-3-laws-conservation-of-linear-momentum",
+                  "name": "Newton's 3 Laws, Conservation of Linear Momentum, Impulse & Connected Bodies",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-kinematics-motion-in-a-straight-line-frames-of-reference-calculus-of-motion-dx-dt-integral-v-dt-graphs-free-fall"
+                  ],
+                  "learning_objectives": [
+                    "Draw free-body diagrams"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 6,
+                      "section": "Laws of Motion",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-static-kinetic-rolling-friction-inclined-plane-b",
+                  "name": "Static/Kinetic/Rolling Friction, Inclined Plane, Banking of Roads & Vertical Circle Motion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-newton-s-3-laws-conservation-of-linear-momentum"
+                  ],
+                  "learning_objectives": [
+                    "Solve numericals with angle of repose and centripetal force"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 6,
+                      "section": "Laws of Motion",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-work-power-and-energy",
+          "name": "Work, Power and Energy",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 7,
+              "section": "Work, Power and Energy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions",
+              "name": "Work-Energy Theorem, Springs & Collisions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 7,
+                  "section": "Work, Power and Energy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions-variable-force-work-spring-pe-1-2-kx-2-work-energy-t",
+                  "name": "Variable-Force Work, Spring PE (1/2 kx^2), Work-Energy Theorem, Conservation & Power P=F.v",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-newton-s-3-laws-conservation-of-linear-momentum"
+                  ],
+                  "learning_objectives": [
+                    "Compare conservative vs non-conservative forces"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 7,
+                      "section": "Work, Power and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions-1d-2d-elastic-inelastic-collisions",
+                  "name": "1D & 2D Elastic/Inelastic Collisions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions-variable-force-work-spring-pe-1-2-kx-2-work-energy-t"
+                  ],
+                  "learning_objectives": [
+                    "Derive final velocities for m1 != m2"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 7,
+                      "section": "Work, Power and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-motion-of-system-of-particles-and-rigid-body",
+          "name": "Motion of System of Particles and Rigid Body",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 8,
+              "section": "Motion of System of Particles and Rigid Body",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-motion-of-system-of-particles-and-rigid-body-com-moment-of-inertia-angular-momentum",
+              "name": "COM, Moment of Inertia & Angular Momentum",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 8,
+                  "section": "Motion of System of Particles and Rigid Body",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-motion-of-system-of-particles-and-rigid-body-com-moment-of-inertia-angular-momentum-centre-of-mass-torque-angular",
+                  "name": "Centre of Mass, Torque, Angular Momentum Conservation & Rotational Kinematics",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-newton-s-3-laws-conservation-of-linear-momentum"
+                  ],
+                  "learning_objectives": [
+                    "State parallel and perpendicular axes theorems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 8,
+                      "section": "Motion of System of Particles and Rigid Body",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-motion-of-system-of-particles-and-rigid-body-com-moment-of-inertia-angular-momentum-moments-of-inertia-of-ring-di",
+                  "name": "Moments of Inertia of Ring, Disc, Rod, Cylinders & Spheres",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions-variable-force-work-spring-pe-1-2-kx-2-work-energy-t"
+                  ],
+                  "learning_objectives": [
+                    "Apply I formulae (derivations excluded)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 8,
+                      "section": "Motion of System of Particles and Rigid Body",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-gravitation",
+          "name": "Gravitation",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 8,
+              "section": "Gravitation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-gravitation-kepler-s-laws-potential-escape-velocity-satellites",
+              "name": "Kepler's Laws, Potential, Escape Velocity & Satellites",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 8,
+                  "section": "Gravitation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-gravitation-kepler-s-laws-potential-escape-velocity-satellites-newton-s-law-variation-of-g-altitude-depth-latitud",
+                  "name": "Newton's Law, Variation of g (Altitude, Depth, Latitude), Field & Potential Energy",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-newton-s-3-laws-conservation-of-linear-momentum"
+                  ],
+                  "learning_objectives": [
+                    "Derive g variations and V=-GM/r"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 8,
+                      "section": "Gravitation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-gravitation-kepler-s-laws-potential-escape-velocity-satellites-escape-velocity-orbital-velocity-geostationary-pol",
+                  "name": "Escape Velocity, Orbital Velocity, Geostationary/Polar Satellites & Kepler's Three Laws",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions-variable-force-work-spring-pe-1-2-kx-2-work-energy-t"
+                  ],
+                  "learning_objectives": [
+                    "Prove Kepler's 3rd law for circular orbits"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 8,
+                      "section": "Gravitation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-properties-of-bulk-matter",
+          "name": "Properties of Bulk Matter",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 9,
+              "section": "Properties of Bulk Matter",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-properties-of-bulk-matter-elasticity-fluid-flow-viscosity-surface-tension",
+              "name": "Elasticity, Fluid Flow, Viscosity & Surface Tension",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 9,
+                  "section": "Properties of Bulk Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-properties-of-bulk-matter-elasticity-fluid-flow-viscosity-surface-tension-hooke-s-law-stress-strain-young-s-bulk",
+                  "name": "Hooke's Law, Stress-Strain, Young's/Bulk/Shear Moduli, Poisson Ratio & Strain Energy",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-work-power-and-energy-work-energy-theorem-springs-collisions-variable-force-work-spring-pe-1-2-kx-2-work-energy-t"
+                  ],
+                  "learning_objectives": [
+                    "Calculate energy stored in stretched wire"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 9,
+                      "section": "Properties of Bulk Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-properties-of-bulk-matter-elasticity-fluid-flow-viscosity-surface-tension-pascal-s-law-continuity-bernoulli-s-the",
+                  "name": "Pascal's Law, Continuity, Bernoulli's Theorem, Viscosity (Stokes/Poiseuille) & Surface Tension",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-laws-of-motion-newton-s-laws-momentum-friction-circular-dynamics-newton-s-3-laws-conservation-of-linear-momentum"
+                  ],
+                  "learning_objectives": [
+                    "Derive terminal velocity and capillary rise"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 9,
+                      "section": "Properties of Bulk Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-heat-and-thermodynamics",
+          "name": "Heat and Thermodynamics",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 9,
+              "section": "Heat and Thermodynamics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-heat-and-thermodynamics-thermal-expansion-radiation-laws-of-thermodynamics",
+              "name": "Thermal Expansion, Radiation & Laws of Thermodynamics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 9,
+                  "section": "Heat and Thermodynamics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-heat-and-thermodynamics-thermal-expansion-radiation-laws-of-thermodynamics-thermal-conductivity-searle-blackbody",
+                  "name": "Thermal Conductivity (Searle), Blackbody/Cavity Radiation, Wien's & Stefan-Boltzmann Laws",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze spectral radiancy curves"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 9,
+                      "section": "Heat and Thermodynamics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-heat-and-thermodynamics-thermal-expansion-radiation-laws-of-thermodynamics-zeroth-first-second-laws-of-thermodyna",
+                  "name": "Zeroth, First & Second Laws of Thermodynamics, Isothermal/Adiabatic Work & Carnot Cycle",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-heat-and-thermodynamics-thermal-expansion-radiation-laws-of-thermodynamics-thermal-conductivity-searle-blackbody"
+                  ],
+                  "learning_objectives": [
+                    "Apply Q=dU+W, Cp-Cv=R, eta=1-T2/T1"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 9,
+                      "section": "Heat and Thermodynamics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-behaviour-of-perfect-gases-and-kinetic-theory",
+          "name": "Behaviour of Perfect Gases and Kinetic Theory",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 11,
+              "section": "Behaviour of Perfect Gases and Kinetic Theory",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-behaviour-of-perfect-gases-and-kinetic-theory-kinetic-pressure-temperature-equipartition-of-energy",
+              "name": "Kinetic Pressure, Temperature & Equipartition of Energy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 11,
+                  "section": "Behaviour of Perfect Gases and Kinetic Theory",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-behaviour-of-perfect-gases-and-kinetic-theory-kinetic-pressure-temperature-equipartition-of-energy-p-1-3-rho-c-2-c",
+                  "name": "p=1/3 rho c^2, c_rms, Kinetic Interpretation of T, Degrees of Freedom, Equipartition & Mean Free Path",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-heat-and-thermodynamics-thermal-expansion-radiation-laws-of-thermodynamics-thermal-conductivity-searle-blackbody"
+                  ],
+                  "learning_objectives": [
+                    "Compute specific heat ratios via degrees of freedom"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 11,
+                      "section": "Behaviour of Perfect Gases and Kinetic Theory",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-oscillations-and-waves",
+          "name": "Oscillations and Waves",
+          "chapter_number": "10",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 70,
+              "weightage_percent": 14.29,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 11,
+                  "section": "Oscillations and Waves",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 11,
+              "section": "Oscillations and Waves",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-oscillations-and-waves-simple-harmonic-motion",
+              "name": "Simple Harmonic Motion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 11,
+                  "section": "Oscillations and Waves",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-oscillations-and-waves-simple-harmonic-motion-shm-differential-equation-energy-in-shm-spring-oscillations-simple",
+                  "name": "SHM Differential Equation, Energy in SHM, Spring Oscillations & Simple Pendulum",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-kinematics-motion-in-a-straight-line-frames-of-reference-calculus-of-motion-dx-dt-integral-v-dt-graphs-free-fall"
+                  ],
+                  "learning_objectives": [
+                    "Graph U, K, E vs displacement"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 11,
+                      "section": "Oscillations and Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-physics-oscillations-and-waves-waves-superposition-standing-waves",
+              "name": "Waves, Superposition & Standing Waves",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 12,
+                  "section": "Oscillations and Waves",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-oscillations-and-waves-waves-superposition-standing-waves-progressive-harmonic-wave-y-a-sin-kx-wt-speed-of-sound",
+                  "name": "Progressive Harmonic Wave y=A sin(kx+-wt), Speed of Sound (Laplace Correction) & Beats",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-heat-and-thermodynamics-thermal-expansion-radiation-laws-of-thermodynamics-thermal-conductivity-searle-blackbody"
+                  ],
+                  "learning_objectives": [
+                    "Compare factors affecting speed of sound"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 12,
+                      "section": "Oscillations and Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-physics-oscillations-and-waves-waves-superposition-standing-waves-standing-waves-in-stretched-strings-open-closed-organ-p",
+                  "name": "Standing Waves in Stretched Strings & Open/Closed Organ Pipes (Harmonics)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-physics-kinematics-motion-in-a-straight-line-frames-of-reference-calculus-of-motion-dx-dt-integral-v-dt-graphs-free-fall"
+                  ],
+                  "learning_objectives": [
+                    "Use sonometer law and node/antinode equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 12,
+                      "section": "Oscillations and Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-physics-paper-ii-practical-work-project-work-practical-file",
+          "name": "Paper II: Practical Work, Project Work & Practical File",
+          "chapter_number": "II",
+          "component_type": "mixed",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 100,
+              "weightage_percent": 30.0,
+              "status": "officially_verified",
+              "notes": "Paper II Practical (15m) + Project Work (10m) + Practical File (5m) = 30 marks.",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 12,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-physics",
+              "document_title": "ISC 2028 Physics (861) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+              "page": 12,
+              "section": "Paper II: Practical Work, Project Work & Practical File",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-physics-paper-ii-practical-work-project-work-practical-file-12-laboratory-experiments-3-demonstrations",
+              "name": "12 Laboratory Experiments + 3 Demonstrations",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 12,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-paper-ii-practical-work-project-work-practical-file-12-laboratory-experiments-3-demonstrations-vernier-screw-gaug",
+                  "name": "Vernier, Screw Gauge, Spherometer, Inclined Plane/Friction, Pendulum, Spring, Boyle's Law, Cooling Curve, Resonance Column, Sonometer & Calorimeter",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "15 marks Practical exam (3 hours)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 12,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class11-physics-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m",
+              "name": "Project Work (10m) & Practical File (5m)",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-physics",
+                  "document_title": "ISC 2028 Physics (861) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                  "page": 13,
+                  "section": "Paper II: Practical Work, Project Work & Practical File",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-physics-paper-ii-practical-work-project-work-practical-file-project-work-10m-practical-file-5m-technical-physics-project",
+                  "name": "Technical Physics Project Report & Annual Practical File",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks Project + 5 marks Practical File = 15 marks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-physics",
+                      "document_title": "ISC 2028 Physics (861) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2028-Physics.pdf",
+                      "page": 13,
+                      "section": "Paper II: Practical Work, Project Work & Practical File",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

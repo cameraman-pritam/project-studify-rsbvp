@@ -1,0 +1,975 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class09-english-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ICSE 2028 (Class IX Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ICSE (Indian Certificate of Secondary Education)",
+    "language": "English",
+    "subject_code": "01",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 200,
+    "theory_marks": 160,
+    "practical_marks": 0,
+    "internal_assessment_marks": 40,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper 1: English Language (External Theory)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "2 hours written paper."
+        },
+        {
+          "name": "Paper 1: Internal Assessment (Listening & Speaking)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "10 Listening + 10 Speaking."
+        },
+        {
+          "name": "Paper 2: Literature in English (External Theory)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "2 hours written paper."
+        },
+        {
+          "name": "Paper 2: Internal Assessment (Written Assignments)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "10 Internal + 10 External Examiner."
+        }
+      ],
+      "passing_criteria": "ICSE Group I Compulsory subject; pass mark is 33% overall; average of Paper 1 & Paper 2 reported on certificate.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "icse-2028-english",
+        "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2028-english.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "ICSE English (01) comprises two 100-mark papers (averaged for the certificate): Paper 1 Language and Paper 2 Literature (class-specific texts).",
+    "extensions": {
+      "cisce_stage": "ICSE (Classes IX-X)",
+      "cisce_group": "Group I (Compulsory)",
+      "split_paper": "English Paper 1 & Paper 2"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class09-english-paper-1-language",
+      "name": "English Paper 1: English Language",
+      "canonical_subject": "English",
+      "subject_code": "01-P1",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-english",
+          "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+          "page": 4,
+          "section": "English Paper 1: English Language",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-english-paper-1-language-composition-writing-300-350-words",
+          "name": "Composition Writing (300-350 words)",
+          "chapter_number": "Q1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Composition Writing (300-350 words)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Composition Writing (300-350 words)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-1-language-composition-writing-300-350-words-essay-genres",
+              "name": "Essay Genres",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Composition Writing (300-350 words)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-1-language-composition-writing-300-350-words-essay-genres-narrative-descriptive-argumentative-short-story-p",
+                  "name": "Narrative, Descriptive, Argumentative, Short Story & Picture Composition",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Organize coherent 300-350 word essays"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Composition Writing (300-350 words)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-1-language-letter-writing-formal-and-informal",
+          "name": "Letter Writing (Formal and Informal)",
+          "chapter_number": "Q2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Letter Writing (Formal and Informal)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Letter Writing (Formal and Informal)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-1-language-letter-writing-formal-and-informal-personal-official-correspondence",
+              "name": "Personal & Official Correspondence",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Letter Writing (Formal and Informal)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-1-language-letter-writing-formal-and-informal-personal-official-correspondence-formal-letters-informal-lett",
+                  "name": "Formal Letters & Informal Letters",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-english-paper-1-language-composition-writing-300-350-words-essay-genres-narrative-descriptive-argumentative-short-story-p"
+                  ],
+                  "learning_objectives": [
+                    "Apply CISCE prescribed format, tone, and layout"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Letter Writing (Formal and Informal)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-1-language-notice-and-email-writing",
+          "name": "Notice and Email Writing",
+          "chapter_number": "Q3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Notice and Email Writing",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Notice and Email Writing",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-1-language-notice-and-email-writing-functional-digital-print-notices",
+              "name": "Functional Digital/Print Notices",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Notice and Email Writing",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-1-language-notice-and-email-writing-functional-digital-print-notices-school-notice-formatting-formal-email",
+                  "name": "School Notice Formatting & Formal Email Writing",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Match audience and factual details concisely"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Notice and Email Writing",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-1-language-unseen-reading-comprehension-summary-writing",
+          "name": "Unseen Reading Comprehension & Summary Writing",
+          "chapter_number": "Q4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Unseen Reading Comprehension & Summary Writing",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Unseen Reading Comprehension & Summary Writing",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-1-language-unseen-reading-comprehension-summary-writing-passage-analysis-50-word-grid-summary",
+              "name": "Passage Analysis & 50-Word Grid Summary",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Unseen Reading Comprehension & Summary Writing",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-1-language-unseen-reading-comprehension-summary-writing-passage-analysis-50-word-grid-summary-vocabulary-in-co",
+                  "name": "Vocabulary in Context, Direct Inference & 50-Word Precis Summary",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Extract points cleanly within grid constraints"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Unseen Reading Comprehension & Summary Writing",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-1-language-functional-grammar-structure-and-usage",
+          "name": "Functional Grammar, Structure and Usage",
+          "chapter_number": "Q5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Functional Grammar, Structure and Usage",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Functional Grammar, Structure and Usage",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-1-language-functional-grammar-structure-and-usage-applied-grammar-transformations",
+              "name": "Applied Grammar Transformations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Functional Grammar, Structure and Usage",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-1-language-functional-grammar-structure-and-usage-applied-grammar-transformations-verb-tenses-prepositions",
+                  "name": "Verb Tenses, Prepositions, Joining Sentences & Transformation of Sentences",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Rewrite direct/indirect speech, voice, degrees, clauses"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Functional Grammar, Structure and Usage",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-1-language-internal-assessment-listening-and-speaking-skills",
+          "name": "Internal Assessment: Listening and Speaking Skills",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Listening Skills + 10 marks Speaking Skills (Internal + External Examiner).",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 6,
+                  "section": "Internal Assessment: Listening and Speaking Skills",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 6,
+              "section": "Internal Assessment: Listening and Speaking Skills",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-1-language-internal-assessment-listening-and-speaking-skills-aural-oral-communication",
+              "name": "Aural & Oral Communication",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 6,
+                  "section": "Internal Assessment: Listening and Speaking Skills",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-1-language-internal-assessment-listening-and-speaking-skills-aural-oral-communication-listening-comprehensi",
+                  "name": "Listening Comprehension Passage (300 words) & Oral Presentation with Q&A",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "3 assessments in IX / 2 in X; 10 marks each"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 6,
+                      "section": "Internal Assessment: Listening and Speaking Skills",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Paper 1: English Language",
+        "cisce_group": "Group I (Compulsory)"
+      }
+    },
+    {
+      "id": "cisce-class09-english-paper-2-literature",
+      "name": "English Paper 2: Literature in English",
+      "canonical_subject": "English",
+      "subject_code": "01-P2",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-english",
+          "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+          "page": 4,
+          "section": "English Paper 2: Literature in English",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-english-paper-2-literature-drama-julius-caesar-william-shakespeare-acts-i-ii",
+          "name": "Drama: Julius Caesar - William Shakespeare (Acts I & II)",
+          "chapter_number": "Section I",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Drama: Julius Caesar - William Shakespeare (Acts I & II)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-2-literature-drama-julius-caesar-william-shakespeare-acts-i-ii-shakespearean-drama-study",
+              "name": "Shakespearean Drama Study",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Drama: Julius Caesar - William Shakespeare (Acts I & II)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-2-literature-drama-julius-caesar-william-shakespeare-acts-i-ii-shakespearean-drama-study-julius-caesar-acts",
+                  "name": "Julius Caesar (Acts I & II) - Plot, Character & Theme Analysis",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze dramatic irony, rhetoric, and motivation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Drama: Julius Caesar - William Shakespeare (Acts I & II)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest",
+          "name": "Prose (Short Stories): Treasure Chest",
+          "chapter_number": "Section II",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Prose (Short Stories): Treasure Chest",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest-prescribed-short-stories",
+              "name": "Prescribed Short Stories",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Prose (Short Stories): Treasure Chest",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest-prescribed-short-stories-bonku-babu-s-friend-satyajit-ray",
+                  "name": "Bonku Babu's Friend - Satyajit Ray",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore theme, character, and cultural nuance"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Prose (Short Stories): Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest-prescribed-short-stories-oliver-asks-for-more-charles-dicke",
+                  "name": "Oliver Asks for More - Charles Dickens",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze social commentary and realism"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Prose (Short Stories): Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest-prescribed-short-stories-the-model-millionaire-oscar-wilde",
+                  "name": "The Model Millionaire - Oscar Wilde",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret irony and generosity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Prose (Short Stories): Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest-prescribed-short-stories-home-coming-rabindranath-tagore",
+                  "name": "Home-coming - Rabindranath Tagore",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze adolescence and pathos"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Prose (Short Stories): Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-prose-short-stories-treasure-chest-prescribed-short-stories-the-boy-who-broke-the-bank-ruskin",
+                  "name": "The Boy who Broke the Bank - Ruskin Bond",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine humour and rumour propagation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Prose (Short Stories): Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest",
+          "name": "Poetry: Treasure Chest",
+          "chapter_number": "Section III",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 4,
+              "section": "Poetry: Treasure Chest",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest-prescribed-poems",
+              "name": "Prescribed Poems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 4,
+                  "section": "Poetry: Treasure Chest",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest-prescribed-poems-the-night-mail-w-h-auden",
+                  "name": "The Night Mail - W.H. Auden",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze rhythm and imagery"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Poetry: Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest-prescribed-poems-skimbleshanks-the-railway-cat-t-s-eliot",
+                  "name": "Skimbleshanks: The Railway Cat - T.S. Eliot",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze personification and narrative tone"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Poetry: Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest-prescribed-poems-i-remember-i-remember-thomas-hood",
+                  "name": "I Remember, I Remember - Thomas Hood",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast childhood and adulthood"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Poetry: Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest-prescribed-poems-a-doctor-s-journal-entry-for-august-6-1945-vikram-seth",
+                  "name": "A Doctor's Journal Entry for August 6, 1945 - Vikram Seth",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze anti-war perspective"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Poetry: Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-english-paper-2-literature-poetry-treasure-chest-prescribed-poems-a-work-of-artifice-marge-piercy",
+                  "name": "A Work of Artifice - Marge Piercy",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret extended metaphor and feminist critique"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 4,
+                      "section": "Poetry: Treasure Chest",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-english-paper-2-literature-internal-assessment-written-assignments",
+          "name": "Internal Assessment: Written Assignments",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Subject Teacher + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 6,
+                  "section": "Internal Assessment: Written Assignments",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-english",
+              "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+              "page": 6,
+              "section": "Internal Assessment: Written Assignments",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-english-paper-2-literature-internal-assessment-written-assignments-literary-assignments",
+              "name": "Literary Assignments",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-english",
+                  "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                  "page": 6,
+                  "section": "Internal Assessment: Written Assignments",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-english-paper-2-literature-internal-assessment-written-assignments-literary-assignments-2-3-written-literary-assignments",
+                  "name": "2-3 Written Literary Assignments (Character, Theme, Socio-Cultural Background, Paraphrase)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "300-400 words each in IX; max 1500 words total in X"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-english",
+                      "document_title": "ICSE 2028 English (01) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English.pdf",
+                      "page": 6,
+                      "section": "Internal Assessment: Written Assignments",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Paper 2: Literature in English",
+        "cisce_group": "Group I (Compulsory)"
+      }
+    }
+  ]
+}

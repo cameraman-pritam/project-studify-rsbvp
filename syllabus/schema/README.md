@@ -148,14 +148,18 @@ Every `source_references[]` entry contains:
 
 | Key | Level | Boards | Type | Meaning |
 |---|---|---|---|---|
-| `semester` | Chapter / Topic / Metadata | WBCHSE | `string` / `object` | Semester assignment (`"Semester I"`, `"Semester II"`, `"Semester III"`, `"Semester IV"`) and semester-wise marks/question format. |
-| `cisce_group` | Metadata / Subject | CISCE | `string` | `"Group I"`, `"Group II"`, or `"Group III"` classification in ICSE. |
-| `split_paper` | Subject / Chapter | CISCE, WBBSE | `string` | Paper or sub-discipline identifier (e.g., `"English Paper 1 (Language)"`, `"Paper 1 (Theory)"`, `"Paper 2 (Practical)"`). |
 | `ncf_stage` | Metadata | CBSE | `string` | NEP 2020 / NCF-SE 2023 stage (`"Middle Stage"`, `"Secondary Stage"`). |
-| `ncert_textbooks` | Metadata / Subject | CBSE, UPMSP | `array<string>` | Prescribed NCERT/SCERT textbook titles. |
-| `monthly_distribution` | Chapter | UPMSP | `string` | Official month allocation from UPMSP academic calendar/syllabus PDF where stated. |
-| `programming_language` | Metadata / Subject | All (CS) | `string` | Prescribed programming language(s) (e.g., `"Python"`, `"Java"`, `"C"`, `"C++"`). |
-| `sub_papers` | Metadata | CISCE, WBBSE, WBCHSE | `array<object>` | Official paper-wise breakdown when a subject consists of multiple exam papers. |
+| `ncert_textbooks` | Metadata / Subject | CBSE | `array<string>` | Prescribed NCERT textbook titles (`Poorvi`, `Ganita Prakash`, `Curiosity`, `Exploring Society`, etc.). |
+| `cisce_stage` | Metadata | CISCE | `string` | CISCE curricular stage (`"Upper Primary"`, `"ICSE"`, `"ISC"`). |
+| `cisce_group` | Metadata / Subject | CISCE | `string` | `"Group I"`, `"Group II"`, or `"Group III"` classification in ICSE. |
+| `split_paper` | Metadata / Subject / Chapter | CISCE | `string` | Paper or sub-discipline identifier (e.g., `"English Paper 1 (Language)"`, `"Science Paper 1: Physics"`). |
+| `unit_group_weightage` | Chapter | CBSE | `object` / `string` | Shared mark allocation when an exam blueprint groups multiple chapters under one combined unit weightage. |
+| `optional_advanced_track_available` | Metadata | CBSE | `boolean` | Indicates an official NCF-aligned optional Advanced track document exists alongside Standard/Core syllabus (CBSE Class 9 Maths/Science). |
+| `optional_advanced_source` | Metadata | CBSE | `string` | Official curriculum document ID/title for the optional Advanced track. |
+| `alternative_course` | Metadata | CBSE | `object` / `string` | Alternative board course variant for the same canonical slot (e.g., CBSE Class 10 English Communicative 101 vs English Language & Literature 184; Class 11–12 English Elective 001 vs English Core 301). |
+| `course_variants` | Metadata | CBSE | `array<object>` / `object` | Parallel course levels within one subject file (e.g., CBSE Class 10 Mathematics Standard `041` and Mathematics Basic `241`). |
+| `programming_language` | Metadata / Subject | CBSE, CISCE | `string` | Prescribed programming language(s) (e.g., `"Python"`, `"Java"`). |
+| `semester`, `monthly_distribution`, `sub_papers` | Metadata / Chapter | Optional (reserved) | `string` / `array` / `object` | Reserved board extension keys supported by schema for semesterized or modular curricula. |
 
 ---
 

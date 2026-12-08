@@ -1,0 +1,1994 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class09-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 9,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ICSE 2028 (Class IX Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ICSE (Indian Certificate of Secondary Education)",
+    "language": "English",
+    "subject_code": "52",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 300,
+    "theory_marks": 240,
+    "practical_marks": 0,
+    "internal_assessment_marks": 60,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Science Paper 1: Physics (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 practical IA."
+        },
+        {
+          "name": "Science Paper 2: Chemistry (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 practical IA."
+        },
+        {
+          "name": "Science Paper 3: Biology (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 practical IA."
+        }
+      ],
+      "passing_criteria": "ICSE Group II Science; average of Papers 1, 2, 3 (out of 100) reported as Science grade.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "icse-2028-physics",
+        "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2028-physics.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "icse-2028-chemistry",
+        "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2028-chemistry.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "icse-2028-biology",
+        "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2028-biology.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "ICSE Science (52) comprises three separate 100-mark papers (Physics, Chemistry, Biology), averaged out of 100 for ICSE certification.",
+    "extensions": {
+      "cisce_stage": "ICSE (Classes IX-X)",
+      "cisce_group": "Group II",
+      "split_paper": "Physics, Chemistry, Biology (averaged for HCG/Science Group II rules)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class09-physics",
+      "name": "Science Paper 1: Physics",
+      "canonical_subject": "Science",
+      "subject_code": "52-P1",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-physics",
+          "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+          "page": 4,
+          "section": "Science Paper 1: Physics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-physics-measurements-and-experimentation",
+          "name": "Measurements and Experimentation",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 4,
+              "section": "Measurements and Experimentation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-measurements-and-experimentation-si-units-vernier-callipers-screw-gauge-simple-pendulum",
+              "name": "SI Units, Vernier Callipers, Screw Gauge & Simple Pendulum",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 4,
+                  "section": "Measurements and Experimentation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-measurements-and-experimentation-si-units-vernier-callipers-screw-gauge-simple-pendulum-international-system-of-u",
+                  "name": "International System of Units, Fundamental/Derived Units & Least Count",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Use Vernier callipers and screw gauge (zero error included)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 4,
+                      "section": "Measurements and Experimentation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-physics-measurements-and-experimentation-si-units-vernier-callipers-screw-gauge-simple-pendulum-simple-pendulum-time-peri",
+                  "name": "Simple Pendulum: Time Period T = 2*pi*sqrt(l/g) & T^2 vs l Graph",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-measurements-and-experimentation-si-units-vernier-callipers-screw-gauge-simple-pendulum-international-system-of-u"
+                  ],
+                  "learning_objectives": [
+                    "Identify effective length and seconds pendulum"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 4,
+                      "section": "Measurements and Experimentation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-motion-in-one-dimension",
+          "name": "Motion in One Dimension",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 4,
+              "section": "Motion in One Dimension",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-motion-in-one-dimension-scalars-vectors-motion-graphs-equations",
+              "name": "Scalars/Vectors, Motion Graphs & Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 4,
+                  "section": "Motion in One Dimension",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-motion-in-one-dimension-scalars-vectors-motion-graphs-equations-distance-displacement-speed-velocity-acceleration",
+                  "name": "Distance, Displacement, Speed, Velocity, Acceleration & s-t / v-t Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-measurements-and-experimentation-si-units-vernier-callipers-screw-gauge-simple-pendulum-international-system-of-u"
+                  ],
+                  "learning_objectives": [
+                    "Derive v=u+at, S=ut+1/2at^2, v^2=u^2+2aS graphically"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 4,
+                      "section": "Motion in One Dimension",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-laws-of-motion",
+          "name": "Laws of Motion",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 5,
+              "section": "Laws of Motion",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-laws-of-motion-newton-s-laws-universal-gravitation",
+              "name": "Newton's Laws & Universal Gravitation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 5,
+                  "section": "Laws of Motion",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-laws-of-motion-newton-s-laws-universal-gravitation-contact-non-contact-forces-newton-s-first-second-third-laws",
+                  "name": "Contact/Non-Contact Forces & Newton's First, Second, Third Laws",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-motion-in-one-dimension-scalars-vectors-motion-graphs-equations-distance-displacement-speed-velocity-acceleration"
+                  ],
+                  "learning_objectives": [
+                    "Relate inertia, linear momentum p=mv, F=ma, action-reaction"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 5,
+                      "section": "Laws of Motion",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-physics-laws-of-motion-newton-s-laws-universal-gravitation-gravitation-f-gm1m2-r-2-free-fall-g-mass-vs-weight",
+                  "name": "Gravitation: F=Gm1m2/r^2, Free Fall g & Mass vs Weight",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-motion-in-one-dimension-scalars-vectors-motion-graphs-equations-distance-displacement-speed-velocity-acceleration"
+                  ],
+                  "learning_objectives": [
+                    "Contrast kgf and newton; motion under gravity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 5,
+                      "section": "Laws of Motion",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-fluids",
+          "name": "Fluids",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 5,
+              "section": "Fluids",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-fluids-fluid-pressure-pascal-s-law-buoyancy-archimedes",
+              "name": "Fluid Pressure, Pascal's Law, Buoyancy & Archimedes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 5,
+                  "section": "Fluids",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-fluids-fluid-pressure-pascal-s-law-buoyancy-archimedes-fluid-pressure-p-hrhog-atmospheric-pressure-hydraulic-mach",
+                  "name": "Fluid Pressure P=hrhog, Atmospheric Pressure & Hydraulic Machines",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-motion-in-one-dimension-scalars-vectors-motion-graphs-equations-distance-displacement-speed-velocity-acceleration"
+                  ],
+                  "learning_objectives": [
+                    "Explain Barometer and Pascal's law"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 5,
+                      "section": "Fluids",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-physics-fluids-fluid-pressure-pascal-s-law-buoyancy-archimedes-upthrust-archimedes-principle-relative-density-floatation",
+                  "name": "Upthrust, Archimedes' Principle, Relative Density & Floatation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-fluids-fluid-pressure-pascal-s-law-buoyancy-archimedes-fluid-pressure-p-hrhog-atmospheric-pressure-hydraulic-mach"
+                  ],
+                  "learning_objectives": [
+                    "Verify laws of floatation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 5,
+                      "section": "Fluids",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-heat-and-energy",
+          "name": "Heat and Energy",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 6,
+              "section": "Heat and Energy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-heat-and-energy-heat-anomalous-expansion-energy-resources",
+              "name": "Heat, Anomalous Expansion & Energy Resources",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 6,
+                  "section": "Heat and Energy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-heat-and-energy-heat-anomalous-expansion-energy-resources-heat-vs-temperature-thermal-expansion-hope-s-experiment",
+                  "name": "Heat vs Temperature, Thermal Expansion & Hope's Experiment",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain aquatic survival via anomalous expansion of water (0-4 C)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 6,
+                      "section": "Heat and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-physics-heat-and-energy-heat-anomalous-expansion-energy-resources-thermometer-scales-energy-flow-in-ecosystems-renewable",
+                  "name": "Thermometer Scales, Energy Flow in Ecosystems, Renewable Sources & Global Warming",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare renewable vs non-renewable sources"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 6,
+                      "section": "Heat and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-light",
+          "name": "Light",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 6,
+              "section": "Light",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-light-plane-spherical-mirrors",
+              "name": "Plane & Spherical Mirrors",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 6,
+                  "section": "Light",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-light-plane-spherical-mirrors-laws-of-reflection-plane-mirror-images-kaleidoscope-periscope",
+                  "name": "Laws of Reflection, Plane Mirror Images, Kaleidoscope & Periscope",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace ray diagrams for inclined mirrors"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 6,
+                      "section": "Light",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-physics-light-plane-spherical-mirrors-concave-convex-mirrors-focal-length-f-r-2-ray-diagrams-magnification",
+                  "name": "Concave & Convex Mirrors: Focal Length (f=R/2), Ray Diagrams & Magnification",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-light-plane-spherical-mirrors-laws-of-reflection-plane-mirror-images-kaleidoscope-periscope"
+                  ],
+                  "learning_objectives": [
+                    "Draw principal ray constructions without mirror formula calculations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 6,
+                      "section": "Light",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-sound",
+          "name": "Sound",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 6,
+              "section": "Sound",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-sound-sound-waves-speed-ultrasonics",
+              "name": "Sound Waves, Speed & Ultrasonics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 6,
+                  "section": "Sound",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-sound-sound-waves-speed-ultrasonics-longitudinal-nature-frequency-wavelength-velocity-v-f-lambda-infrasonic-ultra",
+                  "name": "Longitudinal Nature, Frequency-Wavelength-Velocity (v=f*lambda) & Infrasonic/Ultrasonic",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast sound speed in solids/liquids/gases and light vs sound"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 7,
+                      "section": "Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-electricity-and-magnetism",
+          "name": "Electricity and Magnetism",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 7,
+              "section": "Electricity and Magnetism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-electricity-and-magnetism-simple-circuits-conductors-electromagnetism",
+              "name": "Simple Circuits, Conductors & Electromagnetism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 7,
+                  "section": "Electricity and Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-electricity-and-magnetism-simple-circuits-conductors-electromagnetism-electric-current-i-q-t-potential-difference",
+                  "name": "Electric Current I=Q/t, Potential Difference, Resistance & Circuit Symbols",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish primary vs secondary cells and closed/open circuits"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 7,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-physics-electricity-and-magnetism-simple-circuits-conductors-electromagnetism-magnetic-field-lines-earth-s-magnetic-field",
+                  "name": "Magnetic Field Lines, Earth's Magnetic Field, Electromagnet vs Bar Magnet & Electric Bell",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-physics-electricity-and-magnetism-simple-circuits-conductors-electromagnetism-electric-current-i-q-t-potential-difference"
+                  ],
+                  "learning_objectives": [
+                    "Trace magnetic field around straight conductor/solenoid"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 7,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-physics-internal-assessment-of-practical-work-physics",
+          "name": "Internal Assessment of Practical Work (Physics)",
+          "chapter_number": "IA",
+          "component_type": "practical",
+          "discipline": "Physics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Subject Teacher + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 8,
+                  "section": "Internal Assessment of Practical Work (Physics)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-physics",
+              "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+              "page": 8,
+              "section": "Internal Assessment of Practical Work (Physics)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-physics-internal-assessment-of-practical-work-physics-ten-suggested-experiments",
+              "name": "Ten Suggested Experiments",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-physics",
+                  "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                  "page": 8,
+                  "section": "Internal Assessment of Practical Work (Physics)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-physics-internal-assessment-of-practical-work-physics-ten-suggested-experiments-measurement-vernier-screw-gauge-volume-pe",
+                  "name": "Measurement (Vernier, Screw Gauge, Volume), Pendulum, Heat Transfer, Optics (Mirrors) & DC Circuits",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Maintain practical record; 10 Internal + 10 External marks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-physics",
+                      "document_title": "ICSE 2028 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/10.-Physics.pdf",
+                      "page": 8,
+                      "section": "Internal Assessment of Practical Work (Physics)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Science Paper 1: Physics",
+        "cisce_group": "Group II"
+      }
+    },
+    {
+      "id": "cisce-class09-chemistry",
+      "name": "Science Paper 2: Chemistry",
+      "canonical_subject": "Science",
+      "subject_code": "52-P2",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-chemistry",
+          "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+          "page": 4,
+          "section": "Science Paper 2: Chemistry",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-chemistry-the-language-of-chemistry",
+          "name": "The Language of Chemistry",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 4,
+              "section": "The Language of Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations",
+              "name": "Symbols, Formulae, Valency & Balancing Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 4,
+                  "section": "The Language of Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations-symbols-of-elements-radicals-chemical-fo",
+                  "name": "Symbols of Elements, Radicals, Chemical Formulae & Balancing Simple Equations",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Calculate relative atomic/molecular masses and percentage composition"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 4,
+                      "section": "The Language of Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-chemical-changes-and-reactions",
+          "name": "Chemical Changes and Reactions",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 5,
+              "section": "Chemical Changes and Reactions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-chemical-changes-and-reactions-reaction-types-energy-changes",
+              "name": "Reaction Types & Energy Changes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 5,
+                  "section": "Chemical Changes and Reactions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-chemical-changes-and-reactions-reaction-types-energy-changes-direct-combination-decomposition-displacement-doub",
+                  "name": "Direct Combination, Decomposition, Displacement, Double Decomposition & Exothermic/Endothermic",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations-symbols-of-elements-radicals-chemical-fo"
+                  ],
+                  "learning_objectives": [
+                    "Classify thermal/photochemical/electrochemical reactions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 5,
+                      "section": "Chemical Changes and Reactions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-water",
+          "name": "Water",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 5,
+              "section": "Water",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-water-solutions-solubility-crystals-water-hardness",
+              "name": "Solutions, Solubility, Crystals & Water Hardness",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 5,
+                  "section": "Water",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-water-solutions-solubility-crystals-water-hardness-universal-solvent-solubility-curves-efflorescent-deliquescen",
+                  "name": "Universal Solvent, Solubility Curves, Efflorescent/Deliquescent/Hygroscopic & Drying Agents",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations-symbols-of-elements-radicals-chemical-fo"
+                  ],
+                  "learning_objectives": [
+                    "Differentiate hydrated and anhydrous crystals"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 5,
+                      "section": "Water",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-chemistry-water-solutions-solubility-crystals-water-hardness-soft-vs-hard-water-temporary-permanent-and-removal-methods",
+                  "name": "Soft vs Hard Water (Temporary & Permanent) and Removal Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-water-solutions-solubility-crystals-water-hardness-universal-solvent-solubility-curves-efflorescent-deliquescen"
+                  ],
+                  "learning_objectives": [
+                    "Explain boiling and Na2CO3 softening"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 5,
+                      "section": "Water",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-atomic-structure-and-chemical-bonding",
+          "name": "Atomic Structure and Chemical Bonding",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 6,
+              "section": "Atomic Structure and Chemical Bonding",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-atomic-structure-and-chemical-bonding-atomic-models-bohr-distribution-bonding",
+              "name": "Atomic Models, Bohr Distribution & Bonding",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 6,
+                  "section": "Atomic Structure and Chemical Bonding",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-atomic-structure-and-chemical-bonding-atomic-models-bohr-distribution-bonding-subatomic-particles-atomic-mass-n",
+                  "name": "Subatomic Particles, Atomic/Mass Number, Isotopes (H, C, Cl) & Octet Rule",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations-symbols-of-elements-radicals-chemical-fo"
+                  ],
+                  "learning_objectives": [
+                    "Draw electronic shells (2n^2) for Z=1 to 20"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 6,
+                      "section": "Atomic Structure and Chemical Bonding",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-chemistry-atomic-structure-and-chemical-bonding-atomic-models-bohr-distribution-bonding-electrovalent-nacl-mgcl2-cao-cova",
+                  "name": "Electrovalent (NaCl, MgCl2, CaO) & Covalent (H2, Cl2, O2, N2, CH4, CCl4) Electron-Dot Structures",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-atomic-structure-and-chemical-bonding-atomic-models-bohr-distribution-bonding-subatomic-particles-atomic-mass-n"
+                  ],
+                  "learning_objectives": [
+                    "Contrast ionic and covalent bonds"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 6,
+                      "section": "Atomic Structure and Chemical Bonding",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-the-periodic-table",
+          "name": "The Periodic Table",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 6,
+              "section": "The Periodic Table",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-the-periodic-table-historical-attempts-modern-periodic-table",
+              "name": "Historical Attempts & Modern Periodic Table",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 6,
+                  "section": "The Periodic Table",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-the-periodic-table-historical-attempts-modern-periodic-table-dobereiner-s-triads-newlands-octaves-mendeleev-mod",
+                  "name": "Dobereiner's Triads, Newlands' Octaves, Mendeleev & Modern Periodic Law",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-atomic-structure-and-chemical-bonding-atomic-models-bohr-distribution-bonding-subatomic-particles-atomic-mass-n"
+                  ],
+                  "learning_objectives": [
+                    "Locate Alkali Metals, Alkaline Earths, Halogens & Noble Gases up to Period 3"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 6,
+                      "section": "The Periodic Table",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-study-of-the-first-element-hydrogen",
+          "name": "Study of the First Element - Hydrogen",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 7,
+              "section": "Study of the First Element - Hydrogen",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-study-of-the-first-element-hydrogen-hydrogen-preparation-properties-redox",
+              "name": "Hydrogen Preparation, Properties & Redox",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 7,
+                  "section": "Study of the First Element - Hydrogen",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-study-of-the-first-element-hydrogen-hydrogen-preparation-properties-redox-hydrogen-position-lab-bosch-preparati",
+                  "name": "Hydrogen Position, Lab/Bosch Preparation, Activity Series & Oxidation-Reduction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations-symbols-of-elements-radicals-chemical-fo",
+                    "cisce-class09-chemistry-atomic-structure-and-chemical-bonding-atomic-models-bohr-distribution-bonding-subatomic-particles-atomic-mass-n"
+                  ],
+                  "learning_objectives": [
+                    "Study metal reactions with cold water/steam and acids"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 7,
+                      "section": "Study of the First Element - Hydrogen",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-study-of-gas-laws",
+          "name": "Study of Gas Laws",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 7,
+              "section": "Study of Gas Laws",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-study-of-gas-laws-gas-behaviour-boyle-s-charles-ideal-gas-equation",
+              "name": "Gas Behaviour, Boyle's, Charles' & Ideal Gas Equation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 7,
+                  "section": "Study of Gas Laws",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-study-of-gas-laws-gas-behaviour-boyle-s-charles-ideal-gas-equation-boyle-s-law-charles-law-absolute-zero-kelvin",
+                  "name": "Boyle's Law, Charles' Law, Absolute Zero (Kelvin Scale) & P1V1/T1 = P2V2/T2",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve gas law numericals at STP"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 7,
+                      "section": "Study of Gas Laws",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-atmospheric-and-environmental-chemistry",
+          "name": "Atmospheric and Environmental Chemistry",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 8,
+              "section": "Atmospheric and Environmental Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-atmospheric-and-environmental-chemistry-acid-rain-global-warming-ozone-depletion",
+              "name": "Acid Rain, Global Warming & Ozone Depletion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 8,
+                  "section": "Atmospheric and Environmental Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-atmospheric-and-environmental-chemistry-acid-rain-global-warming-ozone-depletion-pollutants-acid-rain-chemistry",
+                  "name": "Pollutants, Acid Rain Chemistry, Greenhouse Effect & CFC Ozone Depletion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-chemistry-the-language-of-chemistry-symbols-formulae-valency-balancing-equations-symbols-of-elements-radicals-chemical-fo"
+                  ],
+                  "learning_objectives": [
+                    "Write equations for SO2/NOx acid formation and O3 breakdown"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 8,
+                      "section": "Atmospheric and Environmental Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-chemistry-internal-assessment-of-practical-work-chemistry",
+          "name": "Internal Assessment of Practical Work (Chemistry)",
+          "chapter_number": "IA",
+          "component_type": "practical",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 9,
+                  "section": "Internal Assessment of Practical Work (Chemistry)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-chemistry",
+              "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+              "page": 9,
+              "section": "Internal Assessment of Practical Work (Chemistry)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-chemistry-internal-assessment-of-practical-work-chemistry-laboratory-observations-qualitative-tests",
+              "name": "Laboratory Observations & Qualitative Tests",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-chemistry",
+                  "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                  "page": 9,
+                  "section": "Internal Assessment of Practical Work (Chemistry)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-chemistry-internal-assessment-of-practical-work-chemistry-laboratory-observations-qualitative-tests-action-of-heat-on-sal",
+                  "name": "Action of Heat on Salts, Flame Tests, Water Hardness & Double Displacement Reactions",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify gases (H2, O2, CO2, H2O, SO2, NH3, NO2) and cations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-chemistry",
+                      "document_title": "ICSE 2028 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/11.-Chemistry.pdf",
+                      "page": 9,
+                      "section": "Internal Assessment of Practical Work (Chemistry)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Science Paper 2: Chemistry",
+        "cisce_group": "Group II"
+      }
+    },
+    {
+      "id": "cisce-class09-biology",
+      "name": "Science Paper 3: Biology",
+      "canonical_subject": "Science",
+      "subject_code": "52-P3",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2028-biology",
+          "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+          "page": 4,
+          "section": "Science Paper 3: Biology",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class09-biology-basic-biology",
+          "name": "Basic Biology",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 4,
+              "section": "Basic Biology",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-basic-biology-cell-theory-organelles-plant-animal-tissues",
+              "name": "Cell Theory, Organelles & Plant/Animal Tissues",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 4,
+                  "section": "Basic Biology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-basic-biology-cell-theory-organelles-plant-animal-tissues-prokaryotic-vs-eukaryotic-cell-plant-vs-animal-cell-org",
+                  "name": "Prokaryotic vs Eukaryotic Cell, Plant vs Animal Cell Organelles",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe structure and function of organelles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 4,
+                      "section": "Basic Biology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-biology-basic-biology-cell-theory-organelles-plant-animal-tissues-plant-tissues-meristematic-permanent-animal-tissues-epi",
+                  "name": "Plant Tissues (Meristematic, Permanent) & Animal Tissues (Epithelial, Connective, Muscular, Nervous)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-biology-basic-biology-cell-theory-organelles-plant-animal-tissues-prokaryotic-vs-eukaryotic-cell-plant-vs-animal-cell-org"
+                  ],
+                  "learning_objectives": [
+                    "Identify location and physiological role"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 4,
+                      "section": "Basic Biology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-flowering-plants",
+          "name": "Flowering Plants",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 5,
+              "section": "Flowering Plants",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-flowering-plants-flower-structure-pollination-fertilisation",
+              "name": "Flower Structure, Pollination & Fertilisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 5,
+                  "section": "Flowering Plants",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-flowering-plants-flower-structure-pollination-fertilisation-bisexual-flower-whorls-self-cross-pollination-double",
+                  "name": "Bisexual Flower Whorls, Self/Cross Pollination & Double Fertilization",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-biology-basic-biology-cell-theory-organelles-plant-animal-tissues-prokaryotic-vs-eukaryotic-cell-plant-vs-animal-cell-org"
+                  ],
+                  "learning_objectives": [
+                    "Explain triple fusion, fruit, and seed formation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 5,
+                      "section": "Flowering Plants",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-plant-physiology",
+          "name": "Plant Physiology",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 5,
+              "section": "Plant Physiology",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-plant-physiology-seed-germination-plant-respiration",
+              "name": "Seed Germination & Plant Respiration",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 5,
+                  "section": "Plant Physiology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-plant-physiology-seed-germination-plant-respiration-bean-dicot-vs-maize-monocot-seeds-hypogeal-epigeal-germinatio",
+                  "name": "Bean (Dicot) vs Maize (Monocot) Seeds & Hypogeal/Epigeal Germination",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain conditions via experiments"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 5,
+                      "section": "Plant Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-biology-plant-physiology-seed-germination-plant-respiration-aerobic-anaerobic-respiration-in-plants-glycolysis-krebs-outl",
+                  "name": "Aerobic & Anaerobic Respiration in Plants (Glycolysis, Krebs Outline)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write respiration equations and gaseous exchange experiments"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 5,
+                      "section": "Plant Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-diversity-in-animal-kingdom",
+          "name": "Diversity in Animal Kingdom",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 5,
+              "section": "Diversity in Animal Kingdom",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-diversity-in-animal-kingdom-classification-of-non-chordates-chordates",
+              "name": "Classification of Non-Chordates & Chordates",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 5,
+                  "section": "Diversity in Animal Kingdom",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-diversity-in-animal-kingdom-classification-of-non-chordates-chordates-non-chordates-porifera-to-echinodermata-cho",
+                  "name": "Non-Chordates (Porifera to Echinodermata) & Chordates (Pisces to Mammalia)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify salient diagnostic features"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 5,
+                      "section": "Diversity in Animal Kingdom",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-economic-importance-of-bacteria-and-fungi",
+          "name": "Economic Importance of Bacteria and Fungi",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 5,
+              "section": "Economic Importance of Bacteria and Fungi",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-economic-importance-of-bacteria-and-fungi-beneficial-harmful-microbes",
+              "name": "Beneficial & Harmful Microbes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 5,
+                  "section": "Economic Importance of Bacteria and Fungi",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-economic-importance-of-bacteria-and-fungi-beneficial-harmful-microbes-bacteria-in-medicine-nitrogen-cycle-industr",
+                  "name": "Bacteria in Medicine/Nitrogen Cycle/Industry & Fungi in Breweries/Bakeries/Mushrooms",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast useful roles with food spoilage and diseases"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 5,
+                      "section": "Economic Importance of Bacteria and Fungi",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-human-anatomy-and-physiology",
+          "name": "Human Anatomy and Physiology",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 6,
+              "section": "Human Anatomy and Physiology",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-human-anatomy-and-physiology-nutrition-teeth-digestive-system",
+              "name": "Nutrition, Teeth & Digestive System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 6,
+                  "section": "Human Anatomy and Physiology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-human-anatomy-and-physiology-nutrition-teeth-digestive-system-balanced-diet-deficiency-diseases-dentition-human-a",
+                  "name": "Balanced Diet, Deficiency Diseases, Dentition & Human Alimentary Canal",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class09-biology-basic-biology-cell-theory-organelles-plant-animal-tissues-prokaryotic-vs-eukaryotic-cell-plant-vs-animal-cell-org"
+                  ],
+                  "learning_objectives": [
+                    "Trace digestive enzymes and absorption"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 6,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class09-biology-human-anatomy-and-physiology-skeleton-skin-respiratory-system",
+              "name": "Skeleton, Skin & Respiratory System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 6,
+                  "section": "Human Anatomy and Physiology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-human-anatomy-and-physiology-skeleton-skin-respiratory-system-axial-appendicular-skeleton-synovial-joints",
+                  "name": "Axial/Appendicular Skeleton & Synovial Joints",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify bone and joint types"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 6,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class09-biology-human-anatomy-and-physiology-skeleton-skin-respiratory-system-structure-functions-of-skin-thermoregulation-respir",
+                  "name": "Structure/Functions of Skin (Thermoregulation) & Respiratory Mechanism",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain pulmonary volumes, tissue respiration, hypoxia"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 6,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-health-and-hygiene",
+          "name": "Health and Hygiene",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 7,
+              "section": "Health and Hygiene",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-health-and-hygiene-hygiene-pathogens-first-aid-waste-management",
+              "name": "Hygiene, Pathogens, First Aid & Waste Management",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 7,
+                  "section": "Health and Hygiene",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-health-and-hygiene-hygiene-pathogens-first-aid-waste-management-personal-public-hygiene-vector-diseases-immune-fi",
+                  "name": "Personal/Public Hygiene, Vector Diseases, Immune First Aid & Safe Waste Disposal",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Study dumping, incineration, composting, scrubbers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 7,
+                      "section": "Health and Hygiene",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class09-biology-internal-assessment-of-practical-work-biology",
+          "name": "Internal Assessment of Practical Work (Biology)",
+          "chapter_number": "IA",
+          "component_type": "practical",
+          "discipline": "Biology",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 7,
+                  "section": "Internal Assessment of Practical Work (Biology)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2028-biology",
+              "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+              "page": 7,
+              "section": "Internal Assessment of Practical Work (Biology)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class09-biology-internal-assessment-of-practical-work-biology-plant-animal-laboratory-specimens",
+              "name": "Plant & Animal Laboratory Specimens",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2028-biology",
+                  "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                  "page": 8,
+                  "section": "Internal Assessment of Practical Work (Biology)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class09-biology-internal-assessment-of-practical-work-biology-plant-animal-laboratory-specimens-onion-peel-cheek-cells-hibiscus-d",
+                  "name": "Onion Peel, Cheek Cells, Hibiscus Dissection, Bean/Maize Germination & Food Tests (Starch, Sugar, Protein, Fat)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify specimens and organ models"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2028-biology",
+                      "document_title": "ICSE 2028 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Internal Assessment of Practical Work (Biology)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Science Paper 3: Biology",
+        "cisce_group": "Group II"
+      }
+    }
+  ]
+}

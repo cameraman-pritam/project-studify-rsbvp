@@ -1,0 +1,1046 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class12-computer-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2027",
+    "publication_year": "2025",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "868",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": 0,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Paper I Theory (Sections A, B, C - 3h)",
+          "component_type": "theory",
+          "marks": 70,
+          "notes": "Section A compulsory; Section B & C algorithmic Java/Data Structures."
+        },
+        {
+          "name": "Paper II Practical (3h) & Continuous Work File",
+          "component_type": "practical",
+          "marks": 30,
+          "notes": "15m Continuous File (10 Internal + 5 Visiting) + 15m Terminal Java Exam."
+        }
+      ],
+      "passing_criteria": "ISC elective Computer Science (868); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2027-computer-science",
+        "document_title": "ISC 2027 Computer Science (868) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2027-computer-science.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)",
+      "programming_language": "Java"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class12-computer-science",
+      "name": "Computer Science (868)",
+      "canonical_subject": "Computer Science",
+      "subject_code": "868",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": 0,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2027-computer-science",
+          "document_title": "ISC 2027 Computer Science (868) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+          "page": 10,
+          "section": "Computer Science (868)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class12-computer-science-boolean-algebra",
+          "name": "Boolean Algebra",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Section A: Hardware",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 10,
+              "section": "Boolean Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-boolean-algebra-propositional-logic-boolean-simplification",
+              "name": "Propositional Logic & Boolean Simplification",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 10,
+                  "section": "Boolean Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-boolean-algebra-propositional-logic-boolean-simplification-well-formed-formulae-truth-tables-equivalence",
+                  "name": "Well-Formed Formulae, Truth Tables, Equivalence Laws, Converse/Inverse/Contrapositive & Modus Ponens",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Prove validity and satisfiability"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 10,
+                      "section": "Boolean Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-computer-science-boolean-algebra-propositional-logic-boolean-simplification-boolean-postulates-de-morgan-s-laws-minterms",
+                  "name": "Boolean Postulates, De Morgan's Laws, Minterms/Maxterms, Canonical SOP/POS & 4-Variable Karnaugh Maps",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-boolean-algebra-propositional-logic-boolean-simplification-well-formed-formulae-truth-tables-equivalence"
+                  ],
+                  "learning_objectives": [
+                    "Minimize logic functions via K-maps"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 10,
+                      "section": "Boolean Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-computer-hardware",
+          "name": "Computer Hardware",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Section A: Hardware",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 10,
+              "section": "Computer Hardware",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-computer-hardware-logic-gates-combinational-circuits",
+              "name": "Logic Gates & Combinational Circuits",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 10,
+                  "section": "Computer Hardware",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-computer-hardware-logic-gates-combinational-circuits-elementary-gates-nand-nor-universal-gate-realisatio",
+                  "name": "Elementary Gates, NAND/NOR Universal Gate Realisation, Half/Full Adders, Encoders, Decoders & Multiplexers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-boolean-algebra-propositional-logic-boolean-simplification-well-formed-formulae-truth-tables-equivalence"
+                  ],
+                  "learning_objectives": [
+                    "Design switching circuits from Boolean expressions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 10,
+                      "section": "Computer Hardware",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-implementation-of-algorithms-to-solve-problems",
+          "name": "Implementation of Algorithms to Solve Problems",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 10,
+              "section": "Implementation of Algorithms to Solve Problems",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-implementation-of-algorithms-to-solve-problems-algorithmic-lab-practice",
+              "name": "Algorithmic Lab Practice",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 10,
+                  "section": "Implementation of Algorithms to Solve Problems",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-implementation-of-algorithms-to-solve-problems-algorithmic-lab-practice-algorithm-design-correctness-ver",
+                  "name": "Algorithm Design, Correctness Verification, Implementation & Debugging in Java",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice concurrent lab assignments"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 10,
+                      "section": "Implementation of Algorithms to Solve Problems",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-programming-in-java-review-of-class-xi",
+          "name": "Programming in Java (Review of Class XI)",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Programming in Java (Review of Class XI)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving",
+              "name": "Review & Higher-Order Java Problem Solving",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Programming in Java (Review of Class XI)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble",
+                  "name": "Consolidated Java Problem Solving Using Classes and Data Structures",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Synthesize earlier Java constructs"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Programming in Java (Review of Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-objects",
+          "name": "Objects",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Objects",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-objects-objects-constructors-scanner-stringtokenizer-i-o",
+              "name": "Objects, Constructors & Scanner/StringTokenizer I/O",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Objects",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-objects-objects-constructors-scanner-stringtokenizer-i-o-real-world-object-modeling-constructors-jdk-sca",
+                  "name": "Real-World Object Modeling, Constructors, JDK Scanner & StringTokenizer",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Handle token streams and input exceptions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Objects",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-primitive-values-wrapper-classes-types-and-casting",
+          "name": "Primitive Values, Wrapper Classes, Types and Casting",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Primitive Values, Wrapper Classes, Types and Casting",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-primitive-values-wrapper-classes-types-and-casting-primitives-wrappers-type-conversion",
+              "name": "Primitives, Wrappers & Type Conversion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Primitive Values, Wrapper Classes, Types and Casting",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-primitive-values-wrapper-classes-types-and-casting-primitives-wrappers-type-conversion-primitive-data-ty",
+                  "name": "Primitive Data Types, Wrapper Classes & User-Defined vs Automatic Casting",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Apply coercion safely"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Primitive Values, Wrapper Classes, Types and Casting",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-variables-and-expressions",
+          "name": "Variables and Expressions",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Variables and Expressions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-variables-and-expressions-constants-operators-precedence",
+              "name": "Constants, Operators & Precedence",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Variables and Expressions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-variables-and-expressions-constants-operators-precedence-final-constants-operators-associativity-precede",
+                  "name": "final Constants, Operators, Associativity, Precedence & Assignment",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Evaluate complex expressions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Variables and Expressions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-statements-and-scope",
+          "name": "Statements and Scope",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Statements and Scope",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-statements-and-scope-branching-looping-scope",
+              "name": "Branching, Looping & Scope",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Statements and Scope",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-statements-and-scope-branching-looping-scope-conditional-iterative-constructs-lexical-variable-scope",
+                  "name": "Conditional/Iterative Constructs & Lexical Variable Scope",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Control program flow cleanly"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Statements and Scope",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-methods",
+          "name": "Methods",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Methods",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-methods-abstraction-static-this-keyword",
+              "name": "Abstraction, Static & 'this' Keyword",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Methods",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-methods-abstraction-static-this-keyword-method-abstractions-primitive-vs-object-arguments-static-members",
+                  "name": "Method Abstractions, Primitive vs Object Arguments, static Members & this Operator",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Solve algebraic/numerical problems via methods"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Methods",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-arrays-and-strings",
+          "name": "Arrays and Strings",
+          "chapter_number": "10",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Arrays and Strings",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-arrays-and-strings-address-calculation-sorting-stringbuffer",
+              "name": "Address Calculation, Sorting & StringBuffer",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Arrays and Strings",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-arrays-and-strings-address-calculation-sorting-stringbuffer-1d-2d-arrays-row-major-column-major-address",
+                  "name": "1D/2D Arrays (Row-Major & Column-Major Address Formulas), Bubble/Selection/Insertion Sort & String/StringBuffer",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Implement linear/matrix/string algorithms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Arrays and Strings",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-recursion",
+          "name": "Recursion",
+          "chapter_number": "11",
+          "component_type": "theory",
+          "discipline": "Section B: Java",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 11,
+              "section": "Recursion",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-recursion-base-case-recursive-decomposition",
+              "name": "Base Case & Recursive Decomposition",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 11,
+                  "section": "Recursion",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-recursion-base-case-recursive-decomposition-recursive-methods-factorial-gcd-binary-search-base-conversio",
+                  "name": "Recursive Methods (Factorial, GCD, Binary Search, Base Conversions & Tower of Hanoi)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Contrast recursive elegance vs iteration"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 11,
+                      "section": "Recursion",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-inheritance-interfaces-and-polymorphism",
+          "name": "Inheritance, Interfaces and Polymorphism",
+          "chapter_number": "12",
+          "component_type": "theory",
+          "discipline": "Section C: Data Structures & OOP",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 12,
+              "section": "Inheritance, Interfaces and Polymorphism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-inheritance-interfaces-and-polymorphism-oop-reuse-dynamic-binding",
+              "name": "OOP Reuse & Dynamic Binding",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 12,
+                  "section": "Inheritance, Interfaces and Polymorphism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-inheritance-interfaces-and-polymorphism-oop-reuse-dynamic-binding-single-inheritance-method-overriding-a",
+                  "name": "Single Inheritance, Method Overriding, Abstract Classes, Object Class, protected Visibility & Dynamic Binding",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Model specialization hierarchies"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 12,
+                      "section": "Inheritance, Interfaces and Polymorphism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-computer-science-inheritance-interfaces-and-polymorphism-oop-reuse-dynamic-binding-java-interfaces-vs-abstract-method-con",
+                  "name": "Java Interfaces vs Abstract Method Contracts",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Implement multiple-behaviour interfaces"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 12,
+                      "section": "Inheritance, Interfaces and Polymorphism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-data-structures",
+          "name": "Data Structures",
+          "chapter_number": "13",
+          "component_type": "theory",
+          "discipline": "Section C: Data Structures & OOP",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 12,
+              "section": "Data Structures",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-data-structures-linear-hierarchical-adts",
+              "name": "Linear & Hierarchical ADTs",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 12,
+                  "section": "Data Structures",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-data-structures-linear-hierarchical-adts-stack-queue-circular-queue-dequeue-infix-to-prefix-postfix-conv",
+                  "name": "Stack, Queue, Circular Queue, Dequeue & Infix-to-Prefix/Postfix Conversion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Implement linear ADTs via classes and Java interfaces"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 12,
+                      "section": "Data Structures",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class12-computer-science-data-structures-linear-hierarchical-adts-singly-linked-list-insert-delete-reverse-binary-trees-pre-in-po",
+                  "name": "Singly Linked List (Insert, Delete, Reverse) & Binary Trees (Pre/In/Post-Order Traversals)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Compute tree height, depth, level, size, degree"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 12,
+                      "section": "Data Structures",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-complexity-and-big-o-notation",
+          "name": "Complexity and Big O Notation",
+          "chapter_number": "14",
+          "component_type": "theory",
+          "discipline": "Section C: Data Structures & OOP",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 12,
+              "section": "Complexity and Big O Notation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-complexity-and-big-o-notation-asymptotic-analysis",
+              "name": "Asymptotic Analysis",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 12,
+                  "section": "Complexity and Big O Notation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-complexity-and-big-o-notation-asymptotic-analysis-best-average-worst-cases-dominant-term-big-o-analysis",
+                  "name": "Best/Average/Worst Cases, Dominant Term & Big-O Analysis of Searching and Sorting Algorithms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class12-computer-science-programming-in-java-review-of-class-xi-review-higher-order-java-problem-solving-consolidated-java-proble"
+                  ],
+                  "learning_objectives": [
+                    "Analyze input-size scaling"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 12,
+                      "section": "Complexity and Big O Notation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class12-computer-science-paper-ii-practical-30-marks",
+          "name": "Paper II: Practical (30 Marks)",
+          "chapter_number": "II",
+          "component_type": "practical",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 30,
+              "total_exam_marks": 100,
+              "weightage_percent": 30.0,
+              "status": "officially_verified",
+              "notes": "15m Continuous Lab File (10 Internal + 5 Visiting Examiner) + 15m Terminal Java Execution.",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 12,
+                  "section": "Paper II: Practical (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2027-computer-science",
+              "document_title": "ISC 2027 Computer Science (868) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+              "page": 12,
+              "section": "Paper II: Practical (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class12-computer-science-paper-ii-practical-30-marks-planning-session-90m-java-execution-session-90m",
+              "name": "Planning Session (90m) + Java Execution Session (90m)",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "isc-2027-computer-science",
+                  "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                  "page": 12,
+                  "section": "Paper II: Practical (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class12-computer-science-paper-ii-practical-30-marks-planning-session-90m-java-execution-session-90m-minimum-25-annual-java-assig",
+                  "name": "Minimum 25 Annual Java Assignments (15m: 10 Internal + 5 Visiting Examiner) & Terminal Java Problem (15m)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Algorithm 3m + Code/Doc 7m + Hard Copy 2m + Output 3m"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2027-computer-science",
+                      "document_title": "ISC 2027 Computer Science (868) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
+                      "page": 12,
+                      "section": "Paper II: Practical (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "programming_language": "Java (JDK 6+, BlueJ recommended)"
+      }
+    }
+  ]
+}

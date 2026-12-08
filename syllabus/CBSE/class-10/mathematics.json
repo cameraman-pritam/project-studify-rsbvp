@@ -1,0 +1,1128 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class10-mathematics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Secondary School Examination (AISSE)",
+    "language": "English",
+    "subject_code": "041 / 241",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination",
+          "component_type": "theory",
+          "marks": 80,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Pen Paper Test & Multiple Assessment (5+5)",
+          "component_type": "internal_assessment",
+          "marks": 10
+        },
+        {
+          "name": "Portfolio",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Lab Practical",
+          "component_type": "practical",
+          "marks": 5
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class10-mathematics-2026-27",
+        "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-10-mathematics-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Mathematics - Textbook for Class X (NCERT)"
+      ],
+      "course_variants": {
+        "standard_041": {
+          "remembering_understanding": 43,
+          "applying": 19,
+          "analysing_evaluating_creating": 18
+        },
+        "basic_241": {
+          "remembering_understanding": 60,
+          "applying": 12,
+          "analysing_evaluating_creating": 8
+        }
+      }
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class10-mathematics",
+      "name": "Mathematics (Standard 041 / Basic 241)",
+      "canonical_subject": "Mathematics",
+      "subject_code": "041 / 241",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class10-mathematics-2026-27",
+          "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class10-mathematics-number-systems",
+          "name": "Number Systems",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Number Systems",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 80,
+              "weightage_percent": 7.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "Number Systems",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 3,
+              "section": "Number Systems",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-number-systems-real-numbers",
+              "name": "Real Numbers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "Number Systems",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-number-systems-real-numbers-fundamental-theorem-of-arithmetic",
+                  "name": "Fundamental Theorem of Arithmetic",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply prime factorisation uniqueness to HCF/LCM and real-life contexts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "Number Systems",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-number-systems-real-numbers-proofs-of-irrationality-of-sqrt-2-sqrt-3-sqrt-5",
+                  "name": "Proofs of Irrationality of sqrt(2), sqrt(3), sqrt(5)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-number-systems-real-numbers-fundamental-theorem-of-arithmetic"
+                  ],
+                  "learning_objectives": [
+                    "Prove irrationality of radicals algebraically."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "Number Systems",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Algebra",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 3,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-algebra-polynomials",
+              "name": "Polynomials",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-algebra-polynomials-zeros-of-a-polynomial-graphical-algebraic",
+                  "name": "Zeros of a Polynomial (Graphical & Algebraic)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Relate graph x-intercepts to zeros of polynomials."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-algebra-polynomials-relationship-between-zeros-and-coefficients-of-quadratic-polynomials",
+                  "name": "Relationship Between Zeros and Coefficients of Quadratic Polynomials",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-algebra-polynomials-zeros-of-a-polynomial-graphical-algebraic"
+                  ],
+                  "learning_objectives": [
+                    "Verify sum and product of zeros formulas."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-algebra-pair-of-linear-equations-in-two-variables",
+              "name": "Pair of Linear Equations in Two Variables",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-algebra-pair-of-linear-equations-in-two-variables-graphical-method-and-algebraic-conditions-for-consistency-in",
+                  "name": "Graphical Method and Algebraic Conditions for Consistency/Inconsistency",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Determine unique, infinite, or no solution using a1/a2, b1/b2, c1/c2."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-algebra-pair-of-linear-equations-in-two-variables-algebraic-solution-by-substitution-and-elimination-situation",
+                  "name": "Algebraic Solution by Substitution and Elimination; Situational Problems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-algebra-pair-of-linear-equations-in-two-variables-graphical-method-and-algebraic-conditions-for-consistency-in"
+                  ],
+                  "learning_objectives": [
+                    "Solve linear systems and model contextual problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-algebra-quadratic-equations",
+              "name": "Quadratic Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-algebra-quadratic-equations-standard-form-ax-2-bx-c-0-and-solution-by-factorisation-quadratic-formula",
+                  "name": "Standard Form ax^2 + bx + c = 0 and Solution by Factorisation & Quadratic Formula",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-algebra-polynomials-zeros-of-a-polynomial-graphical-algebraic"
+                  ],
+                  "learning_objectives": [
+                    "Find real roots of quadratic equations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-algebra-quadratic-equations-discriminant-and-nature-of-roots-situational-problems",
+                  "name": "Discriminant and Nature of Roots; Situational Problems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-algebra-quadratic-equations-standard-form-ax-2-bx-c-0-and-solution-by-factorisation-quadratic-formula"
+                  ],
+                  "learning_objectives": [
+                    "Use b^2 - 4ac to classify real/equal/no real roots."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-algebra-arithmetic-progressions",
+              "name": "Arithmetic Progressions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-algebra-arithmetic-progressions-motivation-nth-term-and-sum-of-first-n-terms-of-an-ap",
+                  "name": "Motivation, nth Term, and Sum of First n Terms of an AP",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Derive a_n and S_n and solve daily-life problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-coordinate-geometry",
+          "name": "Coordinate Geometry",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Coordinate Geometry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 6,
+              "total_exam_marks": 80,
+              "weightage_percent": 7.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 5,
+              "section": "Coordinate Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-coordinate-geometry-coordinate-geometry",
+              "name": "Coordinate Geometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Coordinate Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-coordinate-geometry-coordinate-geometry-distance-formula",
+                  "name": "Distance Formula",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute distance between two points in Cartesian plane."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-coordinate-geometry-coordinate-geometry-section-formula-internal-division",
+                  "name": "Section Formula (Internal Division)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-coordinate-geometry-coordinate-geometry-distance-formula"
+                  ],
+                  "learning_objectives": [
+                    "Find coordinates dividing a segment in ratio m:n internally."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Coordinate Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-geometry",
+          "name": "Geometry",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Geometry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 15,
+              "total_exam_marks": 80,
+              "weightage_percent": 18.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 5,
+              "section": "Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-geometry-triangles",
+              "name": "Triangles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-geometry-triangles-basic-proportionality-theorem-thales-theorem-and-converse",
+                  "name": "Basic Proportionality Theorem (Thales' Theorem) and Converse",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Prove BPT and apply its converse."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-geometry-triangles-criteria-for-similarity-of-triangles-aaa-sss-sas",
+                  "name": "Criteria for Similarity of Triangles (AAA, SSS, SAS)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-geometry-triangles-basic-proportionality-theorem-thales-theorem-and-converse"
+                  ],
+                  "learning_objectives": [
+                    "Prove similarity of triangles and solve geometric riders."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-geometry-circles",
+              "name": "Circles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-geometry-circles-tangent-perpendicular-to-radius-at-point-of-contact-proof",
+                  "name": "Tangent Perpendicular to Radius at Point of Contact (Proof)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Prove radius-tangent perpendicularity theorem."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-mathematics-geometry-circles-equal-lengths-of-tangents-from-an-external-point-proof",
+                  "name": "Equal Lengths of Tangents from an External Point (Proof)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-geometry-circles-tangent-perpendicular-to-radius-at-point-of-contact-proof"
+                  ],
+                  "learning_objectives": [
+                    "Prove and apply two-tangent theorem."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-trigonometry",
+          "name": "Trigonometry",
+          "chapter_number": "Unit V",
+          "component_type": "theory",
+          "discipline": "Trigonometry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 12,
+              "total_exam_marks": 80,
+              "weightage_percent": 15.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Trigonometry",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 6,
+              "section": "Trigonometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-trigonometry-introduction-to-trigonometry",
+              "name": "Introduction to Trigonometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Trigonometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-trigonometry-introduction-to-trigonometry-trigonometric-ratios-of-an-acute-angle-standard-angles-0-30-45-60-90",
+                  "name": "Trigonometric Ratios of an Acute Angle & Standard Angles (0, 30, 45, 60, 90 deg)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-geometry-triangles-basic-proportionality-theorem-thales-theorem-and-converse"
+                  ],
+                  "learning_objectives": [
+                    "Define and evaluate sin, cos, tan, cosec, sec, cot."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Trigonometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-trigonometry-trigonometric-identities",
+              "name": "Trigonometric Identities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Trigonometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-trigonometry-trigonometric-identities-proof-and-applications-of-sin-2-a-cos-2-a-1",
+                  "name": "Proof and Applications of sin^2(A) + cos^2(A) = 1",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-trigonometry-introduction-to-trigonometry-trigonometric-ratios-of-an-acute-angle-standard-angles-0-30-45-60-90"
+                  ],
+                  "learning_objectives": [
+                    "Prove and simplify trigonometric identities."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Trigonometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-trigonometry-heights-and-distances",
+              "name": "Heights and Distances",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Trigonometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-trigonometry-heights-and-distances-angle-of-elevation-and-depression-30-45-60-deg-up-to-2-right-triangles",
+                  "name": "Angle of Elevation and Depression (30, 45, 60 deg; up to 2 Right Triangles)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-trigonometry-introduction-to-trigonometry-trigonometric-ratios-of-an-acute-angle-standard-angles-0-30-45-60-90"
+                  ],
+                  "learning_objectives": [
+                    "Solve real-world heights and distances problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Trigonometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-mensuration",
+          "name": "Mensuration",
+          "chapter_number": "Unit VI",
+          "component_type": "theory",
+          "discipline": "Mensuration",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 80,
+              "weightage_percent": 12.5,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 7,
+              "section": "Mensuration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-mensuration-areas-related-to-circles",
+              "name": "Areas Related to Circles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-mensuration-areas-related-to-circles-area-and-perimeter-of-sectors-and-segments-central-angles-60-90-120-deg",
+                  "name": "Area and Perimeter of Sectors and Segments (Central Angles 60, 90, 120 deg)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class10-mathematics-geometry-circles-tangent-perpendicular-to-radius-at-point-of-contact-proof"
+                  ],
+                  "learning_objectives": [
+                    "Compute sector and segment areas."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 7,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-mensuration-surface-areas-and-volumes",
+              "name": "Surface Areas and Volumes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-mensuration-surface-areas-and-volumes-surface-areas-and-volumes-of-combinations-of-cubes-cuboids-spheres-hemis",
+                  "name": "Surface Areas and Volumes of Combinations of Cubes, Cuboids, Spheres, Hemispheres, Cylinders, Cones",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate surface areas and volumes of combined 3-D solids."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 7,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-statistics-and-probability",
+          "name": "Statistics and Probability",
+          "chapter_number": "Unit VII",
+          "component_type": "theory",
+          "discipline": "Statistics and Probability",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 11,
+              "total_exam_marks": 80,
+              "weightage_percent": 13.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 7,
+              "section": "Statistics and Probability",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-statistics-and-probability-statistics",
+              "name": "Statistics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-statistics-and-probability-statistics-mean-direct-assumed-mean-step-deviation-median-and-mode-of-grouped-data",
+                  "name": "Mean (Direct, Assumed Mean, Step Deviation), Median, and Mode of Grouped Data",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute central tendency measures for grouped frequency distributions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 7,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-mathematics-statistics-and-probability-probability",
+              "name": "Probability",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Statistics and Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-statistics-and-probability-probability-classical-definition-of-probability-and-simple-event-problems",
+                  "name": "Classical Definition of Probability and Simple Event Problems",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Determine probabilities of simple everyday events."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 7,
+                      "section": "Statistics and Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-mathematics-mathematics-lab-practicals-portfolio",
+          "name": "Mathematics Lab Practicals & Portfolio",
+          "chapter_number": "Internal Assessment",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class10-mathematics-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+              "page": 8,
+              "section": "Mathematics Lab Practicals & Portfolio",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-mathematics-mathematics-lab-practicals-portfolio-lab-activities",
+              "name": "Lab Activities",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-mathematics-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                  "page": 8,
+                  "section": "Mathematics Lab Practicals & Portfolio",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-mathematics-mathematics-lab-practicals-portfolio-lab-activities-secondary-stage-ncert-mathematics-lab-manual-activities-5",
+                  "name": "Secondary Stage NCERT Mathematics Lab Manual Activities (5 marks)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform prescribed practical math activities."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-mathematics-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Mathematics Standard (041) & Basic (241) Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+                      "page": 8,
+                      "section": "Mathematics Lab Practicals & Portfolio",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

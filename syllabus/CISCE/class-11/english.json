@@ -1,0 +1,917 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class11-english-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ISC 2028 (Class XI Cohort, AY 2026-27)",
+    "publication_year": "2026",
+    "examination": "ISC (Indian School Certificate)",
+    "language": "English",
+    "subject_code": "801",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 200,
+    "theory_marks": 160,
+    "practical_marks": 0,
+    "internal_assessment_marks": 40,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "English Language Paper I (Theory 3h)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "20+25+15+20 = 80 marks."
+        },
+        {
+          "name": "English Language Paper II (Project Work)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "5 Listening + 5 Speaking + 10 Writing."
+        },
+        {
+          "name": "Literature in English Paper I (Theory 3h)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "Drama + Prism Prose + Rhapsody Poetry."
+        },
+        {
+          "name": "Literature in English Paper II (Project Work)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "1000-1500 word critical literary assignment."
+        }
+      ],
+      "passing_criteria": "Compulsory ISC subject (801); pass mark 35%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "isc-2028-english",
+        "document_title": "ISC 2028 English (801) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+        "local_path": "syllabus/sources/CISCE/isc-2028-english.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "ISC English (801) comprises English Language and Literature in English (100 marks each; averaged on ISC certificate).",
+    "extensions": {
+      "cisce_stage": "ISC (Classes XI-XII)",
+      "split_paper": "English Language & Literature in English"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class11-english-language",
+      "name": "English Language (801)",
+      "canonical_subject": "English",
+      "subject_code": "801-P1",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2028-english",
+          "document_title": "ISC 2028 English (801) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+          "page": 4,
+          "section": "English Language (801)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class11-english-language-composition-writing-400-450-words",
+          "name": "Composition Writing (400-450 words)",
+          "chapter_number": "Q1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Composition Writing (400-450 words)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 4,
+              "section": "Composition Writing (400-450 words)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-english-language-composition-writing-400-450-words-extended-essay-writing",
+              "name": "Extended Essay Writing",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Composition Writing (400-450 words)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-english-language-composition-writing-400-450-words-extended-essay-writing-narrative-descriptive-discursive-argumentative",
+                  "name": "Narrative, Descriptive, Discursive, Argumentative, Reflective & Short Story Essays",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Synthesize arguments in 400-450 words"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 4,
+                      "section": "Composition Writing (400-450 words)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-english-language-directed-writing-proposal-writing",
+          "name": "Directed Writing & Proposal Writing",
+          "chapter_number": "Q2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 25,
+              "total_exam_marks": 80,
+              "weightage_percent": 31.25,
+              "status": "officially_verified",
+              "notes": "15 marks Directed Writing + 10 marks Proposal Writing = 25 marks.",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Directed Writing & Proposal Writing",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 4,
+              "section": "Directed Writing & Proposal Writing",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-english-language-directed-writing-proposal-writing-structured-writing-tasks",
+              "name": "Structured Writing Tasks",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Directed Writing & Proposal Writing",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-english-language-directed-writing-proposal-writing-structured-writing-tasks-directed-writing-article-book-film-review-new",
+                  "name": "Directed Writing: Article, Book/Film Review, Newspaper Report, Speech, SOP/Personal Profile",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class11-english-language-composition-writing-400-450-words-extended-essay-writing-narrative-descriptive-discursive-argumentative"
+                  ],
+                  "learning_objectives": [
+                    "Amplify given points accurately (300 words)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 4,
+                      "section": "Directed Writing & Proposal Writing",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-english-language-directed-writing-proposal-writing-structured-writing-tasks-proposal-writing-heading-statement-of-purpose",
+                  "name": "Proposal Writing (Heading, Statement of Purpose/Objectives, List of Measures)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Follow ISC formal proposal rubric (150 words)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 4,
+                      "section": "Directed Writing & Proposal Writing",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-english-language-short-answer-grammar-questions",
+          "name": "Short-Answer Grammar Questions",
+          "chapter_number": "Q3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 15,
+              "total_exam_marks": 80,
+              "weightage_percent": 18.75,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Short-Answer Grammar Questions",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 4,
+              "section": "Short-Answer Grammar Questions",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-english-language-short-answer-grammar-questions-transformation-phrasal-verbs-tenses",
+              "name": "Transformation, Phrasal Verbs & Tenses",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Short-Answer Grammar Questions",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-english-language-short-answer-grammar-questions-transformation-phrasal-verbs-tenses-sentence-transformation-phrasal-verbs",
+                  "name": "Sentence Transformation, Phrasal Verbs/Prepositions & Appropriate Verb Forms",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Preserve sentence meaning accurately"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 4,
+                      "section": "Short-Answer Grammar Questions",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-english-language-reading-comprehension-precis-summary",
+          "name": "Reading Comprehension & Precis Summary",
+          "chapter_number": "Q4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Reading Comprehension & Precis Summary",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 4,
+              "section": "Reading Comprehension & Precis Summary",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-english-language-reading-comprehension-precis-summary-unseen-prose-analysis-100-word-summary",
+              "name": "Unseen Prose Analysis & 100-Word Summary",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 4,
+                  "section": "Reading Comprehension & Precis Summary",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-english-language-reading-comprehension-precis-summary-unseen-prose-analysis-100-word-summary-contextual-vocabulary-infere",
+                  "name": "Contextual Vocabulary, Inference & 100-Word Grid Summary",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Summarize specific prose arguments"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 4,
+                      "section": "Reading Comprehension & Precis Summary",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-english-language-paper-ii-project-work-listening-speaking-writing-skills",
+          "name": "Paper II: Project Work (Listening, Speaking & Writing Skills)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "5m Listening + 5m Speaking + 10m Writing Skills (Visiting Examiner in XII).",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 5,
+                  "section": "Paper II: Project Work (Listening, Speaking & Writing Skills)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 5,
+              "section": "Paper II: Project Work (Listening, Speaking & Writing Skills)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-english-language-paper-ii-project-work-listening-speaking-writing-skills-aural-oral-500-word-written-evaluation",
+              "name": "Aural, Oral & 500-Word Written Evaluation",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 6,
+                  "section": "Paper II: Project Work (Listening, Speaking & Writing Skills)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-english-language-paper-ii-project-work-listening-speaking-writing-skills-aural-oral-500-word-written-evaluation-listening-compre",
+                  "name": "Listening Comprehension (5m), Oral Presentation (5m) & 500-Word Writing Assignment (10m)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "In Class XII: Internal Teacher (10) + Visiting Examiner (10)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 7,
+                      "section": "Paper II: Project Work (Listening, Speaking & Writing Skills)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "English Language (801)"
+      }
+    },
+    {
+      "id": "cisce-class11-literature-in-english",
+      "name": "Literature in English (801)",
+      "canonical_subject": "English",
+      "subject_code": "801-P2",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "isc-2028-english",
+          "document_title": "ISC 2028 English (801) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+          "page": 8,
+          "section": "Literature in English (801)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class11-literature-in-english-drama-macbeth-william-shakespeare-acts-i-ii",
+          "name": "Drama: Macbeth - William Shakespeare (Acts I & II)",
+          "chapter_number": "Section I",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 9,
+              "section": "Drama: Macbeth - William Shakespeare (Acts I & II)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-literature-in-english-drama-macbeth-william-shakespeare-acts-i-ii-shakespearean-tragedy-acts-i-ii",
+              "name": "Shakespearean Tragedy (Acts I-II)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 9,
+                  "section": "Drama: Macbeth - William Shakespeare (Acts I & II)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-literature-in-english-drama-macbeth-william-shakespeare-acts-i-ii-shakespearean-tragedy-acts-i-ii-macbeth-acts-i-ii-ambit",
+                  "name": "Macbeth Acts I & II - Ambition, Supernatural, Soliloquies & Plot Analysis",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze character and dramatic tension"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "Drama: Macbeth - William Shakespeare (Acts I & II)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi",
+          "name": "PRISM: A Collection of ISC Short Stories (Class XI)",
+          "chapter_number": "Section II",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 9,
+              "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi-five-prescribed-short-stories",
+              "name": "Five Prescribed Short Stories",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 9,
+                  "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi-five-prescribed-short-stories-a-living-god-lafcadi",
+                  "name": "A Living God - Lafcadio Hearn",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze heroism and sacrifice"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi-five-prescribed-short-stories-advice-to-youth-mark",
+                  "name": "Advice to Youth - Mark Twain",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine satirical didacticism"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi-five-prescribed-short-stories-the-paper-menagerie",
+                  "name": "The Paper Menagerie - Ken Liu",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore cultural identity and family memory"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi-five-prescribed-short-stories-the-great-automatic",
+                  "name": "The Great Automatic Grammatizator - Roald Dahl",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Critique mechanization of creativity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-prism-a-collection-of-isc-short-stories-class-xi-five-prescribed-short-stories-thank-you-ma-am-lang",
+                  "name": "Thank You, Ma'am - Langston Hughes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze empathy and redemption"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "PRISM: A Collection of ISC Short Stories (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi",
+          "name": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+          "chapter_number": "Section III",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 9,
+              "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi-five-prescribed-poems",
+              "name": "Five Prescribed Poems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 9,
+                  "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi-five-prescribed-poems-abhisara-the-tryst-rabindranath-t",
+                  "name": "Abhisara: The Tryst - Rabindranath Tagore",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explore spiritual detachment and compassion"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi-five-prescribed-poems-why-i-like-the-hospital-tony-hoag",
+                  "name": "Why I Like the Hospital - Tony Hoagland",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze tone, irony, and vulnerability"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi-five-prescribed-poems-sonnet-116-william-shakespeare",
+                  "name": "Sonnet 116 - William Shakespeare",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze Shakespearean sonnet form and constancy of love"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi-five-prescribed-poems-death-of-a-naturalist-seamus-hean",
+                  "name": "Death of a Naturalist - Seamus Heaney",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine imagery of nature and loss of innocence"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class11-literature-in-english-rhapsody-a-collection-of-isc-poems-class-xi-five-prescribed-poems-strange-meeting-wilfred-owen",
+                  "name": "Strange Meeting - Wilfred Owen",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyze war realism and pararhyme"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 9,
+                      "section": "RHAPSODY: A Collection of ISC Poems (Class XI)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class11-literature-in-english-paper-ii-project-work-literature-assignment",
+          "name": "Paper II: Project Work (Literature Assignment)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 10,
+                  "section": "Paper II: Project Work (Literature Assignment)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "isc-2028-english",
+              "document_title": "ISC 2028 English (801) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+              "page": 10,
+              "section": "Paper II: Project Work (Literature Assignment)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class11-literature-in-english-paper-ii-project-work-literature-assignment-written-assignment-1000-1500-words",
+              "name": "Written Assignment (1000-1500 words)",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "isc-2028-english",
+                  "document_title": "ISC 2028 English (801) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                  "page": 10,
+                  "section": "Paper II: Project Work (Literature Assignment)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class11-literature-in-english-paper-ii-project-work-literature-assignment-written-assignment-1000-1500-words-critical-literary-as",
+                  "name": "Critical Literary Assignment on Class XI Prescribed Texts (20 Marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Process 6m + Understanding/Analysis 8m + Presentation 6m"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "isc-2028-english",
+                      "document_title": "ISC 2028 English (801) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2026/01/2.-English-1.pdf",
+                      "page": 10,
+                      "section": "Paper II: Project Work (Literature Assignment)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Literature in English (801)"
+      }
+    }
+  ]
+}

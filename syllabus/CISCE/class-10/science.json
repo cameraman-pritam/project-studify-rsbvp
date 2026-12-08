@@ -1,0 +1,2444 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class10-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ICSE 2027",
+    "publication_year": "2025",
+    "examination": "ICSE (Indian Certificate of Secondary Education)",
+    "language": "English",
+    "subject_code": "52",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 300,
+    "theory_marks": 240,
+    "practical_marks": 0,
+    "internal_assessment_marks": 60,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Science Paper 1: Physics (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 practical IA."
+        },
+        {
+          "name": "Science Paper 2: Chemistry (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 practical IA."
+        },
+        {
+          "name": "Science Paper 3: Biology (80 External + 20 IA)",
+          "component_type": "mixed",
+          "marks": 100,
+          "notes": "2h written paper + 20 practical IA."
+        }
+      ],
+      "passing_criteria": "ICSE Group II Science; average of Papers 1, 2, 3 (out of 100) reported as Science grade.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "icse-2027-physics",
+        "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2027-physics.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "icse-2027-chemistry",
+        "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2027-chemistry.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      },
+      {
+        "document_id": "icse-2027-biology",
+        "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+        "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2027-biology.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "ICSE Science (52) comprises three separate 100-mark papers (Physics, Chemistry, Biology), averaged out of 100 for ICSE certification.",
+    "extensions": {
+      "cisce_stage": "ICSE (Classes IX-X)",
+      "cisce_group": "Group II",
+      "split_paper": "Physics, Chemistry, Biology (averaged for HCG/Science Group II rules)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class10-physics",
+      "name": "Science Paper 1: Physics",
+      "canonical_subject": "Science",
+      "subject_code": "52-P1",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2027-physics",
+          "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+          "page": 9,
+          "section": "Science Paper 1: Physics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class10-physics-force-work-power-and-energy",
+          "name": "Force, Work, Power and Energy",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 9,
+              "section": "Force, Work, Power and Energy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-force-work-power-and-energy-moments-equilibrium-uniform-circular-motion",
+              "name": "Moments, Equilibrium & Uniform Circular Motion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 9,
+                  "section": "Force, Work, Power and Energy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-force-work-power-and-energy-moments-equilibrium-uniform-circular-motion-moment-of-force-principle-of-moments-equi",
+                  "name": "Moment of Force, Principle of Moments, Equilibrium & Centre of Gravity",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve numericals on metre-rule balance"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 9,
+                      "section": "Force, Work, Power and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-force-work-power-and-energy-moments-equilibrium-uniform-circular-motion-uniform-circular-motion-centripetal-vs-ce",
+                  "name": "Uniform Circular Motion (Centripetal vs Centrifugal Force)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-force-work-power-and-energy-moments-equilibrium-uniform-circular-motion-moment-of-force-principle-of-moments-equi"
+                  ],
+                  "learning_objectives": [
+                    "Contrast constant speed vs accelerated circular motion"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 9,
+                      "section": "Force, Work, Power and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-physics-force-work-power-and-energy-work-energy-power-machines-conservation-of-energy",
+              "name": "Work, Energy, Power, Machines & Conservation of Energy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 9,
+                  "section": "Force, Work, Power and Energy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-force-work-power-and-energy-work-energy-power-machines-conservation-of-energy-work-w-f-s-cos-theta-power-mechanic",
+                  "name": "Work W=F*S*cos(theta), Power, Mechanical Energy (KE=1/2mv^2, PE=mgh) & Conservation Law",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-force-work-power-and-energy-moments-equilibrium-uniform-circular-motion-moment-of-force-principle-of-moments-equi"
+                  ],
+                  "learning_objectives": [
+                    "Derive KE/PE and verify U+K=const for free fall"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 9,
+                      "section": "Force, Work, Power and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-force-work-power-and-energy-work-energy-power-machines-conservation-of-energy-simple-machines-levers-class-i-ii-i",
+                  "name": "Simple Machines: Levers (Class I/II/III) & Pulley Systems (MA, VR, Efficiency)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-force-work-power-and-energy-moments-equilibrium-uniform-circular-motion-moment-of-force-principle-of-moments-equi"
+                  ],
+                  "learning_objectives": [
+                    "Derive eta = MA/VR and human-body lever examples"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 9,
+                      "section": "Force, Work, Power and Energy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-physics-light",
+          "name": "Light",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 10,
+              "section": "Light",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-light-refraction-prism-total-internal-reflection",
+              "name": "Refraction, Prism & Total Internal Reflection",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 10,
+                  "section": "Light",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-light-refraction-prism-total-internal-reflection-snell-s-law-refractive-index-mu-c-v-lateral-displacement-prism-d",
+                  "name": "Snell's Law, Refractive Index mu=c/V, Lateral Displacement & Prism Deviation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain real/apparent depth"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 10,
+                      "section": "Light",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-light-refraction-prism-total-internal-reflection-critical-angle-total-internal-reflection-in-60-30-60-90-45-45-90",
+                  "name": "Critical Angle & Total Internal Reflection in 60/30-60-90/45-45-90 Prisms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-light-refraction-prism-total-internal-reflection-snell-s-law-refractive-index-mu-c-v-lateral-displacement-prism-d"
+                  ],
+                  "learning_objectives": [
+                    "Draw prism TIR ray diagrams (90 deg, 180 deg)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 10,
+                      "section": "Light",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-physics-light-lenses-spectrum-scattering",
+              "name": "Lenses, Spectrum & Scattering",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 10,
+                  "section": "Light",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-light-lenses-spectrum-scattering-convex-concave-lenses-ray-diagrams-lens-formula-power-dioptre",
+                  "name": "Convex & Concave Lenses: Ray Diagrams, Lens Formula & Power (Dioptre)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-light-refraction-prism-total-internal-reflection-snell-s-law-refractive-index-mu-c-v-lateral-displacement-prism-d"
+                  ],
+                  "learning_objectives": [
+                    "Solve numericals using sign convention; magnifying glass diagram"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 10,
+                      "section": "Light",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-light-lenses-spectrum-scattering-dispersion-electromagnetic-spectrum-classification-rayleigh-scattering-blue-sky",
+                  "name": "Dispersion, Electromagnetic Spectrum Classification & Rayleigh Scattering (Blue Sky)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-light-refraction-prism-total-internal-reflection-snell-s-law-refractive-index-mu-c-v-lateral-displacement-prism-d"
+                  ],
+                  "learning_objectives": [
+                    "List UV/IR properties and EM wavelength order"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 10,
+                      "section": "Light",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-physics-sound",
+          "name": "Sound",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 10,
+              "section": "Sound",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-sound-echoes-vibrations-sound-characteristics",
+              "name": "Echoes, Vibrations & Sound Characteristics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 11,
+                  "section": "Sound",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-sound-echoes-vibrations-sound-characteristics-reflection-of-sound-echoes-sonar-numericals",
+                  "name": "Reflection of Sound, Echoes & SONAR Numericals",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute echo distance and bat/dolphin/medical applications"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-sound-echoes-vibrations-sound-characteristics-natural-damped-forced-vibrations-resonance",
+                  "name": "Natural, Damped, Forced Vibrations & Resonance",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish resonance as a special forced vibration"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-sound-echoes-vibrations-sound-characteristics-loudness-db-pitch-frequency-quality-waveform",
+                  "name": "Loudness (dB), Pitch (Frequency) & Quality (Waveform)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast subjective vs objective acoustic attributes"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Sound",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-physics-electricity-and-magnetism",
+          "name": "Electricity and Magnetism",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 11,
+              "section": "Electricity and Magnetism",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring",
+              "name": "Ohm's Law, Circuits, Power & Household Wiring",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 11,
+                  "section": "Electricity and Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-ohm-s-law-v-ir-specific-resistance-emf-intern",
+                  "name": "Ohm's Law V=IR, Specific Resistance, EMF, Internal Resistance & Series/Parallel Resistors",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Derive series/parallel resistance and solve resistor networks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-electrical-energy-w-vit-power-p-vi-commercial",
+                  "name": "Electrical Energy W=VIt, Power P=VI & Commercial kWh Billing",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-ohm-s-law-v-ir-specific-resistance-emf-intern"
+                  ],
+                  "learning_objectives": [
+                    "Compute household electrical consumption"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-household-ring-circuit-earthing-fuses-mcb-thr",
+                  "name": "Household Ring Circuit, Earthing, Fuses/MCB & Three-Pin Plug Colour Coding",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-ohm-s-law-v-ir-specific-resistance-emf-intern"
+                  ],
+                  "learning_objectives": [
+                    "Trace staircase wiring and safety practices"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-physics-electricity-and-magnetism-electromagnetism-electromagnetic-induction",
+              "name": "Electromagnetism & Electromagnetic Induction",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 11,
+                  "section": "Electricity and Magnetism",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-electricity-and-magnetism-electromagnetism-electromagnetic-induction-oersted-experiment-solenoid-electromagnet-fl",
+                  "name": "Oersted Experiment, Solenoid, Electromagnet, Fleming's Left-Hand Rule & DC Motor",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-ohm-s-law-v-ir-specific-resistance-emf-intern"
+                  ],
+                  "learning_objectives": [
+                    "Identify split-ring commutator and energy transfer"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-electricity-and-magnetism-electromagnetism-electromagnetic-induction-electromagnetic-induction-fleming-s-right-ha",
+                  "name": "Electromagnetic Induction, Fleming's Right-Hand Rule, AC Generator & Transformers",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-electricity-and-magnetism-ohm-s-law-circuits-power-household-wiring-ohm-s-law-v-ir-specific-resistance-emf-intern"
+                  ],
+                  "learning_objectives": [
+                    "Contrast step-up and step-down transformers and AC vs DC"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Electricity and Magnetism",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-physics-heat",
+          "name": "Heat",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 11,
+              "section": "Heat",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-heat-calorimetry-latent-heat",
+              "name": "Calorimetry & Latent Heat",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 11,
+                  "section": "Heat",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-heat-calorimetry-latent-heat-specific-heat-capacity-c-q-m-dt-method-of-mixtures-high-specific-heat-of-water",
+                  "name": "Specific Heat Capacity (C=Q/m*dT), Method of Mixtures & High Specific Heat of Water",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve calorimetry mixture numericals"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Heat",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-heat-calorimetry-latent-heat-change-of-phase-heating-curve-for-water-specific-latent-heat-of-fusion",
+                  "name": "Change of Phase, Heating Curve for Water & Specific Latent Heat of Fusion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-physics-heat-calorimetry-latent-heat-specific-heat-capacity-c-q-m-dt-method-of-mixtures-high-specific-heat-of-water"
+                  ],
+                  "learning_objectives": [
+                    "Compute fusion latent heat problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 11,
+                      "section": "Heat",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-physics-modern-physics",
+          "name": "Modern Physics",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Physics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 12,
+              "section": "Modern Physics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-modern-physics-radioactivity-nuclear-energy",
+              "name": "Radioactivity & Nuclear Energy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 12,
+                  "section": "Modern Physics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-modern-physics-radioactivity-nuclear-energy-atomic-mass-number-alpha-beta-gamma-decay-equations-radioisotopes",
+                  "name": "Atomic/Mass Number, Alpha/Beta/Gamma Decay Equations & Radioisotopes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply Z and A conservation in decay equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 12,
+                      "section": "Modern Physics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-physics-modern-physics-radioactivity-nuclear-energy-background-radiation-safety-precautions-nuclear-fission-fusion",
+                  "name": "Background Radiation, Safety Precautions, Nuclear Fission & Fusion",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare fission and fusion equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 12,
+                      "section": "Modern Physics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-physics-internal-assessment-of-practical-work-physics",
+          "name": "Internal Assessment of Practical Work (Physics)",
+          "chapter_number": "IA",
+          "component_type": "practical",
+          "discipline": "Physics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 13,
+                  "section": "Internal Assessment of Practical Work (Physics)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2027-physics",
+              "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+              "page": 13,
+              "section": "Internal Assessment of Practical Work (Physics)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-physics-internal-assessment-of-practical-work-physics-12-suggested-practical-experiments-10-performed",
+              "name": "12 Suggested Practical Experiments (~10 Performed)",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-physics",
+                  "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                  "page": 13,
+                  "section": "Internal Assessment of Practical Work (Physics)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-physics-internal-assessment-of-practical-work-physics-12-suggested-practical-experiments-10-performed-meter-rule-lever-pu",
+                  "name": "Meter-Rule Lever, Pulley MA/VR, Glass Slab Refraction, Prism, Convex Lens Focal Length, Calorimetry, Ohm's Law & Ring Main Model",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks Subject Teacher + 10 marks External Examiner"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-physics",
+                      "document_title": "ICSE 2027 Physics (Science Paper 1) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf",
+                      "page": 13,
+                      "section": "Internal Assessment of Practical Work (Physics)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Science Paper 1: Physics",
+        "cisce_group": "Group II"
+      }
+    },
+    {
+      "id": "cisce-class10-chemistry",
+      "name": "Science Paper 2: Chemistry",
+      "canonical_subject": "Science",
+      "subject_code": "52-P2",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2027-chemistry",
+          "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+          "page": 8,
+          "section": "Science Paper 2: Chemistry",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class10-chemistry-periodic-properties-and-variations-of-properties",
+          "name": "Periodic Properties and Variations of Properties",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 8,
+              "section": "Periodic Properties and Variations of Properties",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-periodic-properties-and-variations-of-properties-periodicity-up-to-period-4-calcium",
+              "name": "Periodicity up to Period 4 (Calcium)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 8,
+                  "section": "Periodic Properties and Variations of Properties",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-periodic-properties-and-variations-of-properties-periodicity-up-to-period-4-calcium-trends-across-periods-group",
+                  "name": "Trends Across Periods & Groups (Atomic Size, Metallic/Non-Metallic, IE, EA, EN)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain via nuclear charge and shells (Special ref: Alkali Metals & Halogens)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 8,
+                      "section": "Periodic Properties and Variations of Properties",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-chemical-bonding",
+          "name": "Chemical Bonding",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 8,
+              "section": "Chemical Bonding",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-chemical-bonding-electrovalent-covalent-coordinate-bonds",
+              "name": "Electrovalent, Covalent & Coordinate Bonds",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 8,
+                  "section": "Chemical Bonding",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-chemical-bonding-electrovalent-covalent-coordinate-bonds-electrovalent-nacl-mgcl2-cao-covalent-h2-cl2-o2-n2-ch4",
+                  "name": "Electrovalent (NaCl, MgCl2, CaO) & Covalent (H2, Cl2, O2, N2, CH4, CCl4, HCl, NH3, H2O)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-periodic-properties-and-variations-of-properties-periodicity-up-to-period-4-calcium-trends-across-periods-group"
+                  ],
+                  "learning_objectives": [
+                    "Draw electron-dot diagrams and compare properties"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 8,
+                      "section": "Chemical Bonding",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-chemical-bonding-electrovalent-covalent-coordinate-bonds-coordinate-bonding-hydronium-h3o-ammonium-nh4-ions",
+                  "name": "Coordinate Bonding: Hydronium (H3O+) & Ammonium (NH4+) Ions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-chemical-bonding-electrovalent-covalent-coordinate-bonds-electrovalent-nacl-mgcl2-cao-covalent-h2-cl2-o2-n2-ch4"
+                  ],
+                  "learning_objectives": [
+                    "Explain lone-pair donation via electron-dot structures"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 8,
+                      "section": "Chemical Bonding",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-study-of-acids-bases-and-salts",
+          "name": "Study of Acids, Bases and Salts",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 8,
+              "section": "Study of Acids, Bases and Salts",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation",
+              "name": "Ionisation, pH Scale, Salt Types & Preparation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 9,
+                  "section": "Study of Acids, Bases and Salts",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o",
+                  "name": "Mineral Acids, Alkalis, Litmus/Methyl Orange/Phenolphthalein & pH Scale",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-chemical-bonding-electrovalent-covalent-coordinate-bonds-electrovalent-nacl-mgcl2-cao-covalent-h2-cl2-o2-n2-ch4"
+                  ],
+                  "learning_objectives": [
+                    "Write acid/base dissociation equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 9,
+                      "section": "Study of Acids, Bases and Salts",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-normal-acid-basic-complex-salts-actio",
+                  "name": "Normal/Acid/Basic/Complex Salts, Action of Dilute Acids & Six Salt Preparation Methods",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Write balanced equations for precipitation, titration, displacement"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 9,
+                      "section": "Study of Acids, Bases and Salts",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-analytical-chemistry",
+          "name": "Analytical Chemistry",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 9,
+              "section": "Analytical Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-analytical-chemistry-action-of-naoh-nh4oh-amphoteric-metals",
+              "name": "Action of NaOH/NH4OH & Amphoteric Metals",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 9,
+                  "section": "Analytical Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-analytical-chemistry-action-of-naoh-nh4oh-amphoteric-metals-precipitation-solubility-of-fe2-fe3-cu2-zn2-pb2-nh4",
+                  "name": "Precipitation & Solubility of Fe2+, Fe3+, Cu2+, Zn2+, Pb2+, NH4+ Hydroxides",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish ions using NaOH and NH4OH excess"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 9,
+                      "section": "Analytical Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-analytical-chemistry-action-of-naoh-nh4oh-amphoteric-metals-amphoteric-nature-of-al-zn-pb-their-oxides-hydroxid",
+                  "name": "Amphoteric Nature of Al, Zn, Pb, Their Oxides & Hydroxides with Caustic Alkalis",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Write equations with NaOH and KOH"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 9,
+                      "section": "Analytical Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-mole-concept-and-stoichiometry",
+          "name": "Mole Concept and Stoichiometry",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 9,
+              "section": "Mole Concept and Stoichiometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-mole-concept-and-stoichiometry-gas-laws-vapour-density-empirical-formula-stoichiometry",
+              "name": "Gas Laws, Vapour Density, Empirical Formula & Stoichiometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 10,
+                  "section": "Mole Concept and Stoichiometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-mole-concept-and-stoichiometry-gas-laws-vapour-density-empirical-formula-stoichiometry-gay-lussac-s-law-avogadr",
+                  "name": "Gay-Lussac's Law, Avogadro's Law, Atomicity & Molar Volume (22.4 L at STP)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Relate molecular mass = 2 * vapour density"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 10,
+                      "section": "Mole Concept and Stoichiometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-mole-concept-and-stoichiometry-gas-laws-vapour-density-empirical-formula-stoichiometry-empirical-molecular-form",
+                  "name": "Empirical/Molecular Formula & Weight-Volume Chemical Equation Calculations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-mole-concept-and-stoichiometry-gas-laws-vapour-density-empirical-formula-stoichiometry-gay-lussac-s-law-avogadr"
+                  ],
+                  "learning_objectives": [
+                    "Solve mole, mass, volume, Avogadro number numericals"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 10,
+                      "section": "Mole Concept and Stoichiometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-electrolysis",
+          "name": "Electrolysis",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 10,
+              "section": "Electrolysis",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-electrolysis-electrolytes-selective-discharge-applications",
+              "name": "Electrolytes, Selective Discharge & Applications",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 10,
+                  "section": "Electrolysis",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-electrolysis-electrolytes-selective-discharge-applications-strong-weak-non-electrolytes-electrode-reactions-sel",
+                  "name": "Strong/Weak/Non-Electrolytes, Electrode Reactions & Selective Discharge Activity Series",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-chemical-bonding-electrovalent-covalent-coordinate-bonds-electrovalent-nacl-mgcl2-cao-covalent-h2-cl2-o2-n2-ch4",
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Analyze molten PbBr2, acidified water, aqueous CuSO4 (Cu vs Pt electrodes)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 10,
+                      "section": "Electrolysis",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-electrolysis-electrolytes-selective-discharge-applications-electroplating-ni-ag-electro-refining-of-copper",
+                  "name": "Electroplating (Ni, Ag) & Electro-refining of Copper",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Specify electrolytes, electrodes, and half-reactions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 10,
+                      "section": "Electrolysis",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-metallurgy",
+          "name": "Metallurgy",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 10,
+              "section": "Metallurgy",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-metallurgy-ores-concentration-reduction-aluminium-alloys",
+              "name": "Ores, Concentration, Reduction, Aluminium & Alloys",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 11,
+                  "section": "Metallurgy",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-metallurgy-ores-concentration-reduction-aluminium-alloys-ores-of-fe-al-zn-ore-dressing-froth-flotation-magnetic",
+                  "name": "Ores of Fe, Al, Zn; Ore Dressing (Froth Flotation, Magnetic), Roasting & Calcination",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Reduce metal oxides by C/CO/H2 or electrolysis"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Metallurgy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-metallurgy-ores-concentration-reduction-aluminium-alloys-extraction-of-aluminium-baeyer-s-process-hall-heroult",
+                  "name": "Extraction of Aluminium: Baeyer's Process & Hall-Heroult Electrolytic Process",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-metallurgy-ores-concentration-reduction-aluminium-alloys-ores-of-fe-al-zn-ore-dressing-froth-flotation-magnetic"
+                  ],
+                  "learning_objectives": [
+                    "Identify cryolite role and electrode equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Metallurgy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-metallurgy-ores-concentration-reduction-aluminium-alloys-alloys-amalgams-stainless-steel-duralumin-magnalium-br",
+                  "name": "Alloys & Amalgams (Stainless Steel, Duralumin, Magnalium, Brass, Bronze, Solder)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-metallurgy-ores-concentration-reduction-aluminium-alloys-ores-of-fe-al-zn-ore-dressing-froth-flotation-magnetic"
+                  ],
+                  "learning_objectives": [
+                    "State composition and uses"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Metallurgy",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-study-of-compounds",
+          "name": "Study of Compounds",
+          "chapter_number": "8",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 11,
+              "section": "Study of Compounds",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-study-of-compounds-hydrogen-chloride-ammonia",
+              "name": "Hydrogen Chloride & Ammonia",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 11,
+                  "section": "Study of Compounds",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-study-of-compounds-hydrogen-chloride-ammonia-hydrogen-chloride-lab-prep-fountain-experiment-back-suction-funnel",
+                  "name": "Hydrogen Chloride: Lab Prep, Fountain Experiment, Back-Suction Funnel & Aqua Regia",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Test HCl gas and hydrochloric acid"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Study of Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-study-of-compounds-hydrogen-chloride-ammonia-ammonia-lab-prep-haber-s-process-fountain-expt-catalytic-oxidation",
+                  "name": "Ammonia: Lab Prep, Haber's Process, Fountain Expt, Catalytic Oxidation & CuO/PbO Reduction",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "React NH3 with Cl2 excess/ammonia excess and salt solutions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 11,
+                      "section": "Study of Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-chemistry-study-of-compounds-nitric-acid-sulphuric-acid",
+              "name": "Nitric Acid & Sulphuric Acid",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 12,
+                  "section": "Study of Compounds",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-study-of-compounds-nitric-acid-sulphuric-acid-nitric-acid-lab-prep-ostwald-process-oxidising-action-cu-c-s",
+                  "name": "Nitric Acid: Lab Prep, Ostwald Process & Oxidising Action (Cu, C, S)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Compare dilute/conc HNO3 reactivity"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 12,
+                      "section": "Study of Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-study-of-compounds-nitric-acid-sulphuric-acid-sulphuric-acid-contact-process-dibasic-acid-dehydrating-agent-oxi",
+                  "name": "Sulphuric Acid: Contact Process, Dibasic Acid, Dehydrating Agent & Oxidising Agent",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-study-of-acids-bases-and-salts-ionisation-ph-scale-salt-types-preparation-mineral-acids-alkalis-litmus-methyl-o"
+                  ],
+                  "learning_objectives": [
+                    "Explain sugar charring, CuSO4.5H2O dehydration, and non-volatile displacement"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 12,
+                      "section": "Study of Compounds",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-organic-chemistry",
+          "name": "Organic Chemistry",
+          "chapter_number": "9",
+          "component_type": "theory",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 12,
+              "section": "Organic Chemistry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-organic-chemistry-catenation-isomerism-homologous-series-iupac",
+              "name": "Catenation, Isomerism, Homologous Series & IUPAC",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 12,
+                  "section": "Organic Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-organic-chemistry-catenation-isomerism-homologous-series-iupac-tetravalency-isomerism-chain-position-homologous",
+                  "name": "Tetravalency, Isomerism (Chain, Position), Homologous Series & Simple Functional Group IUPAC Naming",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Name halo, ene, yne, ol, al, oic, one, ether, ester up to C5"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 12,
+                      "section": "Organic Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-chemistry-organic-chemistry-hydrocarbons-ethanol-acetic-acid",
+              "name": "Hydrocarbons, Ethanol & Acetic Acid",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 13,
+                  "section": "Organic Chemistry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-organic-chemistry-hydrocarbons-ethanol-acetic-acid-alkanes-methane-ethane-alkenes-ethene-alkynes-ethyne-prep-ad",
+                  "name": "Alkanes (Methane, Ethane), Alkenes (Ethene) & Alkynes (Ethyne): Prep, Addition/Substitution & Uses",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-organic-chemistry-catenation-isomerism-homologous-series-iupac-tetravalency-isomerism-chain-position-homologous"
+                  ],
+                  "learning_objectives": [
+                    "Compare saturated vs unsaturated reactions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 13,
+                      "section": "Organic Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-chemistry-organic-chemistry-hydrocarbons-ethanol-acetic-acid-ethanol-acetic-acid-preparation-physical-chemical-properties",
+                  "name": "Ethanol & Acetic Acid: Preparation, Physical/Chemical Properties, Esterification & Uses",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-chemistry-organic-chemistry-catenation-isomerism-homologous-series-iupac-tetravalency-isomerism-chain-position-homologous"
+                  ],
+                  "learning_objectives": [
+                    "Include denatured/spurious alcohol and glacial acetic acid"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 13,
+                      "section": "Organic Chemistry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-chemistry-internal-assessment-of-practical-work-chemistry",
+          "name": "Internal Assessment of Practical Work (Chemistry)",
+          "chapter_number": "IA",
+          "component_type": "practical",
+          "discipline": "Chemistry",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 13,
+                  "section": "Internal Assessment of Practical Work (Chemistry)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2027-chemistry",
+              "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+              "page": 13,
+              "section": "Internal Assessment of Practical Work (Chemistry)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-chemistry-internal-assessment-of-practical-work-chemistry-qualitative-analysis-minimum-practical-work",
+              "name": "Qualitative Analysis & Minimum Practical Work",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-chemistry",
+                  "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                  "page": 13,
+                  "section": "Internal Assessment of Practical Work (Chemistry)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-chemistry-internal-assessment-of-practical-work-chemistry-qualitative-analysis-minimum-practical-work-identification-of-g",
+                  "name": "Identification of Gases (10 Gases), Ions (Cu2+, Fe2+/3+, Pb2+, Zn2+, NH4+; CO3/Cl/NO3/S/SO3/SO4) & Acid/Alkali Tests",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Action of heat, NaOH/NH4OH tests, conc. HCl + CuO/MnO2; 20 marks"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-chemistry",
+                      "document_title": "ICSE 2027 Chemistry (Science Paper 2) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/11.-Chemistry.pdf",
+                      "page": 14,
+                      "section": "Internal Assessment of Practical Work (Chemistry)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Science Paper 2: Chemistry",
+        "cisce_group": "Group II"
+      }
+    },
+    {
+      "id": "cisce-class10-biology",
+      "name": "Science Paper 3: Biology",
+      "canonical_subject": "Science",
+      "subject_code": "52-P3",
+      "availability": "split_disciplines",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2027-biology",
+          "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+          "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+          "page": 8,
+          "section": "Science Paper 3: Biology",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class10-biology-basic-biology",
+          "name": "Basic Biology",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 8,
+              "section": "Basic Biology",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics",
+              "name": "Cell Cycle, Chromosomes & Genetics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 8,
+                  "section": "Basic Biology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-cell-cycle-g1-s-g2-mitosis-meiosis-crossing-over",
+                  "name": "Cell Cycle (G1, S, G2, Mitosis), Meiosis & Crossing Over",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Contrast mitotic and meiotic significance"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Basic Biology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-chromosome-structure-chromatin-chromatid-dna-centromere",
+                  "name": "Chromosome Structure (Chromatin, Chromatid, DNA, Centromere)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-cell-cycle-g1-s-g2-mitosis-meiosis-crossing-over"
+                  ],
+                  "learning_objectives": [
+                    "Identify basic macromolecular organization"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Basic Biology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-mendel-s-three-laws-monohybrid-dihybrid-crosses-x-linked-diseases",
+                  "name": "Mendel's Three Laws, Monohybrid/Dihybrid Crosses & X-Linked Diseases",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-cell-cycle-g1-s-g2-mitosis-meiosis-crossing-over"
+                  ],
+                  "learning_objectives": [
+                    "Explain haemophilia, colour blindness, and human sex determination"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Basic Biology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-biology-plant-physiology",
+          "name": "Plant Physiology",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 8,
+              "section": "Plant Physiology",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones",
+              "name": "Roots, Transpiration, Photosynthesis & Plant Hormones",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 8,
+                  "section": "Plant Physiology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-imbibition-diffusion-osmosis-root-pressure-pla",
+                  "name": "Imbibition, Diffusion, Osmosis, Root Pressure, Plasmolysis & Ascent of Sap",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-cell-cycle-g1-s-g2-mitosis-meiosis-crossing-over"
+                  ],
+                  "learning_objectives": [
+                    "Explain cohesive-adhesive-transpirational pull"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Plant Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-transpiration-ganong-s-potometer-k-ion-exchang",
+                  "name": "Transpiration, Ganong's Potometer, K+ Ion Exchange & Guttation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-imbibition-diffusion-osmosis-root-pressure-pla"
+                  ],
+                  "learning_objectives": [
+                    "Analyze cobalt chloride paper & weight-loss experiments"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Plant Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-photosynthesis-photochemical-biosynthetic-phas",
+                  "name": "Photosynthesis (Photochemical & Biosynthetic Phases), Chloroplast Structure & Carbon Cycle",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-imbibition-diffusion-osmosis-root-pressure-pla"
+                  ],
+                  "learning_objectives": [
+                    "Test light, CO2, chlorophyll; write balanced equation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Plant Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-plant-growth-regulators-auxins-gibberellins-cy",
+                  "name": "Plant Growth Regulators (Auxins, Gibberellins, Cytokinins, ABA, Ethylene) & Tropic Movements",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-imbibition-diffusion-osmosis-root-pressure-pla"
+                  ],
+                  "learning_objectives": [
+                    "Classify photo/geo/hydro/thigmo/chemotropism"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 8,
+                      "section": "Plant Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-biology-human-anatomy-and-physiology",
+          "name": "Human Anatomy and Physiology",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 9,
+              "section": "Human Anatomy and Physiology",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems",
+              "name": "Circulatory & Excretory Systems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 9,
+                  "section": "Human Anatomy and Physiology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems-heart-double-circulation-hepatic-portal-system-blood-c",
+                  "name": "Heart, Double Circulation, Hepatic Portal System, Blood Clotting, ABO/Rh & Lymph",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-basic-biology-cell-cycle-chromosomes-genetics-cell-cycle-g1-s-g2-mitosis-meiosis-crossing-over"
+                  ],
+                  "learning_objectives": [
+                    "Identify blood vessels of heart, liver, kidney"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 9,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems-urinary-system-nephron-structure-ultrafiltration-urine",
+                  "name": "Urinary System, Nephron Structure, Ultrafiltration & Urine Formation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems-heart-double-circulation-hepatic-portal-system-blood-c"
+                  ],
+                  "learning_objectives": [
+                    "Trace Malpighian capsule and selective reabsorption"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 9,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-biology-human-anatomy-and-physiology-nervous-sense-organs-endocrine-reproductive-systems",
+              "name": "Nervous, Sense Organs, Endocrine & Reproductive Systems",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 10,
+                  "section": "Human Anatomy and Physiology",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-human-anatomy-and-physiology-nervous-sense-organs-endocrine-reproductive-systems-neuron-brain-parts-spinal-cord-r",
+                  "name": "Neuron, Brain Parts, Spinal Cord, Reflex Arc & ANS/PNS",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems-heart-double-circulation-hepatic-portal-system-blood-c"
+                  ],
+                  "learning_objectives": [
+                    "Explain eye defects (myopia, hyperopia, astigmatism, cataract) and ear hearing/balance"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 10,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-human-anatomy-and-physiology-nervous-sense-organs-endocrine-reproductive-systems-endocrine-glands-adrenal-pancrea",
+                  "name": "Endocrine Glands (Adrenal, Pancreas, Thyroid, Pituitary) & TSH Feedback",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems-heart-double-circulation-hepatic-portal-system-blood-c"
+                  ],
+                  "learning_objectives": [
+                    "Analyze hypo/hyper secretion disorders"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 10,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-biology-human-anatomy-and-physiology-nervous-sense-organs-endocrine-reproductive-systems-human-reproductive-organs-gamete",
+                  "name": "Human Reproductive Organs, Gametes, Menstrual Cycle, Placenta & Twins",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-human-anatomy-and-physiology-circulatory-excretory-systems-heart-double-circulation-hepatic-portal-system-blood-c"
+                  ],
+                  "learning_objectives": [
+                    "Explain fertilization, implantation, gestation, parturition"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 10,
+                      "section": "Human Anatomy and Physiology",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-biology-population",
+          "name": "Population",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 11,
+              "section": "Population",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-population-demography-population-control",
+              "name": "Demography & Population Control",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 11,
+                  "section": "Population",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-population-demography-population-control-population-explosion-reasons-demographic-terms-surgical-control-vasectom",
+                  "name": "Population Explosion Reasons, Demographic Terms & Surgical Control (Vasectomy/Tubectomy)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate socio-economic consequences of rapid growth"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 11,
+                      "section": "Population",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-biology-human-evolution",
+          "name": "Human Evolution",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 11,
+              "section": "Human Evolution",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-human-evolution-human-ancestors-evolutionary-theories",
+              "name": "Human Ancestors & Evolutionary Theories",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 11,
+                  "section": "Human Evolution",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-human-evolution-human-ancestors-evolutionary-theories-hominin-stages-australopithecus-to-modern-man-lamarckism-da",
+                  "name": "Hominin Stages (Australopithecus to Modern Man), Lamarckism & Darwin's Natural Selection",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Use peppered moth and giraffe neck examples"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 11,
+                      "section": "Human Evolution",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-biology-pollution",
+          "name": "Pollution",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": "Biology",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 11,
+              "section": "Pollution",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-pollution-pollutants-wastes-control-measures",
+              "name": "Pollutants, Wastes & Control Measures",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 11,
+                  "section": "Pollution",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-pollution-pollutants-wastes-control-measures-air-water-thermal-soil-biomedical-radiation-noise-pollution-biodegra",
+                  "name": "Air, Water, Thermal, Soil, Biomedical, Radiation & Noise Pollution; Biodegradable vs Non-Biodegradable",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-biology-plant-physiology-roots-transpiration-photosynthesis-plant-hormones-imbibition-diffusion-osmosis-root-pressure-pla"
+                  ],
+                  "learning_objectives": [
+                    "Explain Greenhouse Effect, Acid Rain, Ozone Depletion, Swachh Bharat"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 11,
+                      "section": "Pollution",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-biology-internal-assessment-of-practical-work-biology",
+          "name": "Internal Assessment of Practical Work (Biology)",
+          "chapter_number": "IA",
+          "component_type": "practical",
+          "discipline": "Biology",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 12,
+                  "section": "Internal Assessment of Practical Work (Biology)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2027-biology",
+              "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+              "page": 12,
+              "section": "Internal Assessment of Practical Work (Biology)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-biology-internal-assessment-of-practical-work-biology-plant-life-animal-life-observations",
+              "name": "Plant Life & Animal Life Observations",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-biology",
+                  "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                  "page": 12,
+                  "section": "Internal Assessment of Practical Work (Biology)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-biology-internal-assessment-of-practical-work-biology-plant-life-animal-life-observations-mitosis-slides-diffusion-osmosi",
+                  "name": "Mitosis Slides, Diffusion/Osmosis (Thistle Funnel/Potato), Potometer, Photosynthesis (Hydrilla) & Organ Models",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "10 marks Subject Teacher + 10 marks External Examiner"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-biology",
+                      "document_title": "ICSE 2027 Biology (Science Paper 3) Syllabus",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/12.-Biology.pdf",
+                      "page": 12,
+                      "section": "Internal Assessment of Practical Work (Biology)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Science Paper 3: Biology",
+        "cisce_group": "Group II"
+      }
+    }
+  ]
+}

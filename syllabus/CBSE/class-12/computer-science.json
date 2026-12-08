@@ -1,0 +1,632 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class12-computer-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 12,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Senior School Certificate Examination (AISSCE)",
+    "language": "English",
+    "subject_code": "083",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination",
+          "component_type": "theory",
+          "marks": 70,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Lab Test: Python Program (8) + SQL Queries (4)",
+          "component_type": "practical",
+          "marks": 12
+        },
+        {
+          "name": "Report File (15 Python + 5 SQL + 4 Python-SQL)",
+          "component_type": "practical",
+          "marks": 7
+        },
+        {
+          "name": "Project (Python File Handling / Python-SQL)",
+          "component_type": "project",
+          "marks": 8
+        },
+        {
+          "name": "Viva Voce",
+          "component_type": "practical",
+          "marks": 3
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-computer-science-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-computer-science-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "programming_language": "Python + SQL",
+      "ncert_textbooks": [
+        "Computer Science Textbook for Class XII (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class12-computer-science",
+      "name": "Computer Science",
+      "canonical_subject": "Computer Science",
+      "subject_code": "083",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-computer-science-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class12-computer-science-computational-thinking-and-programming-2",
+          "name": "Computational Thinking and Programming - 2",
+          "chapter_number": "Unit 1",
+          "component_type": "theory",
+          "discipline": "Programming & Data Structures",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 40,
+              "total_exam_marks": 70,
+              "weightage_percent": 57.14,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Computational Thinking and Programming - 2",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 5,
+              "section": "Computational Thinking and Programming - 2",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling",
+              "name": "Functions & Exception Handling",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Computational Thinking and Programming - 2",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling-revision-of-class-xi-python-user-de",
+                  "name": "Revision of Class XI Python; User-Defined Functions, Arguments (Positional/Default), Return Values, Scope (Global/Local)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Modularise code using functions and variable scope rules."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Computational Thinking and Programming - 2",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling-exception-handling-try-except-final",
+                  "name": "Exception Handling (try-except-finally)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling-revision-of-class-xi-python-user-de"
+                  ],
+                  "learning_objectives": [
+                    "Handle runtime exceptions cleanly with try-except-finally."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Computational Thinking and Programming - 2",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv",
+              "name": "File Handling (Text, Binary, CSV)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Computational Thinking and Programming - 2",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv-text-files-r-w-a-modes-with-clause",
+                  "name": "Text Files (r/w/a modes, with clause, read/readline/readlines, write/writelines, seek/tell)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling-revision-of-class-xi-python-user-de"
+                  ],
+                  "learning_objectives": [
+                    "Read, write, and manipulate text files."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Computational Thinking and Programming - 2",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv-binary-files-pickle-module-dump-an",
+                  "name": "Binary Files (pickle module: dump() and load(); search, append, update)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv-text-files-r-w-a-modes-with-clause"
+                  ],
+                  "learning_objectives": [
+                    "Serialise and update structured records in binary files."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Computational Thinking and Programming - 2",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv-csv-files-csv-module-reader-writer",
+                  "name": "CSV Files (csv module: reader(), writer(), writerow(), writerows())",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv-text-files-r-w-a-modes-with-clause"
+                  ],
+                  "learning_objectives": [
+                    "Process tabular CSV data in Python."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Computational Thinking and Programming - 2",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-data-structure-stack",
+              "name": "Data Structure: Stack",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Computational Thinking and Programming - 2",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-computer-science-computational-thinking-and-programming-2-data-structure-stack-stack-operations-push-pop-and-implementatio",
+                  "name": "Stack Operations (Push & Pop) and Implementation using Python List",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling-revision-of-class-xi-python-user-de"
+                  ],
+                  "learning_objectives": [
+                    "Implement LIFO stack ADT and applications using lists."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Computational Thinking and Programming - 2",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-computer-science-computer-networks",
+          "name": "Computer Networks",
+          "chapter_number": "Unit 2",
+          "component_type": "theory",
+          "discipline": "Computer Networks",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 70,
+              "weightage_percent": 14.29,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Computer Networks",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 6,
+              "section": "Computer Networks",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-computer-science-computer-networks-networking-fundamentals-media-devices-protocols",
+              "name": "Networking Fundamentals, Media, Devices & Protocols",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Computer Networks",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-computer-science-computer-networks-networking-fundamentals-media-devices-protocols-evolution-arpanet-nsfnet-internet-data",
+                  "name": "Evolution (ARPANET, NSFNET, INTERNET), Data Communication, Bandwidth, DTR, IP Address, Circuit & Packet Switching",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain packet/circuit switching and bandwidth metrics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Computer Networks",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-computer-networks-networking-fundamentals-media-devices-protocols-transmission-media-twisted-pair-coaxial",
+                  "name": "Transmission Media (Twisted Pair, Coaxial, Fiber-Optic, Radio/Micro/Infrared) & Devices (Modem, Switch, Router, Gateway, Hub, Repeater)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computer-networks-networking-fundamentals-media-devices-protocols-evolution-arpanet-nsfnet-internet-data"
+                  ],
+                  "learning_objectives": [
+                    "Select appropriate media and networking hardware."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Computer Networks",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-computer-networks-networking-fundamentals-media-devices-protocols-network-types-pan-lan-man-wan-topologie",
+                  "name": "Network Types (PAN/LAN/MAN/WAN), Topologies (Bus, Star, Tree), Protocols (HTTP, HTTPS, FTP, PPP, SMTP, POP3, TCP/IP, TELNET, VoIP) & Web Services (WWW, HTML, XML, DNS, URL)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computer-networks-networking-fundamentals-media-devices-protocols-evolution-arpanet-nsfnet-internet-data"
+                  ],
+                  "learning_objectives": [
+                    "Compare topologies, standard protocols, and web architecture."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Computer Networks",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-computer-science-database-management",
+          "name": "Database Management",
+          "chapter_number": "Unit 3",
+          "component_type": "theory",
+          "discipline": "Database Systems",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 70,
+              "weightage_percent": 28.57,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Database Management",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 6,
+              "section": "Database Management",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql",
+              "name": "Relational Model & Structured Query Language (SQL)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Database Management",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-relational-concepts-relation-attribute",
+                  "name": "Relational Concepts: Relation, Attribute, Tuple, Domain, Degree, Cardinality, Keys (Candidate, Primary, Alternate, Foreign)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Design normalised relational schemas and identify keys."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Database Management",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-sql-ddl-dml-create-alter-drop-insert-s",
+                  "name": "SQL DDL & DML (CREATE, ALTER, DROP, INSERT, SELECT, UPDATE, DELETE, WHERE, LIKE, IN, BETWEEN, ORDER BY, NULL)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-relational-concepts-relation-attribute"
+                  ],
+                  "learning_objectives": [
+                    "Write SQL DDL and DML statements with constraints."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Database Management",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-aggregate-functions-group-by-having-an",
+                  "name": "Aggregate Functions, GROUP BY, HAVING, and Joins (Cartesian Product, Equi-Join, Natural Join)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-sql-ddl-dml-create-alter-drop-insert-s"
+                  ],
+                  "learning_objectives": [
+                    "Query multi-table relational data using joins and grouping."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Database Management",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-python-sql-database-connectivity-conne",
+                  "name": "Python-SQL Database Connectivity (connect(), cursor(), execute(), commit(), fetchone(), fetchall(), rowcount)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-sql-ddl-dml-create-alter-drop-insert-s",
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-functions-exception-handling-revision-of-class-xi-python-user-de"
+                  ],
+                  "learning_objectives": [
+                    "Build Python applications backed by an SQL database."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Database Management",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class12-computer-science-class-xii-practical-lab-report-file-project-viva-30-marks",
+          "name": "Class XII Practical Lab, Report File, Project & Viva (30 Marks)",
+          "chapter_number": "Practical",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-computer-science-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+              "page": 7,
+              "section": "Class XII Practical Lab, Report File, Project & Viva (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class12-computer-science-class-xii-practical-lab-report-file-project-viva-30-marks-python-sql-connectivity-real-world-project",
+              "name": "Python, SQL, Connectivity & Real-World Project",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-computer-science-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Class XII Practical Lab, Report File, Project & Viva (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class12-computer-science-class-xii-practical-lab-report-file-project-viva-30-marks-python-sql-connectivity-real-world-project-minimum-15-pytho",
+                  "name": "Minimum 15 Python Programs, 5 SQL Query Sets, 4 Python-SQL Connectivity Programs & Tangible Group Project",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class12-computer-science-computational-thinking-and-programming-2-file-handling-text-binary-csv-text-files-r-w-a-modes-with-clause",
+                    "cbse-class12-computer-science-database-management-relational-model-structured-query-language-sql-sql-ddl-dml-create-alter-drop-insert-s"
+                  ],
+                  "learning_objectives": [
+                    "Implement file-handling/database software project and pass lab test & viva."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-computer-science-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Computer Science Code 083 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Class XII Practical Lab, Report File, Project & Viva (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "programming_language": "Python"
+      }
+    }
+  ]
+}

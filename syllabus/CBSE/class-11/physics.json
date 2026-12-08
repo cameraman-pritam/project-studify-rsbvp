@@ -1,0 +1,1026 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class11-physics-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 11,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2025",
+    "examination": "Senior Secondary Stage Annual Examination (Class XI)",
+    "language": "English",
+    "subject_code": "042",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 70,
+    "practical_marks": 30,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Theory Examination",
+          "component_type": "theory",
+          "marks": 70,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Practical: Two Experiments (7+7) + Record (5) + Activity (3) + Project (3) + Viva (5)",
+          "component_type": "practical",
+          "marks": 30,
+          "duration_minutes": 180
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class11-12-physics-2026-27",
+        "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-11-12-physics-2026-27.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CBSE Class XI Physics assigns marks to unit blocks: Units I-III (23), Units IV-VI (17), Units VII-IX (20), Unit X (10) = 70 theory marks.",
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "Physics Part I & II for Class XI (NCERT)",
+        "Laboratory Manual of Physics Class XI (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class11-physics",
+      "name": "Physics",
+      "canonical_subject": "Physics",
+      "subject_code": "042",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 70,
+      "practical_marks": 30,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class11-12-physics-2026-27",
+          "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class11-physics-physical-world-and-measurement",
+          "name": "Physical World and Measurement",
+          "chapter_number": "Unit I",
+          "component_type": "theory",
+          "discipline": "Units & Measurement",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Physical World and Measurement",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-physical-world-and-measurement-ch-1-units-and-measurements",
+              "name": "Ch 1: Units and Measurements",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Physical World and Measurement",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-physical-world-and-measurement-ch-1-units-and-measurements-si-units-significant-figures-uncertainty-dimensional-an",
+                  "name": "SI Units, Significant Figures, Uncertainty, Dimensional Analysis & Applications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply dimensional analysis and significant figure rules."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Physical World and Measurement",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit I",
+                "Unit II",
+                "Unit III"
+              ],
+              "combined_marks": 23
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-kinematics",
+          "name": "Kinematics",
+          "chapter_number": "Unit II",
+          "component_type": "theory",
+          "discipline": "Mechanics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Kinematics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-kinematics-ch-2-motion-in-a-straight-line",
+              "name": "Ch 2: Motion in a Straight Line",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Kinematics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-kinematics-ch-2-motion-in-a-straight-line-frame-of-reference-calculus-treatment-of-motion-v-t-and-x-t-graphs-kinem",
+                  "name": "Frame of Reference, Calculus Treatment of Motion, v-t and x-t Graphs, Kinematic Equations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-physical-world-and-measurement-ch-1-units-and-measurements-si-units-significant-figures-uncertainty-dimensional-an"
+                  ],
+                  "learning_objectives": [
+                    "Analyse 1D motion graphically and with calculus."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Kinematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-physics-kinematics-ch-3-motion-in-a-plane",
+              "name": "Ch 3: Motion in a Plane",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Kinematics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-kinematics-ch-3-motion-in-a-plane-vectors-dot-cross-product-projectile-motion-uniform-circular-motion",
+                  "name": "Vectors, Dot & Cross Product, Projectile Motion, Uniform Circular Motion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-kinematics-ch-2-motion-in-a-straight-line-frame-of-reference-calculus-treatment-of-motion-v-t-and-x-t-graphs-kinem"
+                  ],
+                  "learning_objectives": [
+                    "Solve 2D vector, projectile, and circular motion problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Kinematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit I",
+                "Unit II",
+                "Unit III"
+              ],
+              "combined_marks": 23
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-laws-of-motion",
+          "name": "Laws of Motion",
+          "chapter_number": "Unit III",
+          "component_type": "theory",
+          "discipline": "Mechanics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 3,
+              "section": "Laws of Motion",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-laws-of-motion-ch-4-laws-of-motion",
+              "name": "Ch 4: Laws of Motion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 3,
+                  "section": "Laws of Motion",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-laws-of-motion-ch-4-laws-of-motion-newton-s-laws-impulse-conservation-of-momentum-equilibrium-friction-banked-circ",
+                  "name": "Newton's Laws, Impulse, Conservation of Momentum, Equilibrium, Friction, Banked Circular Road",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-kinematics-ch-3-motion-in-a-plane-vectors-dot-cross-product-projectile-motion-uniform-circular-motion"
+                  ],
+                  "learning_objectives": [
+                    "Analyse free-body diagrams, friction, and circular dynamics."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 3,
+                      "section": "Laws of Motion",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit I",
+                "Unit II",
+                "Unit III"
+              ],
+              "combined_marks": 23
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-work-energy-and-power",
+          "name": "Work, Energy and Power",
+          "chapter_number": "Unit IV",
+          "component_type": "theory",
+          "discipline": "Mechanics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 4,
+              "section": "Work, Energy and Power",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-work-energy-and-power-ch-5-work-energy-and-power",
+              "name": "Ch 5: Work, Energy and Power",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 4,
+                  "section": "Work, Energy and Power",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-work-energy-and-power-ch-5-work-energy-and-power-work-by-constant-variable-force-work-energy-theorem-spring-pe-con",
+                  "name": "Work by Constant/Variable Force, Work-Energy Theorem, Spring PE, Conservative Forces, Vertical Circle, Collisions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-laws-of-motion-ch-4-laws-of-motion-newton-s-laws-impulse-conservation-of-momentum-equilibrium-friction-banked-circ"
+                  ],
+                  "learning_objectives": [
+                    "Apply energy conservation and 1D/2D elastic & inelastic collisions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Work, Energy and Power",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit IV",
+                "Unit V",
+                "Unit VI"
+              ],
+              "combined_marks": 17
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-motion-of-system-of-particles-and-rigid-body",
+          "name": "Motion of System of Particles and Rigid Body",
+          "chapter_number": "Unit V",
+          "component_type": "theory",
+          "discipline": "Mechanics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 4,
+              "section": "Motion of System of Particles and Rigid Body",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-motion-of-system-of-particles-and-rigid-body-ch-6-system-of-particles-and-rotational-motion",
+              "name": "Ch 6: System of Particles and Rotational Motion",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 4,
+                  "section": "Motion of System of Particles and Rigid Body",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-motion-of-system-of-particles-and-rigid-body-ch-6-system-of-particles-and-rotational-motion-centre-of-mass-torque",
+                  "name": "Centre of Mass, Torque, Angular Momentum Conservation, Rigid Body Equilibrium, Moment of Inertia, Radius of Gyration",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-work-energy-and-power-ch-5-work-energy-and-power-work-by-constant-variable-force-work-energy-theorem-spring-pe-con"
+                  ],
+                  "learning_objectives": [
+                    "Compare linear and rotational dynamics and apply angular momentum conservation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Motion of System of Particles and Rigid Body",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit IV",
+                "Unit V",
+                "Unit VI"
+              ],
+              "combined_marks": 17
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-gravitation",
+          "name": "Gravitation",
+          "chapter_number": "Unit VI",
+          "component_type": "theory",
+          "discipline": "Gravitation",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 4,
+              "section": "Gravitation",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-gravitation-ch-7-gravitation",
+              "name": "Ch 7: Gravitation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 4,
+                  "section": "Gravitation",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-gravitation-ch-7-gravitation-kepler-s-laws-universal-law-of-gravitation-variation-of-g-gravitational-potential-ene",
+                  "name": "Kepler's Laws, Universal Law of Gravitation, Variation of g, Gravitational Potential Energy, Escape & Orbital Velocity",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-work-energy-and-power-ch-5-work-energy-and-power-work-by-constant-variable-force-work-energy-theorem-spring-pe-con"
+                  ],
+                  "learning_objectives": [
+                    "Derive variation of g, escape speed, and satellite orbital energy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Gravitation",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit IV",
+                "Unit V",
+                "Unit VI"
+              ],
+              "combined_marks": 17
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-properties-of-bulk-matter",
+          "name": "Properties of Bulk Matter",
+          "chapter_number": "Unit VII",
+          "component_type": "theory",
+          "discipline": "Bulk Matter & Thermal",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 4,
+              "section": "Properties of Bulk Matter",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-properties-of-bulk-matter-ch-8-mechanical-properties-of-solids",
+              "name": "Ch 8: Mechanical Properties of Solids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 4,
+                  "section": "Properties of Bulk Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-properties-of-bulk-matter-ch-8-mechanical-properties-of-solids-stress-strain-hooke-s-law-young-s-bulk-shear-moduli",
+                  "name": "Stress-Strain, Hooke's Law, Young's/Bulk/Shear Moduli, Poisson's Ratio, Elastic Energy",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-laws-of-motion-ch-4-laws-of-motion-newton-s-laws-impulse-conservation-of-momentum-equilibrium-friction-banked-circ"
+                  ],
+                  "learning_objectives": [
+                    "Analyse elastic moduli and stress-strain curves."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 4,
+                      "section": "Properties of Bulk Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-physics-properties-of-bulk-matter-ch-9-mechanical-properties-of-fluids",
+              "name": "Ch 9: Mechanical Properties of Fluids",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Properties of Bulk Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-properties-of-bulk-matter-ch-9-mechanical-properties-of-fluids-pascal-s-law-viscosity-stokes-law-terminal-velocity",
+                  "name": "Pascal's Law, Viscosity, Stokes' Law, Terminal Velocity, Bernoulli's Theorem, Surface Tension & Capillarity",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-work-energy-and-power-ch-5-work-energy-and-power-work-by-constant-variable-force-work-energy-theorem-spring-pe-con"
+                  ],
+                  "learning_objectives": [
+                    "Apply Bernoulli's theorem, viscosity, and surface tension equations."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Properties of Bulk Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-physics-properties-of-bulk-matter-ch-10-thermal-properties-of-matter",
+              "name": "Ch 10: Thermal Properties of Matter",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Properties of Bulk Matter",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-properties-of-bulk-matter-ch-10-thermal-properties-of-matter-thermal-expansion-specific-heat-calorimetry-latent-he",
+                  "name": "Thermal Expansion, Specific Heat, Calorimetry, Latent Heat, Conduction, Convection, Radiation, Wien's & Stefan's Laws",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Solve calorimetry and heat transfer problems."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Properties of Bulk Matter",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit VII",
+                "Unit VIII",
+                "Unit IX"
+              ],
+              "combined_marks": 20
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-thermodynamics",
+          "name": "Thermodynamics",
+          "chapter_number": "Unit VIII",
+          "component_type": "theory",
+          "discipline": "Thermodynamics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 5,
+              "section": "Thermodynamics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-thermodynamics-ch-11-thermodynamics",
+              "name": "Ch 11: Thermodynamics",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Thermodynamics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-thermodynamics-ch-11-thermodynamics-zeroth-first-and-second-laws-isothermal-adiabatic-reversible-irreversible-and",
+                  "name": "Zeroth, First, and Second Laws; Isothermal, Adiabatic, Reversible, Irreversible, and Cyclic Processes",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply First Law dQ = dU + dW and distinguish thermodynamic processes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Thermodynamics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit VII",
+                "Unit VIII",
+                "Unit IX"
+              ],
+              "combined_marks": 20
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-behaviour-of-perfect-gases-and-kinetic-theory-of-gases",
+          "name": "Behaviour of Perfect Gases and Kinetic Theory of Gases",
+          "chapter_number": "Unit IX",
+          "component_type": "theory",
+          "discipline": "Kinetic Theory",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 5,
+              "section": "Behaviour of Perfect Gases and Kinetic Theory of Gases",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-behaviour-of-perfect-gases-and-kinetic-theory-of-gases-ch-12-kinetic-theory",
+              "name": "Ch 12: Kinetic Theory",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 5,
+                  "section": "Behaviour of Perfect Gases and Kinetic Theory of Gases",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-behaviour-of-perfect-gases-and-kinetic-theory-of-gases-ch-12-kinetic-theory-ideal-gas-equation-ktg-assumptions-pre",
+                  "name": "Ideal Gas Equation, KTG Assumptions, Pressure, RMS Speed, Degrees of Freedom, Equipartition of Energy, Mean Free Path",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-thermodynamics-ch-11-thermodynamics-zeroth-first-and-second-laws-isothermal-adiabatic-reversible-irreversible-and"
+                  ],
+                  "learning_objectives": [
+                    "Relate temperature to molecular kinetic energy and specific heats."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 5,
+                      "section": "Behaviour of Perfect Gases and Kinetic Theory of Gases",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extensions": {
+            "unit_group_weightage": {
+              "units": [
+                "Unit VII",
+                "Unit VIII",
+                "Unit IX"
+              ],
+              "combined_marks": 20
+            }
+          }
+        },
+        {
+          "id": "cbse-class11-physics-oscillations-and-waves",
+          "name": "Oscillations and Waves",
+          "chapter_number": "Unit X",
+          "component_type": "theory",
+          "discipline": "Waves & Oscillations",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 10,
+              "total_exam_marks": 70,
+              "weightage_percent": 14.29,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Oscillations and Waves",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 6,
+              "section": "Oscillations and Waves",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-oscillations-and-waves-ch-13-oscillations",
+              "name": "Ch 13: Oscillations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Oscillations and Waves",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-oscillations-and-waves-ch-13-oscillations-periodic-motion-shm-equations-phase-spring-oscillations-energy-in-shm-si",
+                  "name": "Periodic Motion, SHM Equations, Phase, Spring Oscillations, Energy in SHM, Simple Pendulum Time Period",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class11-physics-work-energy-and-power-ch-5-work-energy-and-power-work-by-constant-variable-force-work-energy-theorem-spring-pe-con"
+                  ],
+                  "learning_objectives": [
+                    "Derive SHM energy and simple pendulum period."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Oscillations and Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class11-physics-oscillations-and-waves-ch-14-waves",
+              "name": "Ch 14: Waves",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 6,
+                  "section": "Oscillations and Waves",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-oscillations-and-waves-ch-14-waves-transverse-longitudinal-waves-progressive-wave-relation-superposition-standing",
+                  "name": "Transverse & Longitudinal Waves, Progressive Wave Relation, Superposition, Standing Waves in Strings & Organ Pipes, Beats",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse standing wave harmonics and beat frequencies."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 6,
+                      "section": "Oscillations and Waves",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class11-physics-class-xi-physics-practicals-activities-project-30-marks",
+          "name": "Class XI Physics Practicals, Activities & Project (30 Marks)",
+          "chapter_number": "Practicals",
+          "component_type": "practical",
+          "discipline": "Practical / Lab",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cbse-class11-12-physics-2026-27",
+              "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+              "page": 7,
+              "section": "Class XI Physics Practicals, Activities & Project (30 Marks)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class11-physics-class-xi-physics-practicals-activities-project-30-marks-section-a-b-experiments-8-experiments-and-activities-6-act",
+              "name": "Section A & B Experiments (8+ Experiments) and Activities (6+ Activities)",
+              "component_type": "practical",
+              "source_references": [
+                {
+                  "document_id": "cbse-class11-12-physics-2026-27",
+                  "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                  "page": 7,
+                  "section": "Class XI Physics Practicals, Activities & Project (30 Marks)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class11-physics-class-xi-physics-practicals-activities-project-30-marks-section-a-b-experiments-8-experiments-and-activities-6-act-section-a-experi",
+                  "name": "Section A Experiments (10 listed: Vernier Callipers, Screw Gauge, Spherometer, Beam Balance, Parallelogram Law, Simple Pendulum, Friction, Inclined Plane)",
+                  "component_type": "practical",
+                  "prerequisites": [
+                    "cbse-class11-physics-physical-world-and-measurement-ch-1-units-and-measurements-si-units-significant-figures-uncertainty-dimensional-an"
+                  ],
+                  "learning_objectives": [
+                    "Perform at least 4 Section A mechanics & measurement experiments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Class XI Physics Practicals, Activities & Project (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-physics-class-xi-physics-practicals-activities-project-30-marks-section-a-b-experiments-8-experiments-and-activities-6-act-section-b-experi",
+                  "name": "Section B Experiments (10 listed: Young's Modulus, Helical Spring, Boyle's Law, Capillary Rise, Viscosity, Cooling Curve, Specific Heat, Sonometer, Resonance Tube)",
+                  "component_type": "practical",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform at least 4 Section B properties of matter, heat & sound experiments."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Class XI Physics Practicals, Activities & Project (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class11-physics-class-xi-physics-practicals-activities-project-30-marks-section-a-b-experiments-8-experiments-and-activities-6-act-activities-secti",
+                  "name": "Activities (Section A: 7 listed; Section B: 7 listed) & Investigatory Project",
+                  "component_type": "project",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Perform at least 3 activities from each section and submit investigatory project report."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class11-12-physics-2026-27",
+                      "document_title": "CBSE Senior Secondary Curriculum — Physics Code 042 Classes XI-XII (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+                      "page": 7,
+                      "section": "Class XI Physics Practicals, Activities & Project (30 Marks)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class06-social-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2024",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class06-sst-exploring-society-2026-27",
+        "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class06-sst-exploring-society-prelims.pdf",
+        "publication_year": "2024",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Exploring Society: India and Beyond — Grade 6 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class06-social-science",
+      "name": "Social Science (Exploring Society: India and Beyond)",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class06-sst-exploring-society-2026-27",
+          "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class06-social-science-locating-places-on-the-earth",
+          "name": "Locating Places on the Earth",
+          "chapter_number": "Chapter 1",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones",
+              "name": "Maps, Coordinates, and Time Zones",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-map-components-distance-direction-and-symbols",
+                  "name": "Map Components: Distance, Direction, and Symbols",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read maps using scale, cardinal directions, and conventional symbols."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-latitudes-longitudes-and-local-standard-time-i",
+                  "name": "Latitudes, Longitudes, and Local/Standard Time (IST)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-map-components-distance-direction-and-symbols"
+                  ],
+                  "learning_objectives": [
+                    "Locate places using geographic coordinates and calculate time differences across longitudes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-oceans-and-continents",
+          "name": "Oceans and Continents",
+          "chapter_number": "Chapter 2",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-oceans-and-continents-earth-s-hydrosphere-and-lithosphere",
+              "name": "Earth's Hydrosphere and Lithosphere",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-oceans-and-continents-earth-s-hydrosphere-and-lithosphere-distribution-of-oceans-and-continents",
+                  "name": "Distribution of Oceans and Continents",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-map-components-distance-direction-and-symbols"
+                  ],
+                  "learning_objectives": [
+                    "Identify the major oceans and continents and their role in climate and life."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-oceans-and-continents-earth-s-hydrosphere-and-lithosphere-marine-life-ocean-disasters-and-islands",
+                  "name": "Marine Life, Ocean Disasters, and Islands",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-map-components-distance-direction-and-symbols"
+                  ],
+                  "learning_objectives": [
+                    "Understand tsunamis, cyclones, and conservation of oceans."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-landforms-and-life",
+          "name": "Landforms and Life",
+          "chapter_number": "Chapter 3",
+          "component_type": "theory",
+          "discipline": "Theme A — Geography",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-landforms-and-life-major-landforms-and-human-adaptation",
+              "name": "Major Landforms and Human Adaptation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-landforms-and-life-major-landforms-and-human-adaptation-mountains-plateaus-and-plains",
+                  "name": "Mountains, Plateaus, and Plains",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-map-components-distance-direction-and-symbols"
+                  ],
+                  "learning_objectives": [
+                    "Classify mountains, plateaus, and plains and their formation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-landforms-and-life-major-landforms-and-human-adaptation-human-livelihoods-and-challenges-across-landforms",
+                  "name": "Human Livelihoods and Challenges Across Landforms",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-locating-places-on-the-earth-maps-coordinates-and-time-zones-map-components-distance-direction-and-symbols"
+                  ],
+                  "learning_objectives": [
+                    "Relate landforms to agriculture, settlement, and cultural life."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-timeline-and-sources-of-history",
+          "name": "Timeline and Sources of History",
+          "chapter_number": "Chapter 4",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence",
+              "name": "Historical Time and Evidence",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil",
+                  "name": "Measuring Historical Time: BCE, CE, Centuries, Millennia",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret timelines and chronological notation (BCE/CE)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-archaeological-and-literary-sources-of-history",
+                  "name": "Archaeological and Literary Sources of History",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish archaeological, epigraphic, numismatic, and literary sources."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-india-that-is-bharat",
+          "name": "India, That Is Bharat",
+          "chapter_number": "Chapter 5",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-india-that-is-bharat-names-and-geographical-identity-of-india",
+              "name": "Names and Geographical Identity of India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-india-that-is-bharat-names-and-geographical-identity-of-india-early-names-of-india-sapta-sindhava-bharatava",
+                  "name": "Early Names of India: Sapta Sindhava, Bharatavarsha, Jambudvipa",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil"
+                  ],
+                  "learning_objectives": [
+                    "Trace historical names and geographical conception of India in ancient texts."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-india-that-is-bharat-names-and-geographical-identity-of-india-how-foreigners-named-india-sindhu-hind-indoi",
+                  "name": "How Foreigners Named India: Sindhu, Hind, Indoi, India",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil"
+                  ],
+                  "learning_objectives": [
+                    "Explain the linguistic evolution of 'India' and 'Hindustan'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-the-beginnings-of-indian-civilisation",
+          "name": "The Beginnings of Indian Civilisation",
+          "chapter_number": "Chapter 6",
+          "component_type": "theory",
+          "discipline": "Theme B — History",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-the-beginnings-of-indian-civilisation-indus-sarasvati-harappan-civilisation",
+              "name": "Indus-Sarasvati (Harappan) Civilisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-the-beginnings-of-indian-civilisation-indus-sarasvati-harappan-civilisation-urban-planning-drainage-and-arc",
+                  "name": "Urban Planning, Drainage, and Architecture",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil"
+                  ],
+                  "learning_objectives": [
+                    "Describe planned Harappan cities such as Harappa, Mohenjo-daro, Dholavira, and Lothal."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-the-beginnings-of-indian-civilisation-indus-sarasvati-harappan-civilisation-agriculture-trade-crafts-seals",
+                  "name": "Agriculture, Trade, Crafts, Seals, and Decline",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-the-beginnings-of-indian-civilisation-indus-sarasvati-harappan-civilisation-urban-planning-drainage-and-arc"
+                  ],
+                  "learning_objectives": [
+                    "Analyse Harappan economy, crafts, trade networks, and hypotheses for decline."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-india-s-cultural-roots",
+          "name": "India's Cultural Roots",
+          "chapter_number": "Chapter 7",
+          "component_type": "theory",
+          "discipline": "Theme C — Cultural Heritage",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-india-s-cultural-roots-philosophical-and-religious-traditions",
+              "name": "Philosophical and Religious Traditions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-india-s-cultural-roots-philosophical-and-religious-traditions-vedic-culture-and-upanishadic-thought",
+                  "name": "Vedic Culture and Upanishadic Thought",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil"
+                  ],
+                  "learning_objectives": [
+                    "Explore early Vedic traditions and philosophical inquiry in the Upanishads."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-india-s-cultural-roots-philosophical-and-religious-traditions-buddhism-jainism-and-folk-tribal-traditions",
+                  "name": "Buddhism, Jainism, and Folk/Tribal Traditions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-timeline-and-sources-of-history-historical-time-and-evidence-measuring-historical-time-bce-ce-centuries-mil"
+                  ],
+                  "learning_objectives": [
+                    "Explain core teachings of Buddhism, Jainism, and diverse indigenous traditions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-unity-in-diversity-or-many-in-the-one",
+          "name": "Unity in Diversity, or 'Many in the One'",
+          "chapter_number": "Chapter 8",
+          "component_type": "theory",
+          "discipline": "Theme C — Cultural Heritage",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-unity-in-diversity-or-many-in-the-one-cultural-pluralism-of-india",
+              "name": "Cultural Pluralism of India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-unity-in-diversity-or-many-in-the-one-cultural-pluralism-of-india-diversity-in-food-textiles-festivals-and",
+                  "name": "Diversity in Food, Textiles, Festivals, and Epics",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Appreciate India's linguistic, culinary, clothing, and artistic diversity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-unity-in-diversity-or-many-in-the-one-cultural-pluralism-of-india-underlying-cultural-unity-across-regions",
+                  "name": "Underlying Cultural Unity Across Regions",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse how shared traditions weave unity across regional diversity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-family-and-community",
+          "name": "Family and Community",
+          "chapter_number": "Chapter 9",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-family-and-community-primary-social-institutions",
+              "name": "Primary Social Institutions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-family-and-community-primary-social-institutions-roles-and-values-in-families",
+                  "name": "Roles and Values in Families",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Understand joint and nuclear families and mutual responsibilities."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-family-and-community-primary-social-institutions-community-cooperation-and-interdependence",
+                  "name": "Community Cooperation and Interdependence",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Recognise how communities collaborate for shared welfare."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-grassroots-democracy-part-1-governance",
+          "name": "Grassroots Democracy — Part 1: Governance",
+          "chapter_number": "Chapter 10",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government",
+              "name": "Meaning and Organs of Government",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-need-for-rules-and-three-organs-leg",
+                  "name": "Need for Rules and Three Organs: Legislature, Executive, Judiciary",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Define governance and explain separation of legislative, executive, and judicial functions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-three-tiers-of-government-and-repre",
+                  "name": "Three Tiers of Government and Representative Democracy",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-need-for-rules-and-three-organs-leg"
+                  ],
+                  "learning_objectives": [
+                    "Identify local, state, and central levels of Indian democracy."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-grassroots-democracy-part-2-local-government-in-rural-areas",
+          "name": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+          "chapter_number": "Chapter 11",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-grassroots-democracy-part-2-local-government-in-rural-areas-panchayati-raj-system",
+              "name": "Panchayati Raj System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-grassroots-democracy-part-2-local-government-in-rural-areas-panchayati-raj-system-gram-sabha-and-gram-panch",
+                  "name": "Gram Sabha and Gram Panchayat",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-need-for-rules-and-three-organs-leg"
+                  ],
+                  "learning_objectives": [
+                    "Explain the structure and functions of Gram Sabha and Gram Panchayat."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-grassroots-democracy-part-2-local-government-in-rural-areas-panchayati-raj-system-panchayat-samiti-and-zila",
+                  "name": "Panchayat Samiti and Zila Parishad",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-need-for-rules-and-three-organs-leg"
+                  ],
+                  "learning_objectives": [
+                    "Trace the three-tier rural local governance system and child-friendly initiatives."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-grassroots-democracy-part-3-local-government-in-urban-areas",
+          "name": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+          "chapter_number": "Chapter 12",
+          "component_type": "theory",
+          "discipline": "Theme D — Governance and Democracy",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-grassroots-democracy-part-3-local-government-in-urban-areas-urban-local-bodies",
+              "name": "Urban Local Bodies",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-grassroots-democracy-part-3-local-government-in-urban-areas-urban-local-bodies-municipal-corporations-munic",
+                  "name": "Municipal Corporations, Municipal Councils, and Nagar Panchayats",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-need-for-rules-and-three-organs-leg"
+                  ],
+                  "learning_objectives": [
+                    "Classify urban local bodies by city size and describe ward-level participation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-grassroots-democracy-part-3-local-government-in-urban-areas-urban-local-bodies-civic-services-and-citizen-p",
+                  "name": "Civic Services and Citizen Participation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-grassroots-democracy-part-1-governance-meaning-and-organs-of-government-need-for-rules-and-three-organs-leg"
+                  ],
+                  "learning_objectives": [
+                    "Explain responsibilities of urban bodies in sanitation, water, and civic infrastructure."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-the-value-of-work",
+          "name": "The Value of Work",
+          "chapter_number": "Chapter 13",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-the-value-of-work-economic-and-non-economic-activities",
+              "name": "Economic and Non-Economic Activities",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-the-value-of-work-economic-and-non-economic-activities-distinguishing-economic-and-non-economic-activities",
+                  "name": "Distinguishing Economic and Non-Economic Activities",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Differentiate paid/market work from unpaid caregiving and community service."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-the-value-of-work-economic-and-non-economic-activities-dignity-of-labour-and-value-creation",
+                  "name": "Dignity of Labour and Value Creation",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-the-value-of-work-economic-and-non-economic-activities-distinguishing-economic-and-non-economic-activities"
+                  ],
+                  "learning_objectives": [
+                    "Appreciate the social and economic value of diverse forms of work."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-social-science-economic-activities-around-us",
+          "name": "Economic Activities Around Us",
+          "chapter_number": "Chapter 14",
+          "component_type": "theory",
+          "discipline": "Theme E — Economics",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-sst-exploring-society-2026-27",
+              "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+              "page": 19,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-social-science-economic-activities-around-us-three-sectors-of-economic-activity",
+              "name": "Three Sectors of Economic Activity",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                  "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                  "page": 19,
+                  "section": "Contents",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-social-science-economic-activities-around-us-three-sectors-of-economic-activity-primary-secondary-and-tertiary-sectors",
+                  "name": "Primary, Secondary, and Tertiary Sectors",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-the-value-of-work-economic-and-non-economic-activities-distinguishing-economic-and-non-economic-activities"
+                  ],
+                  "learning_objectives": [
+                    "Classify agriculture/mining (primary), manufacturing (secondary), and services (tertiary)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-social-science-economic-activities-around-us-three-sectors-of-economic-activity-interdependence-of-economic-sectors-case-s",
+                  "name": "Interdependence of Economic Sectors (Case Study: Milk Cooperatives)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cbse-class06-social-science-the-value-of-work-economic-and-non-economic-activities-distinguishing-economic-and-non-economic-activities"
+                  ],
+                  "learning_objectives": [
+                    "Trace how primary producers, processors, and service providers collaborate."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-sst-exploring-society-2026-27",
+                      "document_title": "Exploring Society: India and Beyond — Social Science Textbook for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf",
+                      "page": 19,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

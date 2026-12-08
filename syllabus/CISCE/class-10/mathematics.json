@@ -1,0 +1,832 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class10-mathematics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE)",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "ICSE 2027",
+    "publication_year": "2025",
+    "examination": "ICSE (Indian Certificate of Secondary Education)",
+    "language": "English",
+    "subject_code": "51",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": 0,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "External Theory Paper (3 hours)",
+          "component_type": "theory",
+          "marks": 80,
+          "notes": "Compulsory Section A + choice Section B; logarithmic/trig tables permitted."
+        },
+        {
+          "name": "Internal Assessment (Two Assignments)",
+          "component_type": "internal_assessment",
+          "marks": 20,
+          "notes": "10 marks Subject Teacher + 10 marks External Examiner."
+        }
+      ],
+      "passing_criteria": "ICSE Group II Mathematics; overall passing threshold 33%.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "icse-2027-mathematics",
+        "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+        "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+        "local_path": "syllabus/sources/CISCE/icse-2027-mathematics.pdf",
+        "publication_year": "2025",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE)",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "cisce_stage": "ICSE (Classes IX-X)",
+      "cisce_group": "Group II"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class10-mathematics",
+      "name": "Mathematics",
+      "canonical_subject": "Mathematics",
+      "subject_code": "51",
+      "availability": "elective",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": 0,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "icse-2027-mathematics",
+          "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+          "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+          "page": 8,
+          "section": "Mathematics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class10-mathematics-commercial-mathematics",
+          "name": "Commercial Mathematics",
+          "chapter_number": "1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 8,
+              "section": "Commercial Mathematics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-commercial-mathematics-gst-banking-shares-and-dividends",
+              "name": "GST, Banking & Shares and Dividends",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 8,
+                  "section": "Commercial Mathematics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-commercial-mathematics-gst-banking-shares-and-dividends-goods-and-services-tax-cgst-sgst-discounts",
+                  "name": "Goods and Services Tax (CGST/SGST) & Discounts",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute consumer price including inverse tax cases"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Commercial Mathematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-commercial-mathematics-gst-banking-shares-and-dividends-recurring-deposit-accounts-interest-maturity-value",
+                  "name": "Recurring Deposit Accounts (Interest & Maturity Value)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-commercial-mathematics-gst-banking-shares-and-dividends-goods-and-services-tax-cgst-sgst-discounts"
+                  ],
+                  "learning_objectives": [
+                    "Use I = P*n(n+1)*r/(2*12*100) and MV = P*n + I"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Commercial Mathematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-commercial-mathematics-gst-banking-shares-and-dividends-shares-and-dividends-fv-mv-income-return",
+                  "name": "Shares and Dividends (FV, MV, Income & Return %)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-commercial-mathematics-gst-banking-shares-and-dividends-goods-and-services-tax-cgst-sgst-discounts"
+                  ],
+                  "learning_objectives": [
+                    "Solve share investment problems excluding brokerage"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Commercial Mathematics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 8,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation",
+              "name": "Inequations, Quadratics, Ratio & Factorisation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 8,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-linear-inequations-in-one-variable-n-w-z-r-number-line",
+                  "name": "Linear Inequations in One Variable (N, W, Z, R) & Number Line",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write set notation solutions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-quadratic-equations-discriminant-factorisation-formula-wor",
+                  "name": "Quadratic Equations: Discriminant, Factorisation, Formula & Word Problems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-linear-inequations-in-one-variable-n-w-z-r-number-line"
+                  ],
+                  "learning_objectives": [
+                    "Classify real, equal, and complex roots via b^2-4ac"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-ratio-proportion-componendo-dividendo-alternendo-invertend",
+                  "name": "Ratio & Proportion (Componendo, Dividendo, Alternendo, Invertendo) & Factor/Remainder Theorem",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-linear-inequations-in-one-variable-n-w-z-r-number-line"
+                  ],
+                  "learning_objectives": [
+                    "Factorise degree-3 polynomials completely"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 8,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cisce-class10-mathematics-algebra-matrices-progressions-coordinate-geometry",
+              "name": "Matrices, Progressions & Coordinate Geometry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 9,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-algebra-matrices-progressions-coordinate-geometry-2x2-matrices-addition-subtraction-scalar-matrix-multiplicat",
+                  "name": "2x2 Matrices: Addition, Subtraction, Scalar & Matrix Multiplication",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-linear-inequations-in-one-variable-n-w-z-r-number-line"
+                  ],
+                  "learning_objectives": [
+                    "Verify compatibility and identity/null matrices"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-algebra-matrices-progressions-coordinate-geometry-arithmetic-progression-ap-geometric-progression-gp",
+                  "name": "Arithmetic Progression (AP) & Geometric Progression (GP)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-linear-inequations-in-one-variable-n-w-z-r-number-line"
+                  ],
+                  "learning_objectives": [
+                    "Find general terms and sum of n terms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-algebra-matrices-progressions-coordinate-geometry-reflection-in-axes-lines-origin-section-midpoint-formula-eq",
+                  "name": "Reflection in Axes/Lines/Origin, Section/Midpoint Formula & Equation of Straight Line",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-algebra-inequations-quadratics-ratio-factorisation-linear-inequations-in-one-variable-n-w-z-r-number-line"
+                  ],
+                  "learning_objectives": [
+                    "Use slope-intercept y=mx+c, two-point form, parallel/perpendicular conditions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Algebra",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-geometry",
+          "name": "Geometry",
+          "chapter_number": "3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 9,
+              "section": "Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-geometry-similarity-loci-circles",
+              "name": "Similarity, Loci & Circles",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 9,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-geometry-similarity-loci-circles-similar-triangles-sss-sas-aa-basic-proportionality-area-ratio-theorem",
+                  "name": "Similar Triangles (SSS, SAS, AA), Basic Proportionality & Area Ratio Theorem",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Apply scale similarity to maps and models"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-geometry-similarity-loci-circles-loci-theorems-constructions",
+                  "name": "Loci Theorems & Constructions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-geometry-similarity-loci-circles-similar-triangles-sss-sas-aa-basic-proportionality-area-ratio-theorem"
+                  ],
+                  "learning_objectives": [
+                    "Construct equidistant and angle-bisector loci"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-geometry-similarity-loci-circles-circles-angle-cyclic-quadrilateral-tangent-secant-alternate-segment-theorems",
+                  "name": "Circles: Angle, Cyclic Quadrilateral, Tangent-Secant & Alternate Segment Theorems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-geometry-similarity-loci-circles-similar-triangles-sss-sas-aa-basic-proportionality-area-ratio-theorem"
+                  ],
+                  "learning_objectives": [
+                    "Prove and apply circle theorems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 9,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-geometry-similarity-loci-circles-geometric-constructions-tangents-circumcircles-incircles-triangle-regular-he",
+                  "name": "Geometric Constructions: Tangents, Circumcircles & Incircles (Triangle & Regular Hexagon)",
+                  "component_type": "activity",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-geometry-similarity-loci-circles-circles-angle-cyclic-quadrilateral-tangent-secant-alternate-segment-theorems"
+                  ],
+                  "learning_objectives": [
+                    "Construct tangents from external point"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Geometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-mensuration",
+          "name": "Mensuration",
+          "chapter_number": "4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 10,
+              "section": "Mensuration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-mensuration-cylinder-cone-sphere",
+              "name": "Cylinder, Cone & Sphere",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 10,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-mensuration-cylinder-cone-sphere-curved-total-surface-area-volume-of-right-circular-cylinder-cone-sphere",
+                  "name": "Curved/Total Surface Area & Volume of Right Circular Cylinder, Cone & Sphere",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-geometry-similarity-loci-circles-similar-triangles-sss-sas-aa-basic-proportionality-area-ratio-theorem"
+                  ],
+                  "learning_objectives": [
+                    "Solve melting-recasting and combination problems (frustum excluded)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Mensuration",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-trigonometry",
+          "name": "Trigonometry",
+          "chapter_number": "5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 10,
+              "section": "Trigonometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-trigonometry-identities-heights-and-distances",
+              "name": "Identities & Heights and Distances",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 10,
+                  "section": "Trigonometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-trigonometry-identities-heights-and-distances-trigonometric-identities-sin-2-cos-2-1-1-tan-2-sec-2-1-cot-2-co",
+                  "name": "Trigonometric Identities (sin^2+cos^2=1, 1+tan^2=sec^2, 1+cot^2=cosec^2)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Prove algebraic trigonometric identities"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Trigonometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-trigonometry-identities-heights-and-distances-heights-and-distances-up-to-two-right-angled-triangles",
+                  "name": "Heights and Distances (Up to Two Right-Angled Triangles)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-trigonometry-identities-heights-and-distances-trigonometric-identities-sin-2-cos-2-1-1-tan-2-sec-2-1-cot-2-co"
+                  ],
+                  "learning_objectives": [
+                    "Solve 2D elevation/depression problems using tables"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Trigonometry",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-statistics",
+          "name": "Statistics",
+          "chapter_number": "6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 10,
+              "section": "Statistics",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-statistics-central-tendency-histograms-ogive",
+              "name": "Central Tendency, Histograms & Ogive",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 10,
+                  "section": "Statistics",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-statistics-central-tendency-histograms-ogive-mean-direct-short-cut-step-deviation-median-class-modal-class",
+                  "name": "Mean (Direct, Short-cut, Step-deviation), Median Class, Modal Class",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compute measures for grouped/ungrouped data"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Statistics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cisce-class10-mathematics-statistics-central-tendency-histograms-ogive-histograms-mode-estimation-less-than-ogive-median-quartiles-iqr",
+                  "name": "Histograms (Mode Estimation) & Less-Than Ogive (Median, Quartiles, IQR)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-statistics-central-tendency-histograms-ogive-mean-direct-short-cut-step-deviation-median-class-modal-class"
+                  ],
+                  "learning_objectives": [
+                    "Plot graphical distributions and derive interquartile range"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Statistics",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-probability",
+          "name": "Probability",
+          "chapter_number": "7",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 10,
+              "section": "Probability",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-probability-single-event-probability",
+              "name": "Single-Event Probability",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 10,
+                  "section": "Probability",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-probability-single-event-probability-random-experiments-sample-space-events-probability-of-single-events",
+                  "name": "Random Experiments, Sample Space, Events & Probability of Single Events",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class10-mathematics-statistics-central-tendency-histograms-ogive-mean-direct-short-cut-step-deviation-median-class-modal-class"
+                  ],
+                  "learning_objectives": [
+                    "Compute classical single-event probabilities"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 10,
+                      "section": "Probability",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class10-mathematics-internal-assessment-assignments",
+          "name": "Internal Assessment (Assignments)",
+          "chapter_number": "IA",
+          "component_type": "internal_assessment",
+          "discipline": null,
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 100,
+              "weightage_percent": 20.0,
+              "status": "officially_verified",
+              "notes": "10 marks Internal Examiner + 10 marks External Examiner.",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 11,
+                  "section": "Internal Assessment (Assignments)",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "icse-2027-mathematics",
+              "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+              "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+              "page": 11,
+              "section": "Internal Assessment (Assignments)",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class10-mathematics-internal-assessment-assignments-two-mathematics-assignments",
+              "name": "Two Mathematics Assignments",
+              "component_type": "internal_assessment",
+              "source_references": [
+                {
+                  "document_id": "icse-2027-mathematics",
+                  "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                  "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                  "page": 11,
+                  "section": "Internal Assessment (Assignments)",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class10-mathematics-internal-assessment-assignments-two-mathematics-assignments-mathematics-projects-assignments-20-marks",
+                  "name": "Mathematics Projects/Assignments (20 Marks)",
+                  "component_type": "internal_assessment",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Assessed independently by Subject Teacher (10) & External Examiner (10)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "icse-2027-mathematics",
+                      "document_title": "ICSE 2027 Mathematics (51) Regulations and Syllabuses",
+                      "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Mathematics.pdf",
+                      "page": 12,
+                      "section": "Internal Assessment (Assignments)",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

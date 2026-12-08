@@ -1,0 +1,578 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class06-english-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VI (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class06-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "Official CISCE Upper Primary English curriculum for Class VI (pages 33-41). Recommended reading list appears on page 56.",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class06-english",
+      "name": "English (Classes VI-VIII Framework)",
+      "canonical_subject": "English",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 33,
+          "section": "English (Classes VI-VIII Framework)",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-english-listening-and-speaking",
+          "name": "Listening and Speaking",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 33,
+              "section": "Listening and Speaking",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-english-listening-and-speaking-comprehension-of-spoken-texts-media",
+              "name": "Comprehension of Spoken Texts & Media",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 33,
+                  "section": "Listening and Speaking",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-english-listening-and-speaking-comprehension-of-spoken-texts-media-aural-comprehension-of-stories-poems-and-narratives",
+                  "name": "Aural Comprehension of Stories, Poems, and Narratives",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Listen and answer questions on passages and media"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 33,
+                      "section": "Listening and Speaking",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-listening-and-speaking-comprehension-of-spoken-texts-media-comprehending-public-address-interviews-social-media",
+                  "name": "Comprehending Public Address, Interviews & Social Media",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-listening-and-speaking-comprehension-of-spoken-texts-media-aural-comprehension-of-stories-poems-and-narratives"
+                  ],
+                  "learning_objectives": [
+                    "Seek clarification and elaborate ideas"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 33,
+                      "section": "Listening and Speaking",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class06-english-listening-and-speaking-oral-discourse-speech-modulation-dictation",
+              "name": "Oral Discourse, Speech Modulation & Dictation",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 34,
+                  "section": "Listening and Speaking",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-english-listening-and-speaking-oral-discourse-speech-modulation-dictation-group-discussions-debates-drama-presentations",
+                  "name": "Group Discussions, Debates, Drama & Presentations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-listening-and-speaking-comprehension-of-spoken-texts-media-aural-comprehension-of-stories-poems-and-narratives"
+                  ],
+                  "learning_objectives": [
+                    "Use multimedia visuals and commentary"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 34,
+                      "section": "Listening and Speaking",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-listening-and-speaking-oral-discourse-speech-modulation-dictation-speech-modulation-tone-gestures-stress-voice",
+                  "name": "Speech Modulation (Tone, Gestures, Stress, Voice)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Adapt speech to persuade or inform"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 34,
+                      "section": "Listening and Speaking",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-listening-and-speaking-oral-discourse-speech-modulation-dictation-language-analysis-in-mass-media-dictation",
+                  "name": "Language Analysis in Mass Media & Dictation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate language in newspapers, TV, and ads"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 34,
+                      "section": "Listening and Speaking",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-english-reading",
+          "name": "Reading",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 36,
+              "section": "Reading",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-english-reading-literary-non-literary-genres-and-themes",
+              "name": "Literary & Non-Literary Genres and Themes",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 36,
+                  "section": "Reading",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-english-reading-literary-non-literary-genres-and-themes-themes-family-diversity-heritage-world-cultures-nature",
+                  "name": "Themes: Family, Diversity, Heritage, World Cultures & Nature",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read stories, dramas, poems, travelogues, articles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 36,
+                      "section": "Reading",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-reading-literary-non-literary-genres-and-themes-inference-central-idea-poetic-structure",
+                  "name": "Inference, Central Idea & Poetic Structure",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-reading-literary-non-literary-genres-and-themes-themes-family-diversity-heritage-world-cultures-nature"
+                  ],
+                  "learning_objectives": [
+                    "Distinguish salient points from personal opinions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 36,
+                      "section": "Reading",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-english-writing",
+          "name": "Writing",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 38,
+              "section": "Writing",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-english-writing-functional-narrative-creative-writing",
+              "name": "Functional, Narrative & Creative Writing",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 38,
+                  "section": "Writing",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-english-writing-functional-narrative-creative-writing-messages-invitations-letters-formal-informal-applications",
+                  "name": "Messages, Invitations, Letters (Formal & Informal) & Applications",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write basic notices, messages, and letters"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 38,
+                      "section": "Writing",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-writing-functional-narrative-creative-writing-paragraph-writing-200-words-picture-compositions-creative-writing",
+                  "name": "Paragraph Writing (200 Words), Picture Compositions & Creative Writing",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-writing-functional-narrative-creative-writing-messages-invitations-letters-formal-informal-applications"
+                  ],
+                  "learning_objectives": [
+                    "Use linkers (firstly, then, later, finally) sequentially"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 38,
+                      "section": "Writing",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-writing-functional-narrative-creative-writing-process-approach-to-writing-plan-revise-edit-rewrite",
+                  "name": "Process Approach to Writing (Plan, Revise, Edit, Rewrite)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-writing-functional-narrative-creative-writing-messages-invitations-letters-formal-informal-applications"
+                  ],
+                  "learning_objectives": [
+                    "Follow multi-draft process writing"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 38,
+                      "section": "Writing",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-english-grammar-and-vocabulary-in-context",
+          "name": "Grammar and Vocabulary in Context",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 40,
+              "section": "Grammar and Vocabulary in Context",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-english-grammar-and-vocabulary-in-context-pronouns-verbs-tenses-sentence-conventions",
+              "name": "Pronouns, Verbs, Tenses & Sentence Conventions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 40,
+                  "section": "Grammar and Vocabulary in Context",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-english-grammar-and-vocabulary-in-context-pronouns-verbs-tenses-sentence-conventions-pronoun-cases-reflexive-pronouns-pro",
+                  "name": "Pronoun Cases, Reflexive Pronouns & Pronoun-Antecedent Agreement",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Include indefinite pronouns cleanly"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 40,
+                      "section": "Grammar and Vocabulary in Context",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-grammar-and-vocabulary-in-context-pronouns-verbs-tenses-sentence-conventions-subject-verb-agreement-transitive-in",
+                  "name": "Subject-Verb Agreement & Transitive/Intransitive Verbs",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-grammar-and-vocabulary-in-context-pronouns-verbs-tenses-sentence-conventions-pronoun-cases-reflexive-pronouns-pro"
+                  ],
+                  "learning_objectives": [
+                    "Handle intervening phrases and clauses"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 40,
+                      "section": "Grammar and Vocabulary in Context",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-grammar-and-vocabulary-in-context-pronouns-verbs-tenses-sentence-conventions-perfect-tenses-consistent-tense-infl",
+                  "name": "Perfect Tenses & Consistent Tense Inflections",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-english-grammar-and-vocabulary-in-context-pronouns-verbs-tenses-sentence-conventions-pronoun-cases-reflexive-pronouns-pro"
+                  ],
+                  "learning_objectives": [
+                    "Identify inappropriate shifts in verb tense"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 40,
+                      "section": "Grammar and Vocabulary in Context",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class06-english-grammar-and-vocabulary-in-context-vocabulary-affixes-figures-of-speech",
+              "name": "Vocabulary, Affixes & Figures of Speech",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 41,
+                  "section": "Grammar and Vocabulary in Context",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-english-grammar-and-vocabulary-in-context-vocabulary-affixes-figures-of-speech-context-clues-affixes-roots-reference-skil",
+                  "name": "Context Clues, Affixes, Roots & Reference Skills",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Determine word meanings and parts of speech"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 41,
+                      "section": "Grammar and Vocabulary in Context",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-english-grammar-and-vocabulary-in-context-vocabulary-affixes-figures-of-speech-figures-of-speech-in-context",
+                  "name": "Figures of Speech in Context",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Interpret simile, metaphor, personification, alliteration"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 41,
+                      "section": "Grammar and Vocabulary in Context",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

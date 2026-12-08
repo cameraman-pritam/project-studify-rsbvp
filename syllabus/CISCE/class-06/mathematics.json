@@ -1,0 +1,790 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class06-mathematics-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VI (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class06-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "Official CISCE Upper Primary Mathematics curriculum for Class VI (pages 100-114).",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class06-mathematics",
+      "name": "Mathematics",
+      "canonical_subject": "Mathematics",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 100,
+          "section": "Mathematics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-mathematics-number-system",
+          "name": "Number System",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 101,
+              "section": "Number System",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers",
+              "name": "Large Numbers, Whole Numbers & Integers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 101,
+                  "section": "Number System",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-8-digit-numbers-indian-international-systems-place-value-e",
+                  "name": "8-Digit Numbers: Indian & International Systems, Place Value & Estimation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare systems and convert length/mass units"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 101,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-whole-numbers-properties-division-by-zero",
+                  "name": "Whole Numbers, Properties & Division by Zero",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-8-digit-numbers-indian-international-systems-place-value-e"
+                  ],
+                  "learning_objectives": [
+                    "Apply commutative, associative, distributive properties"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 101,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-negative-numbers-integers-on-the-number-line",
+                  "name": "Negative Numbers & Integers on the Number Line",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-8-digit-numbers-indian-international-systems-place-value-e"
+                  ],
+                  "learning_objectives": [
+                    "Order and add/subtract integers on number line"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 101,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class06-mathematics-number-system-sets-fractions-decimals-playing-with-numbers",
+              "name": "Sets, Fractions, Decimals & Playing with Numbers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 102,
+                  "section": "Number System",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-number-system-sets-fractions-decimals-playing-with-numbers-introduction-to-sets-finite-infinite-empty-cardina",
+                  "name": "Introduction to Sets: Finite, Infinite, Empty & Cardinality",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Represent sets and determine cardinality"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 102,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-number-system-sets-fractions-decimals-playing-with-numbers-fractions-decimal-fractions-inter-conversion-opera",
+                  "name": "Fractions & Decimal Fractions: Inter-conversion & Operations",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-8-digit-numbers-indian-international-systems-place-value-e"
+                  ],
+                  "learning_objectives": [
+                    "Convert and solve two-step decimal word problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 102,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-number-system-sets-fractions-decimals-playing-with-numbers-divisibility-rules-2-11-prime-factorisation-hcf-lc",
+                  "name": "Divisibility Rules (2-11), Prime Factorisation, HCF & LCM",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-number-system-large-numbers-whole-numbers-integers-8-digit-numbers-indian-international-systems-place-value-e"
+                  ],
+                  "learning_objectives": [
+                    "Verify LCM x HCF = product of two numbers"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 102,
+                      "section": "Number System",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-mathematics-ratio-and-proportion",
+          "name": "Ratio and Proportion",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 105,
+              "section": "Ratio and Proportion",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-mathematics-ratio-and-proportion-ratios-proportions-percentages-speed",
+              "name": "Ratios, Proportions, Percentages & Speed",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 105,
+                  "section": "Ratio and Proportion",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-ratio-and-proportion-ratios-proportions-percentages-speed-concept-of-ratio-vs-fraction-equality-of-two-ratios",
+                  "name": "Concept of Ratio vs Fraction & Equality of Two Ratios (Proportion)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-number-system-sets-fractions-decimals-playing-with-numbers-fractions-decimal-fractions-inter-conversion-opera"
+                  ],
+                  "learning_objectives": [
+                    "Form and simplify ratios and proportions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 105,
+                      "section": "Ratio and Proportion",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-ratio-and-proportion-ratios-proportions-percentages-speed-unitary-method-direct-variation-percent-as-fraction",
+                  "name": "Unitary Method (Direct Variation) & Percent as Fraction/100",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-ratio-and-proportion-ratios-proportions-percentages-speed-concept-of-ratio-vs-fraction-equality-of-two-ratios"
+                  ],
+                  "learning_objectives": [
+                    "Apply unitary method in daily shopping/rate problems"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 105,
+                      "section": "Ratio and Proportion",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-ratio-and-proportion-ratios-proportions-percentages-speed-basic-speed-distance-and-time-problems",
+                  "name": "Basic Speed, Distance and Time Problems",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-ratio-and-proportion-ratios-proportions-percentages-speed-concept-of-ratio-vs-fraction-equality-of-two-ratios"
+                  ],
+                  "learning_objectives": [
+                    "Compute speed, distance, time in simple contexts"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 105,
+                      "section": "Ratio and Proportion",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-mathematics-algebra",
+          "name": "Algebra",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 107,
+              "section": "Algebra",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-mathematics-algebra-variables-expressions-simple-equations",
+              "name": "Variables, Expressions & Simple Equations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 107,
+                  "section": "Algebra",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-algebra-variables-expressions-simple-equations-patterns-constants-variables-unknowns",
+                  "name": "Patterns, Constants, Variables & Unknowns",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Generalize numerical patterns using literal letters"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 107,
+                      "section": "Algebra",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-algebra-variables-expressions-simple-equations-algebraic-terminology-framing-evaluating-expressions",
+                  "name": "Algebraic Terminology, Framing & Evaluating Expressions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-algebra-variables-expressions-simple-equations-patterns-constants-variables-unknowns"
+                  ],
+                  "learning_objectives": [
+                    "Identify terms, coefficients, polynomials, degree, like/unlike terms"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 107,
+                      "section": "Algebra",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-algebra-variables-expressions-simple-equations-introduction-to-linear-equations-in-one-variable",
+                  "name": "Introduction to Linear Equations in One Variable",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-algebra-variables-expressions-simple-equations-patterns-constants-variables-unknowns"
+                  ],
+                  "learning_objectives": [
+                    "Represent single-operation contexts as equations"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 107,
+                      "section": "Algebra",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-mathematics-geometry",
+          "name": "Geometry",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 109,
+              "section": "Geometry",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry",
+              "name": "2D & 3D Shapes and Reflection Symmetry",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 109,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci",
+                  "name": "Basic 2D Elements: Lines, Rays, Angles, Triangles, Quadrilaterals & Circles",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify vertex, arms, altitude, median, chord, arc, sector"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 109,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-classification-of-angles-triangles-quadrilaterals-polygons-to-o",
+                  "name": "Classification of Angles, Triangles, Quadrilaterals & Polygons (to Octagon)",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci"
+                  ],
+                  "learning_objectives": [
+                    "Classify acute/obtuse/right/reflex; trapezium/parallelogram/rhombus"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 109,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-3d-shapes-faces-edges-vertices-nets",
+                  "name": "3D Shapes (Faces, Edges, Vertices) & Nets",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci"
+                  ],
+                  "learning_objectives": [
+                    "Build nets for cube, cuboid, cylinder, cone, tetrahedron"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 109,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-reflection-symmetry-axes-of-symmetry",
+                  "name": "Reflection Symmetry & Axes of Symmetry",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci"
+                  ],
+                  "learning_objectives": [
+                    "Identify mirror images of 2D objects"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 109,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            },
+            {
+              "id": "cisce-class06-mathematics-geometry-geometric-constructions",
+              "name": "Geometric Constructions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 111,
+                  "section": "Geometry",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-geometry-geometric-constructions-constructions-with-scale-protractor-compasses",
+                  "name": "Constructions with Scale, Protractor & Compasses",
+                  "component_type": "activity",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci"
+                  ],
+                  "learning_objectives": [
+                    "Construct perpendicular bisector, 60/120 deg, angle bisectors (30/45/90 deg), circles"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 111,
+                      "section": "Geometry",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-mathematics-mensuration",
+          "name": "Mensuration",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 112,
+              "section": "Mensuration",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-mathematics-mensuration-perimeter-area-unit-conversions",
+              "name": "Perimeter, Area & Unit Conversions",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 112,
+                  "section": "Mensuration",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-mensuration-perimeter-area-unit-conversions-perimeter-of-closed-2d-shapes-rectangles-squares",
+                  "name": "Perimeter of Closed 2D Shapes, Rectangles & Squares",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci"
+                  ],
+                  "learning_objectives": [
+                    "Deduce P = 2(l + b) and P = 4s"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 112,
+                      "section": "Mensuration",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-mensuration-perimeter-area-unit-conversions-area-of-rectangles-and-squares-unit-conversions",
+                  "name": "Area of Rectangles and Squares & Unit Conversions",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-mathematics-geometry-2d-3d-shapes-and-reflection-symmetry-basic-2d-elements-lines-rays-angles-triangles-quadrilaterals-ci"
+                  ],
+                  "learning_objectives": [
+                    "Convert mass, time, money, capacity units"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 112,
+                      "section": "Mensuration",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-mathematics-data-handling",
+          "name": "Data Handling",
+          "chapter_number": "Theme 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 114,
+              "section": "Data Handling",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-mathematics-data-handling-data-organization-graphs-central-tendency",
+              "name": "Data Organization, Graphs & Central Tendency",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 114,
+                  "section": "Data Handling",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-mathematics-data-handling-data-organization-graphs-central-tendency-tally-tables-pictographs-scaling-bar-graphs",
+                  "name": "Tally Tables, Pictographs (Scaling) & Bar Graphs",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Construct and interpret pictographs and bar graphs"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 114,
+                      "section": "Data Handling",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-mathematics-data-handling-data-organization-graphs-central-tendency-mean-and-median-up-to-10-observations",
+                  "name": "Mean and Median (Up to 10 Observations)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Calculate mean and median of small datasets"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 114,
+                      "section": "Data Handling",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

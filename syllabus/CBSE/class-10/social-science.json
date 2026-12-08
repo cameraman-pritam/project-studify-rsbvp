@@ -1,0 +1,1069 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class10-social-science-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "CBSE",
+    "class": 10,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2027",
+    "publication_year": "2026",
+    "examination": "All India Secondary School Examination (AISSE)",
+    "language": "English",
+    "subject_code": "087",
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": 100,
+    "theory_marks": 80,
+    "practical_marks": null,
+    "internal_assessment_marks": 20,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "Board Theory Examination (History 20, Geography 20, Pol Sci 20, Economics 20)",
+          "component_type": "theory",
+          "marks": 80,
+          "duration_minutes": 180
+        },
+        {
+          "name": "Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Multiple Assessment (incl. Interdisciplinary Project)",
+          "component_type": "internal_assessment",
+          "marks": 5
+        },
+        {
+          "name": "Subject Enrichment Activity (Project Work)",
+          "component_type": "project",
+          "marks": 5
+        },
+        {
+          "name": "Portfolio",
+          "component_type": "internal_assessment",
+          "marks": 5
+        }
+      ],
+      "passing_criteria": "33% aggregate/component criteria as per CBSE Secondary/Senior Secondary Examination Bye-Laws.",
+      "notes": null
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cbse-class10-social-science-2026-27",
+        "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+        "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+        "local_path": "syllabus/sources/CBSE/class-10-social-science-2026-27.pdf",
+        "publication_year": "2026",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "CBSE",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": null,
+    "extensions": {
+      "ncf_stage": "Secondary Stage",
+      "ncert_textbooks": [
+        "India and the Contemporary World-II",
+        "Contemporary India-II",
+        "Democratic Politics-II",
+        "Understanding Economic Development"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class10-social-science",
+      "name": "Social Science",
+      "canonical_subject": "Social Science",
+      "subject_code": "087",
+      "availability": "compulsory",
+      "total_marks": 100,
+      "theory_marks": 80,
+      "practical_marks": null,
+      "internal_assessment_marks": 20,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cbse-class10-social-science-2026-27",
+          "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+          "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+          "page": 1,
+          "section": "Course Structure & Syllabus",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii",
+          "name": "India and the Contemporary World - II",
+          "chapter_number": "History",
+          "component_type": "theory",
+          "discipline": "History",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 1,
+                  "section": "India and the Contemporary World - II",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+              "page": 1,
+              "section": "India and the Contemporary World - II",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-1-the-rise-of-nationalism-in-europe",
+              "name": "Ch 1: The Rise of Nationalism in Europe",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 2,
+                  "section": "India and the Contemporary World - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-1-the-rise-of-nationalism-in-europe-french-revolution-nation-states",
+                  "name": "French Revolution, Nation-States, Unification of Germany & Italy, Visualising the Nation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse evolution of European nationalism and WWI causes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 2,
+                      "section": "India and the Contemporary World - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-2-nationalism-in-india",
+              "name": "Ch 2: Nationalism in India",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "India and the Contemporary World - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-2-nationalism-in-india-wwi-impact-khilafat-non-cooperation-civil-dis",
+                  "name": "WWI Impact, Khilafat & Non-Cooperation, Civil Disobedience, Sense of Collective Belonging",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate Gandhian movements and nationalist mobilisation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "India and the Contemporary World - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-2-nationalism-in-india-history-map-work-congress-sessions-calcutta-1",
+                  "name": "History Map Work: Congress Sessions (Calcutta 1920, Nagpur 1920, Madras 1927), Satyagrahas, Jallianwala Bagh, Dandi",
+                  "component_type": "map_work",
+                  "prerequisites": [
+                    "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-2-nationalism-in-india-wwi-impact-khilafat-non-cooperation-civil-dis"
+                  ],
+                  "learning_objectives": [
+                    "Locate major Indian National Movement sites on political map."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "India and the Contemporary World - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-3-the-making-of-a-global-world",
+              "name": "Ch 3: The Making of a Global World",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "India and the Contemporary World - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-3-the-making-of-a-global-world-subtopics-1-to-1-3-pre-modern-world-t",
+                  "name": "Subtopics 1 to 1.3 (Pre-Modern World to Conquest, Disease & Trade — Board Exam) & Subtopics 2-4.4 (IDP)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Trace pre-modern global trade and modern globalisation."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "India and the Contemporary World - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-4-the-age-of-industrialisation-periodic-assessment-only",
+              "name": "Ch 4: The Age of Industrialisation (Periodic Assessment Only)",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "India and the Contemporary World - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-4-the-age-of-industrialisation-periodic-assessment-only-pre-and-post-ind",
+                  "name": "Pre- and Post-Industrialisation in Britain and Colonial India",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse proto-industrialisation and Indian weavers/factories (Periodic Assessment only)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "India and the Contemporary World - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-5-print-culture-and-the-modern-world",
+              "name": "Ch 5: Print Culture and the Modern World",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 3,
+                  "section": "India and the Contemporary World - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-india-and-the-contemporary-world-ii-ch-5-print-culture-and-the-modern-world-evolution-of-print-from-east-as",
+                  "name": "Evolution of Print from East Asia to Europe & India; Print Revolution",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare manuscript and print cultures and their socio-political impact."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 3,
+                      "section": "India and the Contemporary World - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-social-science-contemporary-india-ii",
+          "name": "Contemporary India - II",
+          "chapter_number": "Geography",
+          "component_type": "theory",
+          "discipline": "Geography",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 1,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+              "page": 1,
+              "section": "Contemporary India - II",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-1-resources-and-development",
+              "name": "Ch 1: Resources and Development",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-1-resources-and-development-resource-planning-land-utilisation-soil-types-conserva",
+                  "name": "Resource Planning, Land Utilisation, Soil Types & Conservation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Classify Indian soil types and sustainable land planning."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-2-forest-and-wildlife-resources",
+              "name": "Ch 2: Forest and Wildlife Resources",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-2-forest-and-wildlife-resources-biodiversity-conservation-project-tiger-community",
+                  "name": "Biodiversity Conservation, Project Tiger, Community Conservation",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine forest/wildlife conservation under sustainable development."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-3-water-resources",
+              "name": "Ch 3: Water Resources",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-3-water-resources-water-scarcity-multipurpose-river-projects-rainwater-harvesting",
+                  "name": "Water Scarcity, Multipurpose River Projects, Rainwater Harvesting & Map Dams",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate major dams (Salal, Bhakra Nangal, Tehri, Rana Pratap, Sardar Sarovar, Hirakud, Nagarjun Sagar, Tungabhadra)."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-4-agriculture",
+              "name": "Ch 4: Agriculture",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-4-agriculture-types-of-farming-cropping-patterns-rabi-kharif-zaid-major-crops-refo",
+                  "name": "Types of Farming, Cropping Patterns (Rabi, Kharif, Zaid), Major Crops & Reforms",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify major producing states of rice, wheat, sugarcane, tea, coffee, rubber, cotton, jute."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-5-minerals-and-energy-resources",
+              "name": "Ch 5: Minerals and Energy Resources",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-5-minerals-and-energy-resources-mode-of-occurrence-ferrous-non-ferrous-minerals-co",
+                  "name": "Mode of Occurrence, Ferrous/Non-Ferrous Minerals, Conventional/Non-Conventional Energy & Map Mines/Power Plants",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate iron ore mines, coal mines, oil fields, thermal and nuclear power plants."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-6-manufacturing-industries",
+              "name": "Ch 6: Manufacturing Industries",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 4,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-6-manufacturing-industries-classification-industrial-location-agro-mineral-industr",
+                  "name": "Classification, Industrial Location, Agro/Mineral Industries, Pollution Control & Map Centres",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate cotton textile, iron & steel plants, and software technology parks."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 4,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-contemporary-india-ii-ch-7-lifelines-of-national-economy-map-work-idp",
+              "name": "Ch 7: Lifelines of National Economy (Map Work + IDP)",
+              "component_type": "map_work",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Contemporary India - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-contemporary-india-ii-ch-7-lifelines-of-national-economy-map-work-idp-major-sea-ports-and-international-air",
+                  "name": "Major Sea Ports and International Airports Map Pointing + Interdisciplinary Project",
+                  "component_type": "map_work",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Locate 10 major sea ports and 6 international airports; theory covered via IDP."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Contemporary India - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-social-science-democratic-politics-ii",
+          "name": "Democratic Politics - II",
+          "chapter_number": "Political Science",
+          "component_type": "theory",
+          "discipline": "Political Science",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 2,
+                  "section": "Democratic Politics - II",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+              "page": 2,
+              "section": "Democratic Politics - II",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-social-science-democratic-politics-ii-ch-1-power-sharing",
+              "name": "Ch 1: Power-sharing",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Democratic Politics - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-democratic-politics-ii-ch-1-power-sharing-belgium-sri-lanka-models-forms-of-power-sharing-in-democracy",
+                  "name": "Belgium & Sri Lanka Models, Forms of Power-Sharing in Democracy",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare power-sharing arrangements and democratic stability."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Democratic Politics - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-democratic-politics-ii-ch-2-federalism",
+              "name": "Ch 2: Federalism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Democratic Politics - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-democratic-politics-ii-ch-2-federalism-federal-features-three-tier-indian-federalism-decentralisation-1992",
+                  "name": "Federal Features, Three-Tier Indian Federalism, Decentralisation (1992)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse linguistic states, centre-state relations, and local self-government."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Democratic Politics - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-democratic-politics-ii-ch-3-gender-religion-and-caste",
+              "name": "Ch 3: Gender, Religion and Caste",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Democratic Politics - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-democratic-politics-ii-ch-3-gender-religion-and-caste-social-divisions-women-s-representation-secularism-ca",
+                  "name": "Social Divisions, Women's Representation, Secularism, Caste in Politics",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine healthy vs unhealthy political expressions of social diversity."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Democratic Politics - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-democratic-politics-ii-ch-4-political-parties",
+              "name": "Ch 4: Political Parties",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Democratic Politics - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-democratic-politics-ii-ch-4-political-parties-functions-national-state-parties-challenges-and-party-reforms",
+                  "name": "Functions, National & State Parties, Challenges, and Party Reforms",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain party systems and democratic reforms."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Democratic Politics - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-democratic-politics-ii-ch-5-outcomes-of-democracy",
+              "name": "Ch 5: Outcomes of Democracy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 5,
+                  "section": "Democratic Politics - II",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-democratic-politics-ii-ch-5-outcomes-of-democracy-accountability-economic-growth-inequality-reduction-digni",
+                  "name": "Accountability, Economic Growth, Inequality Reduction, Dignity & Freedom",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate democratic performance against real-world outcomes."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 5,
+                      "section": "Democratic Politics - II",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class10-social-science-understanding-economic-development",
+          "name": "Understanding Economic Development",
+          "chapter_number": "Economics",
+          "component_type": "theory",
+          "discipline": "Economics",
+          "description": null,
+          "importance": {
+            "exam_weightage": {
+              "marks": 20,
+              "total_exam_marks": 80,
+              "weightage_percent": 25.0,
+              "status": "officially_verified",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 2,
+                  "section": "Understanding Economic Development",
+                  "extraction_type": "direct"
+                }
+              ]
+            }
+          },
+          "source_references": [
+            {
+              "document_id": "cbse-class10-social-science-2026-27",
+              "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+              "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+              "page": 2,
+              "section": "Understanding Economic Development",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class10-social-science-understanding-economic-development-ch-1-development",
+              "name": "Ch 1: Development",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Understanding Economic Development",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-understanding-economic-development-ch-1-development-developmental-goals-per-capita-income-hdi-and-sustainab",
+                  "name": "Developmental Goals, Per Capita Income, HDI, and Sustainability",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Compare nations/states using income and human development indicators."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Understanding Economic Development",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-understanding-economic-development-ch-2-sectors-of-the-indian-economy",
+              "name": "Ch 2: Sectors of the Indian Economy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Understanding Economic Development",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-understanding-economic-development-ch-2-sectors-of-the-indian-economy-primary-secondary-tertiary-organised",
+                  "name": "Primary/Secondary/Tertiary, Organised vs Unorganised, Public vs Private Sectors",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Analyse GDP share, employment shifts, and MGNREGA."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Understanding Economic Development",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-understanding-economic-development-ch-3-money-and-credit",
+              "name": "Ch 3: Money and Credit",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Understanding Economic Development",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-understanding-economic-development-ch-3-money-and-credit-money-as-medium-of-exchange-formal-vs-informal-cre",
+                  "name": "Money as Medium of Exchange, Formal vs Informal Credit, Self-Help Groups (SHGs)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Evaluate formal credit access and SHG empowerment."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Understanding Economic Development",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-understanding-economic-development-ch-4-globalisation-and-the-indian-economy",
+              "name": "Ch 4: Globalisation and the Indian Economy",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 6,
+                  "section": "Understanding Economic Development",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-understanding-economic-development-ch-4-globalisation-and-the-indian-economy-what-is-globalisation-enabling",
+                  "name": "What is Globalisation & Enabling Factors (Board Exam) + MNCs/WTO/Fair Globalisation (IDP)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain drivers of globalisation and evaluate MNCs/WTO via IDP."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 6,
+                      "section": "Understanding Economic Development",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class10-social-science-understanding-economic-development-ch-5-consumer-rights-project-work",
+              "name": "Ch 5: Consumer Rights (Project Work)",
+              "component_type": "project",
+              "source_references": [
+                {
+                  "document_id": "cbse-class10-social-science-2026-27",
+                  "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                  "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                  "page": 7,
+                  "section": "Understanding Economic Development",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class10-social-science-understanding-economic-development-ch-5-consumer-rights-project-work-consumer-awareness-copra-and-project-o",
+                  "name": "Consumer Awareness, COPRA, and Project on Consumer Rights / Social Issues / Sustainable Development",
+                  "component_type": "project",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Complete mandatory CBSE Class X Social Science project work."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cbse-class10-social-science-2026-27",
+                      "document_title": "CBSE Secondary Curriculum — Social Science Code 087 Class X (2026-27)",
+                      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+                      "page": 7,
+                      "section": "Understanding Economic Development",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

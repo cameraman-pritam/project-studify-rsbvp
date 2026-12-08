@@ -1,0 +1,1255 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cbse-class06-english-2026-27",
+    "board": "CBSE",
+    "board_full_name": "Central Board of Secondary Education",
+    "board_family": "CBSE",
+    "curriculum_authority": "NCERT / CBSE",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "2026-27",
+    "publication_year": "2024",
+    "examination": "Middle Stage School-Based Assessment (NCF-SE 2023)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "prescribed_textbook_derived",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Formative & Summative Assessment",
+          "component_type": "mixed",
+          "marks": null,
+          "notes": "Competency-based assessment aligned with NEP 2020 and NCF-SE 2023 Middle Stage; CBSE does not prescribe a uniform central marks distribution for Classes 6-8."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "Marks are decided at school/Vidyalaya level as per NEP 2020 / NCF-SE 2023 guidelines."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "ncert-class06-english-poorvi-2026-27",
+        "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+        "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+        "local_path": "syllabus/sources/CBSE/ncert-class06-english-poorvi-prelims.pdf",
+        "publication_year": "2024",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "NCERT / CBSE",
+        "document_type": "official_textbook"
+      }
+    ],
+    "notes": "Derived from official NCERT Middle Stage NCF-SE 2023 textbook preliminaries and Tables of Contents (Reprint 2026-27).",
+    "extensions": {
+      "ncf_stage": "Middle Stage",
+      "ncert_textbooks": [
+        "Poorvi: Textbook of English for Grade 6 (NCERT)"
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "id": "cbse-class06-english",
+      "name": "English (Poorvi)",
+      "canonical_subject": "English",
+      "subject_code": null,
+      "availability": "compulsory",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "ncert-class06-english-poorvi-2026-27",
+          "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+          "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+          "page": null,
+          "section": "Contents & About the Book",
+          "extraction_type": "prescribed_textbook_toc"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cbse-class06-english-unit-1-fables-and-folk-tales",
+          "name": "Unit 1: Fables and Folk Tales",
+          "chapter_number": "Unit 1",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-unit-1-fables-and-folk-tales-a-bottle-of-dew-story",
+              "name": "A Bottle of Dew (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 1: Fables and Folk Tales",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-1-fables-and-folk-tales-a-bottle-of-dew-story-reading-comprehension-and-appreciation-a-bottle-of-dew",
+                  "name": "Reading Comprehension and Appreciation: A Bottle of Dew",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'A Bottle of Dew'.",
+                    "Value hard work, diligence, and perseverance."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-1-fables-and-folk-tales-a-bottle-of-dew-story-vocabulary-grammar-in-context-and-expression-a-bottle-of-dew",
+                  "name": "Vocabulary, Grammar in Context, and Expression: A Bottle of Dew",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'A Bottle of Dew'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-1-fables-and-folk-tales-the-raven-and-the-fox-poem",
+              "name": "The Raven and the Fox (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 1: Fables and Folk Tales",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-1-fables-and-folk-tales-the-raven-and-the-fox-poem-reading-comprehension-and-appreciation-the-raven-and-the-f",
+                  "name": "Reading Comprehension and Appreciation: The Raven and the Fox",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'The Raven and the Fox'.",
+                    "Recognise the futility of vanity and flattery in poetic fable."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-1-fables-and-folk-tales-the-raven-and-the-fox-poem-vocabulary-grammar-in-context-and-expression-the-raven-and",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Raven and the Fox",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Raven and the Fox'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-1-fables-and-folk-tales-rama-to-the-rescue-graphic-story",
+              "name": "Rama to the Rescue (Graphic Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 1: Fables and Folk Tales",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-1-fables-and-folk-tales-rama-to-the-rescue-graphic-story-reading-comprehension-and-appreciation-rama-to-the-r",
+                  "name": "Reading Comprehension and Appreciation: Rama to the Rescue",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the graphic story 'Rama to the Rescue'.",
+                    "Appreciate presence of mind in overcoming challenges."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-1-fables-and-folk-tales-rama-to-the-rescue-graphic-story-vocabulary-grammar-in-context-and-expression-rama-to",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Rama to the Rescue",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Rama to the Rescue'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-english-unit-2-friendship",
+          "name": "Unit 2: Friendship",
+          "chapter_number": "Unit 2",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-unit-2-friendship-the-unlikely-best-friends-story",
+              "name": "The Unlikely Best Friends (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 2: Friendship",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-2-friendship-the-unlikely-best-friends-story-reading-comprehension-and-appreciation-the-unlikely-best-friends",
+                  "name": "Reading Comprehension and Appreciation: The Unlikely Best Friends",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'The Unlikely Best Friends'.",
+                    "Explore empathy and companionship across differences."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-2-friendship-the-unlikely-best-friends-story-vocabulary-grammar-in-context-and-expression-the-unlikely-best-f",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Unlikely Best Friends",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Unlikely Best Friends'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-2-friendship-a-friend-s-prayer-poem",
+              "name": "A Friend's Prayer (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 2: Friendship",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-2-friendship-a-friend-s-prayer-poem-reading-comprehension-and-appreciation-a-friend-s-prayer",
+                  "name": "Reading Comprehension and Appreciation: A Friend's Prayer",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'A Friend's Prayer'.",
+                    "Reflect on the significance of nurturing true friendships."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-2-friendship-a-friend-s-prayer-poem-vocabulary-grammar-in-context-and-expression-a-friend-s-prayer",
+                  "name": "Vocabulary, Grammar in Context, and Expression: A Friend's Prayer",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'A Friend's Prayer'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-2-friendship-the-chair-story",
+              "name": "The Chair (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 2: Friendship",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-2-friendship-the-chair-story-reading-comprehension-and-appreciation-the-chair",
+                  "name": "Reading Comprehension and Appreciation: The Chair",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'The Chair'.",
+                    "Distinguish between real and superficial friends."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-2-friendship-the-chair-story-vocabulary-grammar-in-context-and-expression-the-chair",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Chair",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Chair'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-english-unit-3-nurturing-nature",
+          "name": "Unit 3: Nurturing Nature",
+          "chapter_number": "Unit 3",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-unit-3-nurturing-nature-neem-baba-conversation",
+              "name": "Neem Baba (Conversation)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 3: Nurturing Nature",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-3-nurturing-nature-neem-baba-conversation-reading-comprehension-and-appreciation-neem-baba",
+                  "name": "Reading Comprehension and Appreciation: Neem Baba",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the conversation 'Neem Baba'.",
+                    "Learn about traditional benefits of the neem tree and nature awareness."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-3-nurturing-nature-neem-baba-conversation-vocabulary-grammar-in-context-and-expression-neem-baba",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Neem Baba",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Neem Baba'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-3-nurturing-nature-what-a-bird-thought-poem",
+              "name": "What a Bird Thought (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 3: Nurturing Nature",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-3-nurturing-nature-what-a-bird-thought-poem-reading-comprehension-and-appreciation-what-a-bird-thought",
+                  "name": "Reading Comprehension and Appreciation: What a Bird Thought",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'What a Bird Thought'.",
+                    "Adopt an empathetic perspective toward the natural world."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-3-nurturing-nature-what-a-bird-thought-poem-vocabulary-grammar-in-context-and-expression-what-a-bird-thought",
+                  "name": "Vocabulary, Grammar in Context, and Expression: What a Bird Thought",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'What a Bird Thought'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-3-nurturing-nature-spices-that-heal-us-letter-non-fiction",
+              "name": "Spices that Heal Us (Letter / Non-fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 3: Nurturing Nature",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-3-nurturing-nature-spices-that-heal-us-letter-non-fiction-reading-comprehension-and-appreciation-spices-that",
+                  "name": "Reading Comprehension and Appreciation: Spices that Heal Us",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the letter / non-fiction 'Spices that Heal Us'.",
+                    "Explore traditional knowledge of culinary herbs and spices."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-3-nurturing-nature-spices-that-heal-us-letter-non-fiction-vocabulary-grammar-in-context-and-expression-spices",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Spices that Heal Us",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Spices that Heal Us'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-english-unit-4-sports-and-wellness",
+          "name": "Unit 4: Sports and Wellness",
+          "chapter_number": "Unit 4",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-unit-4-sports-and-wellness-change-of-heart-story",
+              "name": "Change of Heart (Story)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 4: Sports and Wellness",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-4-sports-and-wellness-change-of-heart-story-reading-comprehension-and-appreciation-change-of-heart",
+                  "name": "Reading Comprehension and Appreciation: Change of Heart",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the story 'Change of Heart'.",
+                    "Appreciate sportsmanship, fair play, and joy in games."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-4-sports-and-wellness-change-of-heart-story-vocabulary-grammar-in-context-and-expression-change-of-heart",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Change of Heart",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Change of Heart'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-4-sports-and-wellness-the-winner-poem",
+              "name": "The Winner (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 4: Sports and Wellness",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-4-sports-and-wellness-the-winner-poem-reading-comprehension-and-appreciation-the-winner",
+                  "name": "Reading Comprehension and Appreciation: The Winner",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'The Winner'.",
+                    "Capture the energy and thrill of outdoor childhood play."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-4-sports-and-wellness-the-winner-poem-vocabulary-grammar-in-context-and-expression-the-winner",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Winner",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Winner'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-4-sports-and-wellness-yogaa-way-of-life-non-fiction",
+              "name": "Yoga—A Way of Life (Non-fiction)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 4: Sports and Wellness",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-4-sports-and-wellness-yogaa-way-of-life-non-fiction-reading-comprehension-and-appreciation-yogaa-way-of-life",
+                  "name": "Reading Comprehension and Appreciation: Yoga—A Way of Life",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the non-fiction 'Yoga—A Way of Life'.",
+                    "Understand yoga for physical fitness, mental clarity, and well-being."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-4-sports-and-wellness-yogaa-way-of-life-non-fiction-vocabulary-grammar-in-context-and-expression-yogaa-way-of",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Yoga—A Way of Life",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Yoga—A Way of Life'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-english-unit-5-culture-and-tradition",
+          "name": "Unit 5: Culture and Tradition",
+          "chapter_number": "Unit 5",
+          "component_type": "mixed",
+          "discipline": "Literature and Integrated Language Skills",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 15,
+              "section": "Contents",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-unit-5-culture-and-tradition-hamara-bharatincredible-india-descriptive-prose",
+              "name": "Hamara Bharat—Incredible India! (Descriptive Prose)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Culture and Tradition",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-hamara-bharatincredible-india-descriptive-prose-reading-comprehension-and-appreciatio",
+                  "name": "Reading Comprehension and Appreciation: Hamara Bharat—Incredible India!",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the descriptive prose 'Hamara Bharat—Incredible India!'.",
+                    "Appreciate India's diverse cultural heritage and traditions."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-hamara-bharatincredible-india-descriptive-prose-vocabulary-grammar-in-context-and-exp",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Hamara Bharat—Incredible India!",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Hamara Bharat—Incredible India!'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-5-culture-and-tradition-the-kites-poem",
+              "name": "The Kites (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Culture and Tradition",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-the-kites-poem-reading-comprehension-and-appreciation-the-kites",
+                  "name": "Reading Comprehension and Appreciation: The Kites",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'The Kites'.",
+                    "Explore imagery and cultural joy associated with kite flying."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-the-kites-poem-vocabulary-grammar-in-context-and-expression-the-kites",
+                  "name": "Vocabulary, Grammar in Context, and Expression: The Kites",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'The Kites'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-5-culture-and-tradition-ila-sachani-embroidering-dreams-with-her-feet-biographical-narrative",
+              "name": "Ila Sachani: Embroidering Dreams with her Feet (Biographical Narrative)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Culture and Tradition",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-ila-sachani-embroidering-dreams-with-her-feet-biographical-narrative-reading-comprehe",
+                  "name": "Reading Comprehension and Appreciation: Ila Sachani: Embroidering Dreams with her Feet",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the biographical narrative 'Ila Sachani: Embroidering Dreams with her Feet'.",
+                    "Value resilience, inclusion, and artistic determination."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-ila-sachani-embroidering-dreams-with-her-feet-biographical-narrative-vocabulary-gramm",
+                  "name": "Vocabulary, Grammar in Context, and Expression: Ila Sachani: Embroidering Dreams with her Feet",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'Ila Sachani: Embroidering Dreams with her Feet'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cbse-class06-english-unit-5-culture-and-tradition-national-war-memorial-poem",
+              "name": "National War Memorial (Poem)",
+              "component_type": "literature",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 15,
+                  "section": "Unit 5: Culture and Tradition",
+                  "extraction_type": "prescribed_textbook_toc"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-national-war-memorial-poem-reading-comprehension-and-appreciation-national-war-memori",
+                  "name": "Reading Comprehension and Appreciation: National War Memorial",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Read, comprehend, and summarize the poem 'National War Memorial'.",
+                    "Appreciate sacrifice, patriotism, and heritage."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-unit-5-culture-and-tradition-national-war-memorial-poem-vocabulary-grammar-in-context-and-expression-national-war",
+                  "name": "Vocabulary, Grammar in Context, and Expression: National War Memorial",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Practice contextual vocabulary, sentence structures, speaking, listening, and reflective writing activities around 'National War Memorial'."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 15,
+                      "section": "Contents",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4",
+          "name": "Reading Comprehension and Literary Appreciation (NCF-SE CG-1, CG-4)",
+          "chapter_number": null,
+          "component_type": "reading",
+          "discipline": "Reading",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 5,
+              "section": "About the Book - Curricular Goals",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices",
+              "name": "Independent Reading and Literary Devices",
+              "component_type": "reading",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 5,
+                  "section": "Reading Comprehension and Literary Appreciation (NCF-SE CG-1, CG-4)",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-reading-comprehe",
+                  "name": "Reading Comprehension and Summarisation of Diverse Texts",
+                  "component_type": "reading",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Develop independent reading comprehension and summarising skills across stories, poems, plays, essays, articles, and news reports."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-exploring-litera",
+                  "name": "Exploring Literary Devices and Forms",
+                  "component_type": "literature",
+                  "prerequisites": [
+                    "cbse-class06-english-reading-comprehension-and-literary-appreciation-ncf-se-cg-1-cg-4-independent-reading-and-literary-devices-reading-comprehe"
+                  ],
+                  "learning_objectives": [
+                    "Identify and appreciate rhyme, rhythm, imagery, simile, metaphor, alliteration, puns, and narrative forms."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cbse-class06-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6",
+          "name": "Writing, Speaking, Listening, and Linguistic Structures (NCF-SE CG-2, CG-3, CG-5, CG-6)",
+          "chapter_number": null,
+          "component_type": "writing",
+          "discipline": "Writing and Grammar",
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "ncert-class06-english-poorvi-2026-27",
+              "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+              "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+              "page": 5,
+              "section": "About the Book - Curricular Goals",
+              "extraction_type": "prescribed_textbook_toc"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cbse-class06-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra",
+              "name": "Oral Communication, Writing, and Grammar",
+              "component_type": "writing",
+              "source_references": [
+                {
+                  "document_id": "ncert-class06-english-poorvi-2026-27",
+                  "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                  "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                  "page": 5,
+                  "section": "Writing, Speaking, Listening, and Linguistic Structures (NCF-SE CG-2, CG-3, CG-5, CG-6)",
+                  "extraction_type": "derived_from_official_text"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cbse-class06-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-expressive-and-r",
+                  "name": "Expressive and Reflective Writing",
+                  "component_type": "writing",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Write coherently about thoughts, feelings, and experiences of social events through guided prompts ('Let us write')."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-listening-speaki",
+                  "name": "Listening, Speaking, and Questioning Skills",
+                  "component_type": "activity",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Develop effective oral communication for questioning, describing, analysing, and responding ('Let us speak', 'Let us listen')."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                },
+                {
+                  "id": "cbse-class06-english-writing-speaking-listening-and-linguistic-structures-ncf-se-cg-2-cg-3-cg-5-cg-6-oral-communication-writing-and-gra-word-and-sentenc",
+                  "name": "Word and Sentence Structure and Language Games",
+                  "component_type": "grammar",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Recognise basic linguistic aspects (word and sentence structure, phonetics, wordplay) and apply them in oral and written expression."
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "ncert-class06-english-poorvi-2026-27",
+                      "document_title": "Poorvi — Textbook of English for Grade 6 (NCERT, Reprint 2026-27)",
+                      "url": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf",
+                      "page": 5,
+                      "section": "About the Book - Curricular Goals",
+                      "extraction_type": "derived_from_official_text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

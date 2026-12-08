@@ -1,0 +1,1000 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "syllabus_id": "cisce-class06-social-science-2026-27",
+    "board": "CISCE",
+    "board_full_name": "Council for the Indian School Certificate Examinations",
+    "board_family": "CISCE",
+    "curriculum_authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+    "class": 6,
+    "academic_year": "2026-27",
+    "applicable_examination_session": "Class VI (Academic Session 2026-27)",
+    "publication_year": "2016",
+    "examination": "CISCE Upper Primary Curriculum (Classes VI-VIII)",
+    "language": "English",
+    "subject_code": null,
+    "curriculum_status": "officially_published_syllabus",
+    "total_marks": null,
+    "theory_marks": null,
+    "practical_marks": null,
+    "internal_assessment_marks": null,
+    "assessment_structure": {
+      "components": [
+        {
+          "name": "School-Based Continuous and Periodic Assessment",
+          "component_type": "internal_assessment",
+          "marks": null,
+          "notes": "CISCE prescribes a theme-based Upper Primary framework for Classes VI-VIII without centralized board marks."
+        }
+      ],
+      "passing_criteria": null,
+      "notes": "School-level assessment as per CISCE Upper Primary framework."
+    },
+    "retrieval_date": "2026-12-07",
+    "source_documents": [
+      {
+        "document_id": "cisce-up-class06-curriculum",
+        "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+        "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+        "local_path": "syllabus/sources/CISCE/upper-primary-vi-viii-curriculum.pdf",
+        "publication_year": "2016",
+        "academic_year": "2026-27",
+        "retrieval_date": "2026-12-07",
+        "authority": "Council for the Indian School Certificate Examinations (CISCE) - RDCD",
+        "document_type": "official_syllabus"
+      }
+    ],
+    "notes": "CISCE Upper Primary Social Studies (HCG) for Class VI comprises History & Civics (pages 140-150) and Geography (pages 176-186).",
+    "extensions": {
+      "cisce_stage": "Upper Primary (Classes VI-VIII)"
+    }
+  },
+  "subjects": [
+    {
+      "id": "cisce-class06-history-civics",
+      "name": "History & Civics",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 140,
+          "section": "History & Civics",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-history-civics-the-river-valley-civilizations",
+          "name": "The River Valley Civilizations",
+          "chapter_number": "History 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 140,
+              "section": "The River Valley Civilizations",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations",
+              "name": "Ancient River Civilizations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 140,
+                  "section": "The River Valley Civilizations",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations-indus-valley-mesopotamian-egyptian-chinese-civi",
+                  "name": "Indus Valley, Mesopotamian, Egyptian & Chinese Civilizations",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Examine town planning, trade, occupations, art, religious beliefs & decline"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 140,
+                      "section": "The River Valley Civilizations",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-the-vedic-civilization",
+          "name": "The Vedic Civilization",
+          "chapter_number": "History 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 142,
+              "section": "The Vedic Civilization",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-the-vedic-civilization-early-and-later-vedic-age",
+              "name": "Early and Later Vedic Age",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 142,
+                  "section": "The Vedic Civilization",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-the-vedic-civilization-early-and-later-vedic-age-vedas-upanishads-epics-brahmavarta-vs-aryavarta",
+                  "name": "Vedas, Upanishads, Epics, Brahmavarta vs Aryavarta",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations-indus-valley-mesopotamian-egyptian-chinese-civi"
+                  ],
+                  "learning_objectives": [
+                    "Compare political, social, economic life, Four Ashramas & Gurukul system"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 142,
+                      "section": "The Vedic Civilization",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-mahavira-buddha-great-preachers",
+          "name": "Mahavira & Buddha - Great Preachers",
+          "chapter_number": "History 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 144,
+              "section": "Mahavira & Buddha - Great Preachers",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-mahavira-buddha-great-preachers-jainism-and-buddhism",
+              "name": "Jainism and Buddhism",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 144,
+                  "section": "Mahavira & Buddha - Great Preachers",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-mahavira-buddha-great-preachers-jainism-and-buddhism-vardhamana-mahavira-gautama-buddha-teachings-comparat",
+                  "name": "Vardhamana Mahavira, Gautama Buddha, Teachings & Comparative Study",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations-indus-valley-mesopotamian-egyptian-chinese-civi"
+                  ],
+                  "learning_objectives": [
+                    "Understand Ahimsa, Karma, Four Noble Truths, Eight-Fold Path, Nirvana"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 144,
+                      "section": "Mahavira & Buddha - Great Preachers",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-rise-of-kingdoms-republicans",
+          "name": "Rise of Kingdoms & Republicans",
+          "chapter_number": "History 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 145,
+              "section": "Rise of Kingdoms & Republicans",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-rise-of-kingdoms-republicans-janapadas-mahajanapadas-magadha",
+              "name": "Janapadas, Mahajanapadas & Magadha",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 145,
+                  "section": "Rise of Kingdoms & Republicans",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-rise-of-kingdoms-republicans-janapadas-mahajanapadas-magadha-vatsa-avanti-kosala-magadha-alexander-s-invas",
+                  "name": "Vatsa, Avanti, Kosala, Magadha & Alexander's Invasion",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations-indus-valley-mesopotamian-egyptian-chinese-civi"
+                  ],
+                  "learning_objectives": [
+                    "Trace Bimbisara, Ajatashatru, Nandas, Chandragupta Maurya"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 145,
+                      "section": "Rise of Kingdoms & Republicans",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-the-mauryan-empire",
+          "name": "The Mauryan Empire",
+          "chapter_number": "History 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 146,
+              "section": "The Mauryan Empire",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-the-mauryan-empire-chandragupta-bindusara-ashoka",
+              "name": "Chandragupta, Bindusara & Ashoka",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 146,
+                  "section": "The Mauryan Empire",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-the-mauryan-empire-chandragupta-bindusara-ashoka-indica-arthashastra-ashoka-s-dhamma-kalinga-war-administr",
+                  "name": "Indica & Arthashastra, Ashoka's Dhamma, Kalinga War & Administration",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations-indus-valley-mesopotamian-egyptian-chinese-civi"
+                  ],
+                  "learning_objectives": [
+                    "Analyze Pataliputra administration, edicts, art and decline"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 146,
+                      "section": "The Mauryan Empire",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-the-golden-age-gupta-empire",
+          "name": "The Golden Age - Gupta Empire",
+          "chapter_number": "History 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 148,
+              "section": "The Golden Age - Gupta Empire",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-the-golden-age-gupta-empire-gupta-rulers-cultural-achievements",
+              "name": "Gupta Rulers & Cultural Achievements",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 148,
+                  "section": "The Golden Age - Gupta Empire",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-the-golden-age-gupta-empire-gupta-rulers-cultural-achievements-chandragupta-i-samudragupta-chandragupta-ii",
+                  "name": "Chandragupta I, Samudragupta, Chandragupta II & Golden Age Features",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-history-civics-the-river-valley-civilizations-ancient-river-civilizations-indus-valley-mesopotamian-egyptian-chinese-civi"
+                  ],
+                  "learning_objectives": [
+                    "Explore Gupta administration, science, Aryabhatta, Kalidasa, art and education"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 148,
+                      "section": "The Golden Age - Gupta Empire",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-rural-local-self-government",
+          "name": "Rural Local Self Government",
+          "chapter_number": "Civics 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 149,
+              "section": "Rural Local Self Government",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-rural-local-self-government-panchayati-raj-three-tier-system",
+              "name": "Panchayati Raj Three-Tier System",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 149,
+                  "section": "Rural Local Self Government",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-rural-local-self-government-panchayati-raj-three-tier-system-gram-sabha-gram-nyaya-panchayat-block-samiti",
+                  "name": "Gram Sabha, Gram & Nyaya Panchayat, Block Samiti & Zila Parishad",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Describe composition and functions of rural local bodies"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 149,
+                      "section": "Rural Local Self Government",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-history-civics-urban-local-self-government",
+          "name": "Urban Local Self Government",
+          "chapter_number": "Civics 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 150,
+              "section": "Urban Local Self Government",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-history-civics-urban-local-self-government-metropolitan-cities-municipal-corporations",
+              "name": "Metropolitan Cities & Municipal Corporations",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 150,
+                  "section": "Urban Local Self Government",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-history-civics-urban-local-self-government-metropolitan-cities-municipal-corporations-metropolitan-cities-kolkata-delhi-m",
+                  "name": "Metropolitan Cities (Kolkata, Delhi, Mumbai, Chennai), Corporations & Municipalities",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain urban civic services (water, sanitation, lighting, public health)"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 150,
+                      "section": "Urban Local Self Government",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "History & Civics"
+      }
+    },
+    {
+      "id": "cisce-class06-geography",
+      "name": "Geography",
+      "canonical_subject": "Social Science",
+      "subject_code": null,
+      "availability": "split_disciplines",
+      "total_marks": null,
+      "theory_marks": null,
+      "practical_marks": null,
+      "internal_assessment_marks": null,
+      "importance": null,
+      "source_references": [
+        {
+          "document_id": "cisce-up-class06-curriculum",
+          "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+          "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+          "page": 176,
+          "section": "Geography",
+          "extraction_type": "direct"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "cisce-class06-geography-representation-of-geographical-features",
+          "name": "Representation of Geographical Features",
+          "chapter_number": "Theme 1",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 176,
+              "section": "Representation of Geographical Features",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams",
+              "name": "Maps, Scales & Landform Diagrams",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 176,
+                  "section": "Representation of Geographical Features",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-map-vs-sketch-plan-globe-scales-eight-car",
+                  "name": "Map vs Sketch/Plan/Globe, Scales, Eight Cardinal Points & Symbols",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish map scales and directions"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 176,
+                      "section": "Representation of Geographical Features",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-diagrams-river-meander-tributaries-delta",
+                  "name": "Diagrams: River Meander, Tributaries, Delta, Anticline, Syncline & Block Mountain",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-map-vs-sketch-plan-globe-scales-eight-car"
+                  ],
+                  "learning_objectives": [
+                    "Interpret landform diagrams"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 176,
+                      "section": "Representation of Geographical Features",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-geography-landforms",
+          "name": "Landforms",
+          "chapter_number": "Theme 2",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 178,
+              "section": "Landforms",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-geography-landforms-mountains-valleys-plateaus-plains",
+              "name": "Mountains, Valleys, Plateaus & Plains",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 178,
+                  "section": "Landforms",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-geography-landforms-mountains-valleys-plateaus-plains-endogenous-exogenous-processes-young-old-fold-block-volcanic-mounta",
+                  "name": "Endogenous/Exogenous Processes, Young/Old Fold, Block & Volcanic Mountains",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-map-vs-sketch-plan-globe-scales-eight-car"
+                  ],
+                  "learning_objectives": [
+                    "Locate Rockies, Andes, Alps, Himalayas, Aravalis, Urals, Kilimanjaro, Fujiyama"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 178,
+                      "section": "Landforms",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-geography-landforms-mountains-valleys-plateaus-plains-rift-valleys-plateaus-deccan-tibet-east-africa-plains",
+                  "name": "Rift Valleys, Plateaus (Deccan, Tibet, East Africa) & Plains",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-map-vs-sketch-plan-globe-scales-eight-car"
+                  ],
+                  "learning_objectives": [
+                    "Compare life in mountains vs plains"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 178,
+                      "section": "Landforms",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-geography-water-bodies",
+          "name": "Water Bodies",
+          "chapter_number": "Theme 3",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 180,
+              "section": "Water Bodies",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-geography-water-bodies-oceans-marginal-inland-seas-lakes-rivers",
+              "name": "Oceans, Marginal/Inland Seas, Lakes & Rivers",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 180,
+                  "section": "Water Bodies",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-geography-water-bodies-oceans-marginal-inland-seas-lakes-rivers-five-oceans-major-marginal-inland-seas-lakes-rivers-of-th",
+                  "name": "Five Oceans, Major Marginal/Inland Seas, Lakes & Rivers of the World",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Identify causes and prevention of water pollution"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 180,
+                      "section": "Water Bodies",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-geography-agriculture",
+          "name": "Agriculture",
+          "chapter_number": "Theme 4",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 182,
+              "section": "Agriculture",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-geography-agriculture-agricultural-practices-crops",
+              "name": "Agricultural Practices & Crops",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 182,
+                  "section": "Agriculture",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-geography-agriculture-agricultural-practices-crops-subsistence-intensive-extensive-shifting-commercial-plantation-farming",
+                  "name": "Subsistence, Intensive, Extensive, Shifting, Commercial & Plantation Farming",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Distinguish food vs cash crops; rice, wheat, cotton, jute, sugarcane, tea, coffee; Green Revolution"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 182,
+                      "section": "Agriculture",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-geography-minerals",
+          "name": "Minerals",
+          "chapter_number": "Theme 5",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 184,
+              "section": "Minerals",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-geography-minerals-metallic-non-metallic-minerals-and-mining",
+              "name": "Metallic & Non-Metallic Minerals and Mining",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 184,
+                  "section": "Minerals",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-geography-minerals-metallic-non-metallic-minerals-and-mining-metallic-fe-u-bauxite-mn-au-ag-cu-non-metallic-limestone-mic",
+                  "name": "Metallic (Fe, U, Bauxite, Mn, Au, Ag, Cu) & Non-Metallic (Limestone, Mica, Coal, Petroleum)",
+                  "component_type": "theory",
+                  "prerequisites": [],
+                  "learning_objectives": [
+                    "Explain mining types, world/India distribution & conservation"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 184,
+                      "section": "Minerals",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisce-class06-geography-study-of-continents-north-america-and-south-america",
+          "name": "Study of Continents: North America and South America",
+          "chapter_number": "Theme 6",
+          "component_type": "theory",
+          "discipline": null,
+          "description": null,
+          "importance": null,
+          "source_references": [
+            {
+              "document_id": "cisce-up-class06-curriculum",
+              "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+              "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+              "page": 186,
+              "section": "Study of Continents: North America and South America",
+              "extraction_type": "direct"
+            }
+          ],
+          "topics": [
+            {
+              "id": "cisce-class06-geography-study-of-continents-north-america-and-south-america-north-south-america-regional-geography",
+              "name": "North & South America Regional Geography",
+              "component_type": "theory",
+              "source_references": [
+                {
+                  "document_id": "cisce-up-class06-curriculum",
+                  "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                  "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                  "page": 186,
+                  "section": "Study of Continents: North America and South America",
+                  "extraction_type": "direct"
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "cisce-class06-geography-study-of-continents-north-america-and-south-america-north-south-america-regional-geography-north-america-locati",
+                  "name": "North America: Location, Countries/Capitals, Physical Features & Canadian Lumbering",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-map-vs-sketch-plan-globe-scales-eight-car"
+                  ],
+                  "learning_objectives": [
+                    "Locate major physical features on map"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 186,
+                      "section": "Study of Continents: North America and South America",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                },
+                {
+                  "id": "cisce-class06-geography-study-of-continents-north-america-and-south-america-north-south-america-regional-geography-south-america-locati",
+                  "name": "South America: Location, Countries/Capitals, Physical Features & Amazon Basin Life",
+                  "component_type": "theory",
+                  "prerequisites": [
+                    "cisce-class06-geography-representation-of-geographical-features-maps-scales-landform-diagrams-map-vs-sketch-plan-globe-scales-eight-car"
+                  ],
+                  "learning_objectives": [
+                    "Conduct case study of Amazon river basin"
+                  ],
+                  "source_references": [
+                    {
+                      "document_id": "cisce-up-class06-curriculum",
+                      "document_title": "Curriculum for Upper Primary Classes (VI - VIII)",
+                      "url": "https://cisce.org/pdf/Curiculum-Preschool-Class-VIII/UpperPrimary.pdf",
+                      "page": 186,
+                      "section": "Study of Continents: North America and South America",
+                      "extraction_type": "direct"
+                    }
+                  ],
+                  "extensions": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extensions": {
+        "split_paper": "Geography"
+      }
+    }
+  ]
+}

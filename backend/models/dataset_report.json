@@ -1,0 +1,65 @@
+{
+  "conflicting_label_groups": 3,
+  "dataset_root": "backend/datasets",
+  "duplicate_pairs_merged": 163,
+  "files_loaded": [
+    "backend/datasets/MohlerASAG/csv/raw-ce-00001.csv",
+    "backend/datasets/MohlerASAG/csv/raw-oe-00001.csv"
+  ],
+  "files_skipped": [
+    {
+      "file": "annotations-00001.csv",
+      "reason": "Node alignment annotations without answer-pair scores"
+    },
+    {
+      "file": "cleaned-ce-00001.csv",
+      "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+    },
+    {
+      "file": "cleaned-oe-00001.csv",
+      "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+    },
+    {
+      "file": "parsed-ce-00001.csv",
+      "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+    },
+    {
+      "file": "parsed-oe-00001.csv",
+      "reason": "Derived representation of raw MohlerASAG records (skipped to prevent duplicate leakage)"
+    },
+    {
+      "file": "questions.csv",
+      "reason": "Quora Question Pairs paraphrase dataset (excluded from ASAG regression by default; pass --include-quora if desired)"
+    }
+  ],
+  "malformed_rows": 0,
+  "missing_or_empty_rows": 0,
+  "splits": {
+    "leakage_check_passed": true,
+    "test_groups": 13,
+    "test_samples": 353,
+    "train_groups": 61,
+    "train_samples": 1614,
+    "val_groups": 13,
+    "val_samples": 312
+  },
+  "target_distribution": {
+    "bins_0_20_40_60_80_100": [
+      22,
+      64,
+      219,
+      350,
+      1624
+    ],
+    "max": 1.0,
+    "mean": 0.8319639563560486,
+    "min": 0.0,
+    "negative_lt_0_60": 305,
+    "positive_ge_0_60": 1974,
+    "std": 0.22021223604679108
+  },
+  "total_rows_scanned": 2442,
+  "unique_question_groups": 87,
+  "unique_samples": 2279,
+  "valid_raw_rows": 2442
+}
