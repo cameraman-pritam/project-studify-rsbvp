@@ -226,7 +226,6 @@ nlohmann::json scheduleToJson(const StudySchedule &s) {
                         {"uncertainty_adjusted_deficit", ca.uncertainty_adjusted_deficit},
                         {"learning_priority", ca.learning_priority},
                         {"revision_priority", ca.revision_priority},
-                        {"normalized_priority_importance", ca.normalized_priority_importance},
                         {"learning_rate_known", ca.learning_rate_known},
                         {"learning_rate_k", ca.learning_rate_k},
                         {"required_learning_hours", ca.required_learning_hours},
@@ -328,220 +327,6 @@ std::string interpretSimilarity(float score) {
     return "Low-to-moderate overlap; substantial phrasing or concept gaps detected.";
   }
   return "Low similarity; student response diverges strongly from the reference answer.";
-}
-
-SyllabusDef parseInlineSyllabusJson(const nlohmann::json &j) {
-  SyllabusDef syl;
-  syl.id = j.value("id", "custom-blueprint");
-  syl.name = j.value("name", "Uploaded School Blueprint");
-  syl.board = j.value("board", "School Blueprint");
-  syl.grade_class = j.value("grade_class", j.value("class", 11));
-  syl.academic_year = j.value("academic_year", "2026-27");
-
-  if (!j.contains("subjects") || !j["subjects"].is_array() || j["subjects"].empty()) {
-    throw std::runtime_error("custom_syllabus must contain a non-empty subjects array.");
-  }
-
-  for (size_t si = 0; si < j["subjects"].size(); ++si) {
-    const auto &sj = j["subjects"][si];
-    SubjectDef sub;
-    sub.id = sj.value("id", syl.id + "-sub-" + std::to_string(si + 1));
-    sub.name = sj.value("name", "Subject " + std::to_string(si + 1));
-    sub.canonical_subject = sj.value("canonical_subject", sub.name);
-    if (sj.contains("total_marks") && sj["total_marks"].is_number()) {
-      sub.total_marks = sj["total_marks"].get<double>();
-    }
-
-    if (sj.contains("chapters") && sj["chapters"].is_array()) {
-      for (size_t ci = 0; ci < sj["chapters"].size(); ++ci) {
-        const auto &cj = sj["chapters"][ci];
-        ChapterDef ch;
-        ch.id = cj.value("id", sub.id + "-ch-" + std::to_string(ci + 1));
-        ch.name = cj.value("name", "Chapter " + std::to_string(ci + 1));
-        ch.chapter_number = cj.value("chapter_number", std::to_string(ci + 1));
-        ch.component_type = cj.value("component_type", "theory");
-        double ch_imp = cj.value("derived_importance", cj.value("importance", cj.value("weightage", 0.5)));
-        if (ch_imp > 1.0 && ch_imp <= 100.0) {
-          ch_imp /= 100.0;
-        }
-        ch.derived_importance = std::clamp(ch_imp, 0.05, 1.0);
-        ch.verified_importance = ch.derived_importance;
-
-        auto addTopicsFromArray = [&](const nlohmann::json &topics_arr) {
-          for (size_t ti = 0; ti < topics_arr.size(); ++ti) {
-            const auto &tj = topics_arr[ti];
-            TopicDef tp;
-            tp.id = tj.value("id", ch.id + "-tp-" + std::to_string(ti + 1));
-            tp.name = tj.value("name", ch.name);
-            tp.component_type = tj.value("component_type", ch.component_type);
-            if (tj.contains("concepts") && tj["concepts"].is_array()) {
-              for (size_t coi = 0; coi < tj["concepts"].size(); ++coi) {
-                const auto &coj = tj["concepts"][coi];
-                ConceptDef co;
-                if (coj.is_string()) {
-                  co.id = tp.id + "-co-" + std::to_string(coi + 1);
-                  co.name = coj.get<std::string>();
-                  co.effective_importance = ch.derived_importance;
-                } else {
-                  co.id = coj.value("id", tp.id + "-co-" + std::to_string(coi + 1));
-                  co.name = coj.value("name", "Concept " + std::to_string(coi + 1));
-                  co.component_type = coj.value("component_type", tp.component_type);
-                  if (coj.contains("prerequisites") && coj["prerequisites"].is_array()) {
-                    for (const auto &pr : coj["prerequisites"]) {
-                      if (pr.is_string()) co.prerequisites.push_back(pr.get<std::string>());
-                    }
-                  }
-                  double c_imp = coj.value("effective_importance", coj.value("importance", ch.derived_importance));
-                  if (c_imp > 1.0 && c_imp <= 100.0) c_imp /= 100.0;
-                  co.effective_importance = std::clamp(c_imp, 0.05, 1.0);
-                }
-                tp.concepts.push_back(std::move(co));
-              }
-            }
-            if (tp.concepts.empty()) {
-              ConceptDef co;
-              co.id = tp.id + "-core";
-              co.name = tp.name;
-              co.effective_importance = ch.derived_importance;
-              tp.concepts.push_back(std::move(co));
-            }
-            ch.topics.push_back(std::move(tp));
-          }
-        };
-
-        if (cj.contains("topics") && cj["topics"].is_array() && !cj["topics"].empty()) {
-          addTopicsFromArray(cj["topics"]);
-        } else if (cj.contains("concepts") && cj["concepts"].is_array() && !cj["concepts"].empty()) {
-          nlohmann::json synthetic_topics = nlohmann::json::array({
-              {{"id", ch.id + "-tp-1"}, {"name", ch.name}, {"concepts", cj["concepts"]}},
-          });
-          addTopicsFromArray(synthetic_topics);
-        } else {
-          TopicDef tp;
-          tp.id = ch.id + "-tp-1";
-          tp.name = ch.name;
-          ConceptDef co;
-          co.id = ch.id + "-core";
-          co.name = ch.name;
-          co.effective_importance = ch.derived_importance;
-          tp.concepts.push_back(std::move(co));
-          ch.topics.push_back(std::move(tp));
-        }
-
-        sub.chapters.push_back(std::move(ch));
-      }
-    }
-    if (!sub.chapters.empty()) {
-      syl.subjects.push_back(std::move(sub));
-    }
-  }
-
-  if (syl.subjects.empty()) {
-    throw std::runtime_error("custom_syllabus has no chapters.");
-  }
-  return syl;
-}
-
-std::unordered_map<std::string, ConceptKnowledgeState>
-parseKnowledgeStatesJson(const nlohmann::json &j, const std::string &student_id) {
-  std::unordered_map<std::string, ConceptKnowledgeState> out;
-  auto parseItem = [&](const nlohmann::json &item) {
-    if (!item.is_object()) return;
-    std::string cid = item.value("concept_id", "");
-    if (cid.empty()) return;
-    ConceptKnowledgeState st;
-    st.student_id = student_id;
-    st.concept_id = cid;
-    st.alpha = std::max(0.1, item.value("alpha", 1.0));
-    st.beta = std::max(0.1, item.value("beta", 1.0));
-    st.mastery = std::clamp(item.value("mastery", st.alpha / (st.alpha + st.beta)), 0.0, 1.0);
-    st.uncertainty = item.value("uncertainty", SchedulingEngine::computeUncertainty(st.alpha, st.beta));
-    st.first_pass_completed = item.value("first_pass_completed", false);
-    st.learning_hours_spent = std::max(0.0, item.value("learning_hours_spent", 0.0));
-    st.revision_hours_spent = std::max(0.0, item.value("revision_hours_spent", 0.0));
-    st.learning_rate_known = item.value("learning_rate_known", false);
-    st.learning_rate_k = std::clamp(item.value("learning_rate_k", 0.18), 0.03, 1.50);
-    st.target_mastery = std::clamp(item.value("target_mastery", 0.85), 0.1, 0.98);
-    st.retention_stability_days = std::clamp(item.value("retention_stability_days", 5.0), 1.0, 120.0);
-    st.days_since_last_retrieval = std::max(0.0, item.value("days_since_last_retrieval", 0.0));
-    st.current_retention = std::clamp(item.value("current_retention", 1.0), 0.0, 1.0);
-    st.assessment_count = std::max(0, item.value("assessment_count", 0));
-    st.revision_count = std::max(0, item.value("revision_count", 0));
-    if (item.contains("observations") && item["observations"].is_array()) {
-      for (const auto &oj : item["observations"]) {
-        st.observations.push_back({oj.value("cumulative_hours", 0.0),
-                                   oj.value("observed_mastery", 0.5),
-                                   oj.value("weight", 1.0),
-                                   oj.value("timestamp", "")});
-      }
-    }
-    out[cid] = std::move(st);
-  };
-
-  if (j.is_array()) {
-    for (const auto &item : j) parseItem(item);
-  } else if (j.is_object()) {
-    for (auto &[k, item] : j.items()) {
-      if (item.is_object() && !item.contains("concept_id")) {
-        auto copy = item;
-        copy["concept_id"] = k;
-        parseItem(copy);
-      } else {
-        parseItem(item);
-      }
-    }
-  }
-  return out;
-}
-
-std::optional<StudySchedule> parseInlineScheduleJson(const nlohmann::json &j) {
-  if (!j.is_object()) return std::nullopt;
-  try {
-    StudySchedule s;
-    s.schedule_id = j.value("schedule_id", "inline-prev");
-    s.student_id = j.value("student_id", "student-default");
-    s.syllabus_id = j.value("syllabus_id", "jee");
-    s.version = j.value("version", 1);
-    if (j.contains("days") && j["days"].is_array()) {
-      for (const auto &dj : j["days"]) {
-        ScheduleDay d;
-        d.day_number = dj.value("day_number", 1);
-        d.day_index = dj.value("day_index", d.day_number - 1);
-        d.date = dj.value("date", "");
-        d.is_rest_day = dj.value("is_rest_day", false);
-        d.capacity_hours = dj.value("capacity_hours", 0.0);
-        d.hours_allocated = dj.value("hours_allocated", 0.0);
-        if (dj.contains("sessions") && dj["sessions"].is_array()) {
-          for (const auto &xj : dj["sessions"]) {
-            ScheduledSession x;
-            x.session_id = xj.value("session_id", "");
-            x.task_id = xj.value("task_id", "");
-            x.concept_id = xj.value("concept_id", "");
-            x.concept_name = xj.value("concept_name", "");
-            x.chapter_id = xj.value("chapter_id", "");
-            x.chapter_name = xj.value("chapter_name", "");
-            x.subject_id = xj.value("subject_id", "");
-            x.subject_name = xj.value("subject_name", "");
-            x.type = taskTypeFromString(xj.value("type", "initial_learning"));
-            x.day_index = xj.value("day_index", d.day_index);
-            x.date = xj.value("date", d.date);
-            x.start_minute = xj.value("start_minute", 540);
-            x.end_minute = xj.value("end_minute", 600);
-            x.allocated_hours = xj.value("allocated_hours", 1.0);
-            x.expected_benefit = xj.value("expected_benefit", 0.0);
-            x.completed = xj.value("completed", false);
-            x.recalibrated = xj.value("recalibrated", false);
-            x.rationale = xj.value("rationale", "");
-            d.sessions.push_back(std::move(x));
-          }
-        }
-        s.days.push_back(std::move(d));
-      }
-    }
-    return s;
-  } catch (...) {
-    return std::nullopt;
-  }
 }
 
 } // namespace
@@ -901,54 +686,10 @@ void StudifyApiController::registerRoutes(StudifyApp &app) {
       });
 
   // --------------------------------------------------------------------------
-  // Scheduling Endpoints (supports both SQLite persistence and stateless Supabase mode)
+  // Scheduling Endpoints
   // --------------------------------------------------------------------------
-  auto resolveRequestRegistry = [this](const nlohmann::json &body,
-                                       std::string &syllabus_id,
-                                       std::shared_ptr<SyllabusRegistry> &out_reg,
-                                       std::string &out_err) -> bool {
-    out_reg = syllabi_;
-    if (body.contains("custom_syllabus") && body["custom_syllabus"].is_object()) {
-      try {
-        SyllabusDef custom = parseInlineSyllabusJson(body["custom_syllabus"]);
-        if (body.contains("subject_filter") && body["subject_filter"].is_array()) {
-          auto filters = body["subject_filter"].get<std::vector<std::string>>();
-          custom = SyllabusRegistry::filterSyllabusSubjects(custom, filters);
-        }
-        auto temp_reg = std::make_shared<SyllabusRegistry>();
-        if (!temp_reg->registerSyllabus(std::move(custom), &out_err)) {
-          return false;
-        }
-        syllabus_id = temp_reg->listSummaries().front().id;
-        out_reg = temp_reg;
-        return true;
-      } catch (const std::exception &ex) {
-        out_err = ex.what();
-        return false;
-      }
-    }
-
-    const SyllabusDef *base = syllabi_->getSyllabus(syllabus_id);
-    if (!base) {
-      out_err = "Requested syllabus_id does not exist: " + syllabus_id;
-      return false;
-    }
-    if (body.contains("subject_filter") && body["subject_filter"].is_array()) {
-      auto filters = body["subject_filter"].get<std::vector<std::string>>();
-      if (!filters.empty()) {
-        SyllabusDef filtered = SyllabusRegistry::filterSyllabusSubjects(*base, filters);
-        auto temp_reg = std::make_shared<SyllabusRegistry>();
-        if (!temp_reg->registerSyllabus(std::move(filtered), &out_err)) {
-          return false;
-        }
-        out_reg = temp_reg;
-      }
-    }
-    return true;
-  };
-
   CROW_ROUTE(app, "/api/v1/schedules/generate")
-      .methods(crow::HTTPMethod::POST)([this, resolveRequestRegistry](const crow::request &req) {
+      .methods(crow::HTTPMethod::POST)([this](const crow::request &req) {
         const std::string req_id = nextReqId();
         nlohmann::json body;
         crow::response err_res;
@@ -956,19 +697,17 @@ void StudifyApiController::registerRoutes(StudifyApp &app) {
           return err_res;
         }
 
-        const bool persist_local = body.value("persist_local", true);
         std::string student_id = body.value("student_id", "student-default");
-        StudentProfile profile = persist_local
-                                     ? getOrCreateStudent(student_id)
-                                     : StudentProfile{student_id};
+        StudentProfile profile = getOrCreateStudent(student_id);
 
         if (body.contains("syllabus_id") && body["syllabus_id"].is_string()) {
           profile.target_syllabus_id = body["syllabus_id"].get<std::string>();
         }
-        std::shared_ptr<SyllabusRegistry> active_reg;
-        std::string syl_err;
-        if (!resolveRequestRegistry(body, profile.target_syllabus_id, active_reg, syl_err)) {
-          return errorResponse(400, "UNKNOWN_SYLLABUS", syl_err, req_id);
+        if (!syllabi_->hasSyllabus(profile.target_syllabus_id)) {
+          return errorResponse(
+              400, "UNKNOWN_SYLLABUS",
+              "Requested syllabus_id does not exist: " + profile.target_syllabus_id,
+              req_id);
         }
         if (body.contains("availability") && body["availability"].is_object()) {
           applyAvailabilityJson(body["availability"], profile.availability);
@@ -987,41 +726,26 @@ void StudifyApiController::registerRoutes(StudifyApp &app) {
           }
         }
 
-        std::unordered_map<std::string, ConceptKnowledgeState> states;
-        if (body.contains("knowledge_states")) {
-          states = parseKnowledgeStatesJson(body["knowledge_states"], student_id);
-        } else if (persist_local) {
-          states = store_->getAllStates(student_id);
-        }
+        profile.updated_at = nowIso();
+        store_->upsertStudent(profile);
 
-        std::optional<StudySchedule> prev_opt;
-        if (persist_local) {
-          profile.updated_at = nowIso();
-          store_->upsertStudent(profile);
-          prev_opt = store_->getLatestSchedule(student_id);
-        }
-
+        auto states = store_->getAllStates(student_id);
+        auto prev_opt = store_->getLatestSchedule(student_id);
         StudySchedule sched =
-            engine_->generateSchedule(*active_reg, profile, states, "SCHEDULE_GENERATED", req_id);
+            engine_->generateSchedule(*syllabi_, profile, states, "SCHEDULE_GENERATED", req_id);
         if (prev_opt.has_value()) {
           sched.version = prev_opt->version + 1;
           sched.previous_version = prev_opt->version;
           sched.schedule_id =
               "sched-" + student_id + "-v" + std::to_string(sched.version);
-        } else if (body.contains("version") && body["version"].is_number_integer()) {
-          sched.version = body["version"].get<int>();
-          sched.schedule_id =
-              "sched-" + student_id + "-v" + std::to_string(sched.version);
         }
 
-        if (persist_local) {
-          store_->saveSchedule(sched);
-        }
+        store_->saveSchedule(sched);
         return jsonResponse(200, scheduleToJson(sched), req_id);
       });
 
   CROW_ROUTE(app, "/api/v1/schedules/recalculate")
-      .methods(crow::HTTPMethod::POST)([this, resolveRequestRegistry](const crow::request &req) {
+      .methods(crow::HTTPMethod::POST)([this](const crow::request &req) {
         const std::string req_id = nextReqId();
         nlohmann::json body;
         crow::response err_res;
@@ -1029,20 +753,8 @@ void StudifyApiController::registerRoutes(StudifyApp &app) {
           return err_res;
         }
 
-        const bool persist_local = body.value("persist_local", true);
         std::string student_id = body.value("student_id", "student-default");
-        StudentProfile profile = persist_local
-                                     ? getOrCreateStudent(student_id)
-                                     : StudentProfile{student_id};
-
-        if (body.contains("syllabus_id") && body["syllabus_id"].is_string()) {
-          profile.target_syllabus_id = body["syllabus_id"].get<std::string>();
-        }
-        std::shared_ptr<SyllabusRegistry> active_reg;
-        std::string syl_err;
-        if (!resolveRequestRegistry(body, profile.target_syllabus_id, active_reg, syl_err)) {
-          return errorResponse(400, "UNKNOWN_SYLLABUS", syl_err, req_id);
-        }
+        StudentProfile profile = getOrCreateStudent(student_id);
 
         if (body.contains("availability") && body["availability"].is_object()) {
           applyAvailabilityJson(body["availability"], profile.availability);
@@ -1051,139 +763,23 @@ void StudifyApiController::registerRoutes(StudifyApp &app) {
           profile.availability.default_daily_hours =
               std::clamp(body["daily_hours"].get<double>(), 0.5, 16.0);
         }
+        profile.updated_at = nowIso();
+        store_->upsertStudent(profile);
 
-        std::unordered_map<std::string, ConceptKnowledgeState> states;
-        if (body.contains("knowledge_states")) {
-          states = parseKnowledgeStatesJson(body["knowledge_states"], student_id);
-        } else if (persist_local) {
-          states = store_->getAllStates(student_id);
-        }
-
-        std::optional<StudySchedule> prev_opt;
-        if (body.contains("previous_schedule")) {
-          prev_opt = parseInlineScheduleJson(body["previous_schedule"]);
-        } else if (persist_local) {
-          prev_opt = store_->getLatestSchedule(student_id);
-        }
-
-        if (persist_local) {
-          profile.updated_at = nowIso();
-          store_->upsertStudent(profile);
-        }
-
+        auto states = store_->getAllStates(student_id);
+        auto prev_opt = store_->getLatestSchedule(student_id);
         int current_day_index = std::max(0, body.value("current_day_index", 0));
         std::string reason =
             body.value("triggering_event", "MANUAL_RECALIBRATION");
 
         StudySchedule next_sched =
             prev_opt.has_value()
-                ? engine_->recalculateSchedule(*active_reg, profile, states, *prev_opt,
+                ? engine_->recalculateSchedule(*syllabi_, profile, states, *prev_opt,
                                                current_day_index, reason, req_id)
-                : engine_->generateSchedule(*active_reg, profile, states, reason, req_id);
+                : engine_->generateSchedule(*syllabi_, profile, states, reason, req_id);
 
-        if (persist_local) {
-          store_->saveSchedule(next_sched);
-        }
+        store_->saveSchedule(next_sched);
         return jsonResponse(200, scheduleToJson(next_sched), req_id);
-      });
-
-  CROW_ROUTE(app, "/api/v1/knowledge-state/evaluate")
-      .methods(crow::HTTPMethod::POST)([this, resolveRequestRegistry](const crow::request &req) {
-        const std::string req_id = nextReqId();
-        nlohmann::json body;
-        crow::response err_res;
-        if (!parseJsonBody(req, body, err_res, req_id)) {
-          return err_res;
-        }
-
-        std::string student_id = body.value("student_id", "student-default");
-        StudentProfile profile{student_id};
-        if (body.contains("syllabus_id") && body["syllabus_id"].is_string()) {
-          profile.target_syllabus_id = body["syllabus_id"].get<std::string>();
-        }
-        if (body.contains("availability") && body["availability"].is_object()) {
-          applyAvailabilityJson(body["availability"], profile.availability);
-        }
-
-        std::shared_ptr<SyllabusRegistry> active_reg;
-        std::string syl_err;
-        if (!resolveRequestRegistry(body, profile.target_syllabus_id, active_reg, syl_err)) {
-          return errorResponse(400, "UNKNOWN_SYLLABUS", syl_err, req_id);
-        }
-
-        std::unordered_map<std::string, ConceptKnowledgeState> states;
-        if (body.contains("knowledge_states")) {
-          states = parseKnowledgeStatesJson(body["knowledge_states"], student_id);
-        }
-
-        if (body.contains("assessments") && body["assessments"].is_array()) {
-          for (const auto &aj : body["assessments"]) {
-            std::string cid = aj.value("concept_id", "");
-            if (cid.empty()) continue;
-            AssessmentRecord rec;
-            rec.assessment_id = nextRecordId("eval");
-            rec.student_id = student_id;
-            rec.concept_id = cid;
-            rec.marks_obtained = std::max(0.0, aj.value("marks_obtained", 0.0));
-            rec.max_marks = std::max(1e-3, aj.value("max_marks", 1.0));
-            rec.total_questions = std::max(1, aj.value("total_questions", 1));
-            rec.independent_questions = std::max(
-                1, std::min(rec.total_questions,
-                            aj.value("independent_questions", rec.total_questions)));
-            rec.concept_coverage = std::clamp(aj.value("concept_coverage", 1.0), 0.1, 1.0);
-            rec.reliability = std::clamp(aj.value("reliability", 0.9), 0.1, 1.0);
-            rec.assessment_type = aj.value("assessment_type", "ai_test");
-            rec.timestamp = nowIso();
-
-            ConceptKnowledgeState st;
-            auto it = states.find(cid);
-            if (it != states.end()) {
-              st = it->second;
-            } else {
-              st.student_id = student_id;
-              st.concept_id = cid;
-            }
-            SchedulingEngine::updateMasteryFromAssessment(st, rec);
-            engine_->updateLearningRateFromObservations(st);
-            states[cid] = std::move(st);
-          }
-        }
-
-        auto analyses = engine_->analyzeSyllabusConcepts(
-            *active_reg, profile.target_syllabus_id, profile, states);
-
-        nlohmann::json states_arr = nlohmann::json::array();
-        for (const auto &[cid, st] : states) {
-          states_arr.push_back(knowledgeStateToJson(st));
-        }
-        nlohmann::json analyses_arr = nlohmann::json::array();
-        for (const auto &ca : analyses) {
-          analyses_arr.push_back({{"concept_id", ca.concept_id},
-                                  {"concept_name", ca.concept_name},
-                                  {"chapter_id", ca.chapter_id},
-                                  {"chapter_name", ca.chapter_name},
-                                  {"subject_id", ca.subject_id},
-                                  {"subject_name", ca.subject_name},
-                                  {"mastery", ca.mastery},
-                                  {"uncertainty", ca.uncertainty},
-                                  {"academic_importance", ca.academic_importance},
-                                  {"learning_priority", ca.learning_priority},
-                                  {"revision_priority", ca.revision_priority},
-                                  {"normalized_priority_importance", ca.normalized_priority_importance},
-                                  {"learning_rate_known", ca.learning_rate_known},
-                                  {"learning_rate_k", ca.learning_rate_k},
-                                  {"required_learning_hours", ca.required_learning_hours},
-                                  {"required_revision_hours", ca.required_revision_hours},
-                                  {"retention", ca.retention},
-                                  {"retention_stability_days", ca.retention_stability_days},
-                                  {"revision_due_in_days", ca.revision_due_in_days},
-                                  {"prerequisites_satisfied", ca.prerequisites_satisfied}});
-        }
-        return jsonResponse(200,
-                            {{"syllabus_id", profile.target_syllabus_id},
-                             {"knowledge_states", states_arr},
-                             {"concept_analyses", analyses_arr}},
-                            req_id);
       });
 
   CROW_ROUTE(app, "/api/v1/schedules/current")

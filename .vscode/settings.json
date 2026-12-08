@@ -1,6 +1,3 @@
 {
-    "cmake.sourceDirectory": "C:/Users/HP-3/Downloads/project-studify-rsbvp/backend",
-    "json.schemaDownload.trustedDomains": {
-        "https://supabase.com/schemas/": true
-    }
+    "cmake.sourceDirectory": "C:/Users/HP-3/Downloads/project-studify-rsbvp/backend"
 }

@@ -7,22 +7,23 @@ import { Badge } from "@/components/ui/badge"
 import { RefreshCw, Zap, CheckCircle2, AlertCircle } from "lucide-react"
 
 export function RecalibrateModal({ open, onOpenChange }) {
-  const { profile, recalculateFromModal, isBusy } = useApp()
+  const { profile, recalculateSchedule, isBusy } = useApp()
   const [fromDayIndex, setFromDayIndex] = useState(1)
-  const [hoursPerDay, setHoursPerDay] = useState(profile?.daily_hours || 6)
+  const [hoursPerDay, setHoursPerDay] = useState(profile?.availability?.default_daily_hours || 6)
   const [success, setSuccess] = useState(false)
   const [errMsg, setErrMsg] = useState(null)
 
   useEffect(() => {
-    setHoursPerDay(profile?.daily_hours || 6)
+    setHoursPerDay(profile?.availability?.default_daily_hours || 6)
   }, [profile])
 
   const handleRecalibrate = async () => {
     setErrMsg(null)
     try {
-      await recalculateFromModal({
+      await recalculateSchedule({
         current_day_index: fromDayIndex,
         daily_hours: hoursPerDay,
+        triggering_event: "AVAILABILITY_AND_REALLOCATION",
       })
       setSuccess(true)
       setTimeout(() => {
@@ -41,12 +42,12 @@ export function RecalibrateModal({ open, onOpenChange }) {
           <div className="flex items-center gap-2 text-emerald-400 mb-1">
             <RefreshCw className={`w-5 h-5 ${isBusy ? "animate-spin" : ""}`} />
             <span className="text-xs uppercase font-mono tracking-wider font-semibold">
-              Adaptive Recalibration
+              C++ Event-Driven Recalibration
             </span>
           </div>
           <DialogTitle>Recalculate Future Schedule</DialogTitle>
           <DialogDescription>
-            Recalculates uncompleted sessions from your selected day onwards while preserving your completed study history.
+            Updates future uncompleted sessions via the C++ two-stage optimizer while keeping all completed historical sessions immutable.
           </DialogDescription>
         </DialogHeader>
 
@@ -58,7 +59,7 @@ export function RecalibrateModal({ open, onOpenChange }) {
             </div>
             <Slider
               min={0}
-              max={Math.max(1, (profile?.days_remaining || 30) - 1)}
+              max={Math.max(1, (profile?.availability?.planning_days || 30) - 1)}
               step={1}
               value={fromDayIndex}
               onChange={(e) => setFromDayIndex(Number(e.target.value))}
@@ -67,7 +68,7 @@ export function RecalibrateModal({ open, onOpenChange }) {
 
           <div className="space-y-2">
             <div className="flex items-center justify-between text-sm">
-              <span className="text-slate-300">Revised Daily Budget:</span>
+              <span className="text-slate-300">Revised Daily Capacity:</span>
               <Badge variant="default">{hoursPerDay} Hours / Day</Badge>
             </div>
             <Slider
@@ -91,14 +92,19 @@ export function RecalibrateModal({ open, onOpenChange }) {
           {success ? (
             <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm w-full justify-center py-2">
               <CheckCircle2 className="w-5 h-5" />
-              <span>Schedule Recalculated!</span>
+              <span>Future Schedule Recalculated!</span>
             </div>
           ) : (
             <div className="flex gap-2 w-full justify-end">
               <Button variant="ghost" onClick={() => onOpenChange(false)}>
                 Cancel
               </Button>
-              <Button variant="glow" disabled={isBusy} onClick={handleRecalibrate} className="gap-2">
+              <Button
+                variant="glow"
+                disabled={isBusy}
+                onClick={handleRecalibrate}
+                className="gap-2"
+              >
                 <Zap className="w-4 h-4 fill-slate-950" />
                 {isBusy ? "Recalculating..." : "Recalculate Now"}
               </Button>

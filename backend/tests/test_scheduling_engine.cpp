@@ -167,23 +167,3 @@ TEST(SchedulingEngineTest, RejectsCyclicPrerequisites) {
   EXPECT_FALSE(reg.registerSyllabus(bad, &err));
   EXPECT_FALSE(err.empty());
 }
-
-TEST(SchedulingEngineTest, SubjectFilterAndPriorityImportanceNormalization) {
-  auto full = buildTestSyllabus();
-  auto filtered = SyllabusRegistry::filterSyllabusSubjects(full, {"Mathematics"});
-  ASSERT_EQ(filtered.subjects.size(), 1u);
-  EXPECT_EQ(filtered.subjects[0].name, "Mathematics");
-
-  SyllabusRegistry reg;
-  ASSERT_TRUE(reg.registerSyllabus(filtered));
-  SchedulingEngine engine;
-  StudentProfile prof;
-  prof.student_id = "norm-stu";
-  prof.target_syllabus_id = "test-syl";
-  auto sched = engine.generateSchedule(reg, prof, {});
-  ASSERT_FALSE(sched.concept_analyses.empty());
-  for (const auto &ca : sched.concept_analyses) {
-    EXPECT_GE(ca.normalized_priority_importance, 0.0);
-    EXPECT_LE(ca.normalized_priority_importance, 1.0);
-  }
-}

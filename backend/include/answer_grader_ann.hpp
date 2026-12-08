@@ -408,7 +408,6 @@ struct AnswerGraderNetImpl : torch::nn::Module {
   torch::nn::Linear fc1{nullptr}, fc2{nullptr}, fc3{nullptr}, out{nullptr};
   torch::nn::GELU gelu{nullptr};
   torch::nn::SiLU silu{nullptr};
-  torch::nn::Dropout drop{nullptr};
   int64_t input_dim_{kNumFeatures};
   int64_t hidden_dim_{64};
 
@@ -419,14 +418,13 @@ struct AnswerGraderNetImpl : torch::nn::Module {
         out(register_module("out", torch::nn::Linear(16, 1))),
         gelu(register_module("gelu", torch::nn::GELU())),
         silu(register_module("silu", torch::nn::SiLU())),
-        drop(register_module("drop", torch::nn::Dropout(0.15))),
         input_dim_(in_dim),
         hidden_dim_(hidden) {}
 
   // Returns predicted similarity/grade in [0.0, 1.0]
   torch::Tensor forward(torch::Tensor x) {
-    x = drop(gelu(fc1(x)));
-    x = drop(silu(fc2(x)));
+    x = gelu(fc1(x));
+    x = silu(fc2(x));
     x = silu(fc3(x));
     return torch::sigmoid(out(x));
   }

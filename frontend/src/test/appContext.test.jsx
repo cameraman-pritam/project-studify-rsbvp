@@ -1,43 +1,26 @@
 import React from "react"
 import { describe, it, expect, vi, beforeEach } from "vitest"
 import { render, screen, waitFor } from "@testing-library/react"
-import { AppProvider, useApp, resolveSyllabusIdFromProfile } from "@/context/AppContext"
+import { AppProvider, useApp } from "@/context/AppContext"
 
 function TestConsumer() {
-  const {
-    firebaseUser,
-    backendStatus,
-    annStatus,
-    syllabi,
-    availableTests,
-    configStatus,
-    isLoading,
-  } = useApp()
+  const { profile, backendStatus, schedule, isLoading } = useApp()
   return (
     <div>
       <span data-testid="loading">{isLoading ? "yes" : "no"}</span>
       <span data-testid="connected">{backendStatus.connected ? "yes" : "no"}</span>
-      <span data-testid="ann-ready">{annStatus.ready ? "yes" : "no"}</span>
-      <span data-testid="syllabi-count">{syllabi.length}</span>
-      <span data-testid="available-tests">{availableTests.length}</span>
-      <span data-testid="auth-user">{firebaseUser ? "signed-in" : "guest"}</span>
-      <span data-testid="firebase-configured">{configStatus.firebase ? "yes" : "no"}</span>
+      <span data-testid="student-name">{profile.name}</span>
+      <span data-testid="schedule-version">{schedule?.version ?? "none"}</span>
     </div>
   )
 }
 
-describe("AppContext & Hybrid Architecture Integration", () => {
+describe("AppContext Backend Integration", () => {
   beforeEach(() => {
     vi.restoreAllMocks()
   })
 
-  it("maps board_stream & grade_class to canonical syllabus ids", () => {
-    expect(resolveSyllabusIdFromProfile({ board_stream: "JEE", grade_class: "12" })).toBe("jee")
-    expect(resolveSyllabusIdFromProfile({ board_stream: "NEET", grade_class: "11" })).toBe("neet")
-    expect(resolveSyllabusIdFromProfile({ board_stream: "CBSE", grade_class: "10" })).toBe("class-10")
-  })
-
-  it("initializes Crow C++ compute status and syllabi in guest mode cleanly", async () => {
+  it("loads profile and schedule from mocked Crow backend", async () => {
     globalThis.fetch = vi.fn((url) => {
       const u = String(url)
       if (u.endsWith("/health")) {
@@ -49,7 +32,8 @@ describe("AppContext & Hybrid Architecture Integration", () => {
             server_ready: true,
             ann_ready: true,
             scheduling_engine_ready: true,
-            syllabi_loaded: 6,
+            database_ready: true,
+            syllabi_loaded: 64,
           }),
         })
       }
@@ -64,15 +48,52 @@ describe("AppContext & Hybrid Architecture Integration", () => {
         return Promise.resolve({
           ok: true,
           headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ syllabi: [{ id: "jee", name: "JEE", concept_count: 10 }] }),
+        })
+      }
+      if (u.includes("/knowledge-state")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ concepts: [] }),
+        })
+      }
+      if (u.includes("/progress")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ overall_mastery: 0.5, subjects: [] }),
+        })
+      }
+      if (u.includes("/schedules/history")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
+          json: async () => ({ versions: [] }),
+        })
+      }
+      if (u.includes("/schedules/current")) {
+        return Promise.resolve({
+          ok: true,
+          headers: new Headers({ "content-type": "application/json" }),
           json: async () => ({
-            syllabi: [
-              { id: "jee", name: "JEE Main", concept_count: 18 },
-              { id: "neet", name: "NEET UG", concept_count: 15 },
-            ],
+            schedule_id: "sched-1",
+            version: 3,
+            days: [],
+            feasibility: { is_feasible: true, feasibility_ratio: 1, shortfall_hours: 0 },
           }),
         })
       }
-      return Promise.reject(new Error(`Unexpected fetch URL: ${u}`))
+      return Promise.resolve({
+        ok: true,
+        headers: new Headers({ "content-type": "application/json" }),
+        json: async () => ({
+          student_id: "student-default",
+          name: "Aarav Sharma",
+          target_syllabus_id: "jee",
+          availability: { planning_days: 30, default_daily_hours: 6 },
+        }),
+      })
     })
 
     render(
@@ -82,13 +103,10 @@ describe("AppContext & Hybrid Architecture Integration", () => {
     )
 
     await waitFor(() => {
-      expect(screen.getByTestId("loading").textContent).toBe("no")
+      expect(screen.getByTestId("loading")).toHaveTextContent("no")
     })
-
-    expect(screen.getByTestId("connected").textContent).toBe("yes")
-    expect(screen.getByTestId("ann-ready").textContent).toBe("yes")
-    expect(screen.getByTestId("syllabi-count").textContent).toBe("2")
-    expect(screen.getByTestId("available-tests").textContent).toBe("0")
-    expect(screen.getByTestId("auth-user").textContent).toBe("guest")
+    expect(screen.getByTestId("connected")).toHaveTextContent("yes")
+    expect(screen.getByTestId("student-name")).toHaveTextContent("Aarav Sharma")
+    expect(screen.getByTestId("schedule-version")).toHaveTextContent("3")
   })
 })

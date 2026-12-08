@@ -290,55 +290,6 @@ bool SyllabusRegistry::registerSyllabus(SyllabusDef syllabus,
   return true;
 }
 
-SyllabusDef SyllabusRegistry::filterSyllabusSubjects(
-    const SyllabusDef &source,
-    const std::vector<std::string> &subject_filters) {
-  if (subject_filters.empty()) {
-    return source;
-  }
-  auto lower = [](std::string s) {
-    for (char &c : s) {
-      c = static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
-    }
-    return s;
-  };
-
-  std::vector<std::string> needles;
-  needles.reserve(subject_filters.size());
-  for (const auto &f : subject_filters) {
-    if (!f.empty()) {
-      needles.push_back(lower(f));
-    }
-  }
-  if (needles.empty()) {
-    return source;
-  }
-
-  SyllabusDef out = source;
-  out.subjects.clear();
-  for (const auto &sub : source.subjects) {
-    std::string sid = lower(sub.id);
-    std::string sname = lower(sub.name);
-    std::string scanon = lower(sub.canonical_subject);
-    bool match = false;
-    for (const auto &n : needles) {
-      if (sid == n || sname == n || scanon == n ||
-          sname.find(n) != std::string::npos ||
-          scanon.find(n) != std::string::npos) {
-        match = true;
-        break;
-      }
-    }
-    if (match) {
-      out.subjects.push_back(sub);
-    }
-  }
-  if (out.subjects.empty()) {
-    return source;
-  }
-  return out;
-}
-
 void SyllabusRegistry::loadFromDirectory(const fs::path &syllabus_root) {
   syllabi_.clear();
   ordered_ids_.clear();

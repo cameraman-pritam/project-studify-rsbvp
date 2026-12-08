@@ -267,7 +267,6 @@ struct ConceptAnalysis {
   double uncertainty_adjusted_deficit = 0.6;
   double learning_priority = 0.0;
   double revision_priority = 0.0;
-  double normalized_priority_importance = 0.5; // normalized combination of importance & priority in [0, 1]
 
   bool learning_rate_known = false;
   double learning_rate_k = 0.18;
