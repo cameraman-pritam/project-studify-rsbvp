@@ -1,1 +1,10 @@
 ann-notes-obsidian/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.log
+.firebase/
+.agents/skills/supabase*
+.claude/skills/supabase*

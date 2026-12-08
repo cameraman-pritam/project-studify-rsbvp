@@ -149,10 +149,10 @@ For each subject:
 
 The hierarchy is:
 
-[  
+[[ 
 \text{Syllabus}\rightarrow\text{Subject}\rightarrow  
 \text{Chapter}\rightarrow\text{Topic}\rightarrow\text{Concept}  
-]
+]]
 
 The concept is the smallest independently assessable learning unit.
 

@@ -23,4 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
-.env.example
+.env.*
+!.env.example
+.agents/
+.claude/
+skills-lock.json
