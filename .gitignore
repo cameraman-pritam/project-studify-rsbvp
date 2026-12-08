@@ -1,1 +1,7 @@
 ann-notes-obsidian/
+.env
+.env.*
+!.env.example
+**/.agents/skills/supabase*
+**/.claude/skills/supabase*
+/.agents

@@ -577,7 +577,7 @@ inline DatasetSplits loadAndPrepareDatasets(const fs::path &target_path,
           ++rep.malformed_rows;
         }
       } else if (is_quora) {
-        if (quora_taken >= quora_cap) {
+        if (quora_cap > 0 && quora_taken >= quora_cap) {
           continue;
         }
         std::string q1 = normalizeWhitespace(cols[q1_idx]);
