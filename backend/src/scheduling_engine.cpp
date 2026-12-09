@@ -1,5 +1,6 @@
 #include "scheduling_engine.hpp"
 #include <algorithm>
+#include <cctype>
 #include <chrono>
 #include <cmath>
 #include <ctime>
@@ -29,6 +30,108 @@ std::string addDaysToIsoDate(const std::string &start_date, int offset_days) {
   std::ostringstream oss;
   oss << std::put_time(&out_tm, "%Y-%m-%d");
   return oss.str();
+}
+
+bool isActivityOrPractical(const ConceptRef &cref) {
+  auto toLow = [](std::string s) {
+    for (char &ch : s) {
+      ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
+    }
+    return s;
+  };
+  const auto &co = *cref.concept_def;
+  const std::string comp = toLow(co.component_type);
+  if (comp == "practical" || comp == "activity" || comp == "lab" ||
+      comp == "project") {
+    return true;
+  }
+  const std::string hay =
+      toLow(cref.chapter_name + " " + co.name + " " + cref.chapter_id + " " +
+            co.id);
+  for (const char *kw :
+       {"practical", "lab activit", "non-summative", "formative-only",
+        "formative only", "internal assessment", "investigatory project",
+        "activity test", "viva"}) {
+    if (hay.find(kw) != std::string::npos) {
+      return true;
+    }
+  }
+  return false;
+}
+
+std::vector<ConceptAnalysis> selectCoverableAnalyses(
+    const SyllabusRegistry &registry,
+    const std::string &syllabus_id,
+    const std::vector<ConceptAnalysis> &analyses,
+    double available_hours) {
+  double total_req = 0.0;
+  for (const auto &ca : analyses) {
+    total_req += ca.total_required_hours;
+  }
+  if (total_req <= available_hours + 1e-6 || analyses.empty() ||
+      available_hours <= 0.0) {
+    return analyses;
+  }
+
+  std::unordered_map<std::string, size_t> idx_by_id;
+  idx_by_id.reserve(analyses.size());
+  for (size_t i = 0; i < analyses.size(); ++i) {
+    idx_by_id[analyses[i].concept_id] = i;
+  }
+
+  std::vector<size_t> order(analyses.size());
+  std::iota(order.begin(), order.end(), 0);
+  std::sort(order.begin(), order.end(), [&](size_t a, size_t b) {
+    const double sa = 0.55 * analyses[a].normalized_priority_importance +
+                      0.45 * analyses[a].academic_importance;
+    const double sb = 0.55 * analyses[b].normalized_priority_importance +
+                      0.45 * analyses[b].academic_importance;
+    if (std::abs(sa - sb) > 1e-9) {
+      return sa > sb;
+    }
+    return analyses[a].academic_importance > analyses[b].academic_importance;
+  });
+
+  std::vector<bool> kept(analyses.size(), false);
+  double used_hours = 0.0;
+
+  auto addWithPrereqs = [&](auto &self, size_t idx) -> void {
+    if (kept[idx]) {
+      return;
+    }
+    auto cref_opt =
+        registry.findConcept(syllabus_id, analyses[idx].concept_id);
+    if (cref_opt.has_value() && cref_opt->concept_def) {
+      for (const auto &pid : cref_opt->concept_def->prerequisites) {
+        auto it = idx_by_id.find(pid);
+        if (it != idx_by_id.end() && !kept[it->second]) {
+          self(self, it->second);
+        }
+      }
+    }
+    if (used_hours <= available_hours + 0.25 || used_hours == 0.0) {
+      kept[idx] = true;
+      used_hours += analyses[idx].total_required_hours;
+    }
+  };
+
+  for (size_t idx : order) {
+    if (used_hours >= available_hours) {
+      break;
+    }
+    if (!kept[idx]) {
+      addWithPrereqs(addWithPrereqs, idx);
+    }
+  }
+
+  std::vector<ConceptAnalysis> filtered;
+  filtered.reserve(analyses.size());
+  for (size_t idx : order) {
+    if (kept[idx]) {
+      filtered.push_back(analyses[idx]);
+    }
+  }
+  return filtered;
 }
 
 std::string nowIsoTimestamp() {
@@ -252,6 +355,9 @@ std::vector<ConceptAnalysis> SchedulingEngine::analyzeSyllabusConcepts(
   };
 
   for (const auto &cref : concepts) {
+    if (isActivityOrPractical(cref)) {
+      continue;
+    }
     const ConceptDef &co = *cref.concept_def;
     ConceptKnowledgeState st = getState(co.id);
     updateLearningRateFromObservations(st);
@@ -389,8 +495,9 @@ std::vector<StudyTask> SchedulingEngine::generateTasks(
     int latest_day = std::max(0, std::min(profile.availability.planning_days - 1,
                                           static_cast<int>(std::floor(deadline_days)) - 1));
 
-    // Diagnostic assessment for unassessed high-uncertainty concepts
-    if (st.assessment_count == 0) {
+    // Only add a standalone diagnostic assessment for top-priority unassessed concepts
+    if (st.assessment_count == 0 && ca.normalized_priority_importance >= 0.75 &&
+        ca.required_learning_hours >= 1.5) {
       StudyTask diag;
       diag.task_id = "task-" + co.id + "-assess-1";
       diag.concept_id = co.id;
@@ -403,7 +510,8 @@ std::vector<StudyTask> SchedulingEngine::generateTasks(
       diag.estimated_duration_hours = min_sess;
       diag.expected_benefit = ca.academic_importance * ca.uncertainty * 0.85;
       diag.marginal_utility_per_hour =
-          diag.expected_benefit / diag.estimated_duration_hours;
+          (diag.expected_benefit / diag.estimated_duration_hours) *
+          (0.40 + 1.25 * ca.normalized_priority_importance);
       diag.prerequisite_concept_ids = co.prerequisites;
       diag.deadline_days = deadline_days;
       diag.earliest_day = 0;
@@ -419,18 +527,18 @@ std::vector<StudyTask> SchedulingEngine::generateTasks(
     double rem_h = ca.required_learning_hours;
     if (rem_h >= 0.25) {
       double simulated_m = ca.mastery;
+      const double imp_chunk = roundQuarterHour(
+          min_sess + ca.normalized_priority_importance * (max_sess - min_sess));
       int seq = 1;
       while (rem_h >= 0.25 && seq <= 6) {
-        double chunk = std::min(max_sess, std::max(min_sess, roundQuarterHour(rem_h)));
-        if (rem_h < max_sess) {
+        double chunk = std::min(max_sess, std::max(min_sess, imp_chunk));
+        if (rem_h < chunk) {
           chunk = std::max(min_sess, roundQuarterHour(rem_h));
         }
 
         TaskType ttype = TaskType::InitialLearning;
-        if (co.component_type == "practical") {
-          ttype = TaskType::PracticalWork;
-        } else if (!ca.prerequisites_satisfied ||
-                   (st.learning_hours_spent > 1.5 && ca.mastery < 0.45)) {
+        if (!ca.prerequisites_satisfied ||
+            (st.learning_hours_spent > 1.5 && ca.mastery < 0.45)) {
           ttype = TaskType::Remediation;
         } else if (!st.first_pass_completed && seq == 1) {
           ttype = TaskType::InitialLearning;
@@ -460,7 +568,8 @@ std::vector<StudyTask> SchedulingEngine::generateTasks(
         tk.type = ttype;
         tk.estimated_duration_hours = chunk;
         tk.expected_benefit = dv;
-        tk.marginal_utility_per_hour = dv / chunk;
+        tk.marginal_utility_per_hour =
+            (dv / chunk) * (0.40 + 1.25 * ca.normalized_priority_importance);
         tk.prerequisite_concept_ids = co.prerequisites;
         tk.deadline_days = deadline_days;
         tk.earliest_day = 0;
@@ -629,13 +738,17 @@ void SchedulingEngine::runGreedyAllocation(
         continue;
       }
 
-      // Revision cannot precede a pending learning task for the same concept
-      if (tk.type == TaskType::Revision) {
+      // Do not schedule practice/revision before unplaced initial learning/remediation of same concept
+      if (tk.type == TaskType::GuidedPractice ||
+          tk.type == TaskType::IndependentPractice ||
+          tk.type == TaskType::RetrievalPractice ||
+          tk.type == TaskType::Revision) {
         bool pending_learn = false;
         for (size_t pj = 0; pj < tasks.size(); ++pj) {
           if (!placed[pj] && !tasks[pj].completed &&
               tasks[pj].concept_id == tk.concept_id &&
-              tasks[pj].type != TaskType::Revision) {
+              (tasks[pj].type == TaskType::InitialLearning ||
+               tasks[pj].type == TaskType::Remediation)) {
             pending_learn = true;
             break;
           }
@@ -645,22 +758,41 @@ void SchedulingEngine::runGreedyAllocation(
         }
         auto lit = concept_last_end.find(tk.concept_id);
         if (lit != concept_last_end.end()) {
-          min_d = std::max(min_d, lit->second.first + 1);
+          min_d = std::max(min_d, tk.type == TaskType::Revision ? lit->second.first + 1
+                                                                : lit->second.first);
         }
       }
 
-      // Find earliest day within [min_d, tk.latest_day] that has remaining capacity
+      // Prefer earliest day without an existing session of the same concept
+      // so every day balances high-importance (longer) & lower-importance (shorter) work
       int chosen_day = -1;
-      for (int d = min_d; d <= std::min<int>(tk.latest_day, static_cast<int>(days.size()) - 1); ++d) {
-        if (days[static_cast<size_t>(d)].is_rest_day) {
+      int fallback_day = -1;
+      const int max_d = std::min<int>(tk.latest_day, static_cast<int>(days.size()) - 1);
+      for (int d = min_d; d <= max_d; ++d) {
+        const auto &day_ref = days[static_cast<size_t>(d)];
+        if (day_ref.is_rest_day) {
           continue;
         }
-        double rem_cap = days[static_cast<size_t>(d)].capacity_hours -
-                         days[static_cast<size_t>(d)].hours_allocated;
+        double rem_cap = day_ref.capacity_hours - day_ref.hours_allocated;
         if (rem_cap + 1e-6 >= tk.estimated_duration_hours) {
-          chosen_day = d;
-          break;
+          if (fallback_day < 0) {
+            fallback_day = d;
+          }
+          bool same_concept_on_day = false;
+          for (const auto &s : day_ref.sessions) {
+            if (s.concept_id == tk.concept_id) {
+              same_concept_on_day = true;
+              break;
+            }
+          }
+          if (!same_concept_on_day) {
+            chosen_day = d;
+            break;
+          }
         }
+      }
+      if (chosen_day < 0) {
+        chosen_day = fallback_day;
       }
 
       if (chosen_day < 0) {
@@ -1023,8 +1155,11 @@ StudySchedule SchedulingEngine::generateSchedule(
     sched.feasibility.total_available_hours += d.capacity_hours;
   }
 
+  const auto coverable_analyses = selectCoverableAnalyses(
+      registry, profile.target_syllabus_id, sched.concept_analyses,
+      sched.feasibility.total_available_hours);
   auto tasks = generateTasks(registry, profile.target_syllabus_id, profile,
-                             states, sched.concept_analyses);
+                             states, coverable_analyses);
   runGreedyAllocation(sched.days, tasks, sched.unscheduled_tasks, analysis_map,
                       profile.availability, 0);
 
@@ -1130,15 +1265,25 @@ StudySchedule SchedulingEngine::recalculateSchedule(
     sched.feasibility.total_available_hours += d.capacity_hours;
   }
 
+  int min_future_day = std::max(0, current_day_index);
+  double future_available_hours = 0.0;
+  for (size_t di = static_cast<size_t>(min_future_day); di < sched.days.size(); ++di) {
+    if (!sched.days[di].is_rest_day) {
+      future_available_hours +=
+          std::max(0.0, sched.days[di].capacity_hours - sched.days[di].hours_allocated);
+    }
+  }
+  const auto coverable_analyses = selectCoverableAnalyses(
+      registry, profile.target_syllabus_id, sched.concept_analyses,
+      future_available_hours);
   auto tasks = generateTasks(registry, profile.target_syllabus_id, profile,
-                             states, sched.concept_analyses);
+                             states, coverable_analyses);
   for (auto &tk : tasks) {
     if (completed_task_ids.count(tk.task_id) > 0) {
       tk.completed = true;
     }
   }
 
-  int min_future_day = std::max(0, current_day_index);
   runGreedyAllocation(sched.days, tasks, sched.unscheduled_tasks, analysis_map,
                       profile.availability, min_future_day);
   int opt_improvements = runLocalOptimization(

@@ -187,3 +187,79 @@ TEST(SchedulingEngineTest, SubjectFilterAndPriorityImportanceNormalization) {
     EXPECT_LE(ca.normalized_priority_importance, 1.0);
   }
 }
+
+TEST(SchedulingEngineTest, DropsPracticalsPrunesLowImportanceAndWeightsDailyHours) {
+  SyllabusDef syl;
+  syl.id = "prune-test";
+  syl.name = "Prune & Weight Test";
+
+  SubjectDef phys{"phys", "Physics", "Physics", "042", 70.0, {}};
+  ChapterDef ch_core{"ch-core", "Core Theory", "1", "theory", 50.0, 0.9, 0.9, {}};
+  ch_core.topics.push_back({"tp-core", "Electrostatics", "theory", {
+      {"c-high", "Gauss Law Core", "theory", {}, {"Apply Gauss law"}, 0.95, 0.95},
+      {"c-med", "Electric Dipole", "theory", {}, {"Compute torque"}, 0.50, 0.50},
+      {"c-low", "Minor Appendix Note", "theory", {}, {"Read note"}, 0.10, 0.10},
+  }});
+  phys.chapters.push_back(std::move(ch_core));
+
+  ChapterDef ch_prac{"ch-prac", "Lab Activities & Practicals (30 Marks)", "2", "practical", 30.0, 0.9, 0.9, {}};
+  ch_prac.topics.push_back({"tp-prac", "Lab Work", "practical", {
+      {"c-lab", "Any 10 Lab Activities & Viva", "practical", {}, {"Perform lab"}, 0.9, 0.9},
+  }});
+  phys.chapters.push_back(std::move(ch_prac));
+  syl.subjects.push_back(std::move(phys));
+
+  SyllabusRegistry reg;
+  ASSERT_TRUE(reg.registerSyllabus(syl));
+
+  SchedulingEngine engine;
+  StudentProfile prof;
+  prof.student_id = "prune-stu";
+  prof.target_syllabus_id = "prune-test";
+  prof.availability.planning_days = 2;
+  prof.availability.off_days_per_week = 0;
+  prof.availability.default_daily_hours = 4.0; // 8h total, insufficient for all 3 concepts (~20h)
+
+  auto sched = engine.generateSchedule(reg, prof, {});
+
+  // 1. Practical/activity concept must be completely dropped
+  for (const auto &ca : sched.concept_analyses) {
+    EXPECT_NE(ca.concept_id, "c-lab");
+  }
+  for (const auto &d : sched.days) {
+    for (const auto &s : d.sessions) {
+      EXPECT_NE(s.concept_id, "c-lab");
+      EXPECT_NE(s.type, TaskType::PracticalWork);
+    }
+  }
+
+  // 2. When time is insufficient, high-importance concepts are kept & low-importance dropped
+  double high_hours = 0.0;
+  double low_hours = 0.0;
+  for (const auto &d : sched.days) {
+    for (const auto &s : d.sessions) {
+      if (s.concept_id == "c-high") high_hours += s.allocated_hours;
+      if (s.concept_id == "c-low") low_hours += s.allocated_hours;
+    }
+  }
+  EXPECT_GT(high_hours, 0.0);
+  EXPECT_EQ(low_hours, 0.0);
+
+  // 3. With ample time, daily high-importance session duration > low-importance session duration
+  prof.availability.planning_days = 10;
+  prof.availability.default_daily_hours = 6.0;
+  auto ample = engine.generateSchedule(reg, prof, {});
+  double max_high_sess = 0.0;
+  double max_low_sess = 0.0;
+  for (const auto &d : ample.days) {
+    for (const auto &s : d.sessions) {
+      if (s.concept_id == "c-high" && s.type != TaskType::Assessment) {
+        max_high_sess = std::max(max_high_sess, s.allocated_hours);
+      }
+      if (s.concept_id == "c-low" && s.type != TaskType::Assessment) {
+        max_low_sess = std::max(max_low_sess, s.allocated_hours);
+      }
+    }
+  }
+  EXPECT_GT(max_high_sess, max_low_sess);
+}
