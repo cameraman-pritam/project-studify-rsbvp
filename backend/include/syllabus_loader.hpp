@@ -30,6 +30,10 @@ public:
   // Registers an in-memory syllabus (e.g. for unit tests) after validating its DAG
   bool registerSyllabus(SyllabusDef syllabus, std::string *out_error = nullptr);
 
+  // Filters an existing syllabus to matching subject IDs/names/canonical names
+  static SyllabusDef filterSyllabusSubjects(const SyllabusDef &source,
+                                            const std::vector<std::string> &subject_filters);
+
   bool hasSyllabus(const std::string &syllabus_id) const;
   const SyllabusDef *getSyllabus(const std::string &syllabus_id) const;
   std::vector<SyllabusSummary> listSummaries() const;

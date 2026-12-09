@@ -8,54 +8,51 @@ import {
   Calendar,
   Layers,
   Sparkles,
-  BarChart3,
   BookOpen,
   Settings,
   Menu,
   X,
   User,
   GraduationCap,
+  ClipboardCheck,
 } from "lucide-react"
 
 export function Navbar() {
   const location = useLocation()
-  const { profile } = useApp()
+  const { firebaseUser, profile, availableTests } = useApp()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   const navLinks = [
-    { to: "/", label: "Overview", icon: Sparkles },
+    { to: "/landing", label: "Overview", icon: Sparkles },
     { to: "/dashboard", label: "Dashboard", icon: GraduationCap },
     { to: "/timeline", label: "Schedule", icon: Calendar },
-    { to: "/practice", label: "Answer & Eval", icon: Layers },
-    { to: "/analytics", label: "Progress", icon: BarChart3 },
-    { to: "/syllabus", label: "Syllabus", icon: BookOpen },
+    { to: "/materials/dpp", label: "DPP", icon: Layers },
+    { to: "/materials/syllabus", label: "Syllabus", icon: BookOpen },
+    ...(availableTests.length > 0
+      ? [{ to: "/materials/test", label: `Test (${availableTests.length})`, icon: ClipboardCheck }]
+      : []),
     { to: "/settings", label: "Settings", icon: Settings },
   ]
 
   const isActive = (path) => {
-    if (path === "/") return location.pathname === "/"
+    if (path === "/landing") return location.pathname === "/" || location.pathname === "/landing"
     return location.pathname.startsWith(path)
   }
 
-  const syllabusLabel = (profile?.target_syllabus_id || "jee").toUpperCase()
-  const firstName = (profile?.name || "Student").split(" ")[0]
+  const profileTarget = firebaseUser ? "/auth/profile" : "/auth/login"
+  const firstName = (profile?.name || firebaseUser?.email || "Sign In").split(" ")[0]
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-xl">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
         <div className="flex items-center gap-4 min-w-0">
-          <Link to="/" className="flex items-center gap-2 group shrink-0">
+          <Link to="/landing" className="flex items-center gap-2 group shrink-0">
             <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-slate-950 font-black shadow-lg shadow-emerald-500/20">
               S
             </div>
-            <div className="flex items-center gap-1.5">
-              <span className="font-bold text-slate-100 tracking-tight text-lg group-hover:text-emerald-400 transition-colors">
-                Studify
-              </span>
-              <span className="hidden xs:inline-block text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-                C++ Core
-              </span>
-            </div>
+            <span className="font-bold text-slate-100 tracking-tight text-lg group-hover:text-emerald-400 transition-colors">
+              Studify
+            </span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1">
@@ -82,14 +79,15 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-2.5 shrink-0">
           <BackendStatusBadge />
-
-          <Link to="/auth">
+          <Link to={profileTarget}>
             <Button variant="outline" size="sm" className="gap-2 border-slate-700">
               <User className="w-3.5 h-3.5 text-emerald-400" />
               <span className="max-w-[96px] truncate">{firstName}</span>
-              <Badge variant="default" className="text-[10px] px-1.5 py-0 max-w-[80px] truncate">
-                {syllabusLabel}
-              </Badge>
+              {profile?.board_stream && (
+                <Badge variant="default" className="text-[10px] px-1.5 py-0 max-w-[70px] truncate">
+                  {profile.board_stream}
+                </Badge>
+              )}
             </Button>
           </Link>
         </div>
@@ -135,10 +133,10 @@ export function Navbar() {
             })}
           </div>
           <div className="pt-2">
-            <Link to="/auth" onClick={() => setMobileMenuOpen(false)}>
+            <Link to={profileTarget} onClick={() => setMobileMenuOpen(false)}>
               <Button className="w-full justify-center gap-2">
                 <User className="w-4 h-4" />
-                Profile ({profile?.name || "Student"})
+                {firebaseUser ? `Profile (${firstName})` : "Login / Create Account"}
               </Button>
             </Link>
           </div>

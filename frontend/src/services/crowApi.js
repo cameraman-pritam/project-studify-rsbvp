@@ -162,6 +162,13 @@ export function fetchStudentProgress(studentId) {
   })
 }
 
+export function evaluateKnowledgeStatesWithBackend(payload) {
+  return apiRequest("/knowledge-state/evaluate", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  })
+}
+
 // ============================================================================
 // Scheduling Endpoints
 // ============================================================================

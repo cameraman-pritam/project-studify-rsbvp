@@ -48,7 +48,7 @@ export default function LandingPage() {
           </h1>
 
           <p className="max-w-3xl mx-auto text-lg sm:text-xl text-slate-300 leading-relaxed font-light">
-            Traditional timetables break the moment you skip a day. <strong>Project Studify</strong> maps your complete syllabus into a <em>Directed Acyclic Graph (DAG)</em>, creates an adaptive timeline, runs algorithmic diagnostic micro-tests, and automatically heals your schedule using local C++ algorithms.
+            Traditional timetables break the moment you fall behind. <strong>Project Studify</strong> builds a weightage-aware study roadmap from your syllabus or school blueprint, tests your understanding after each study day, and automatically reshapes tomorrow&apos;s plan around what you need most.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
@@ -59,10 +59,10 @@ export default function LandingPage() {
                 <ArrowRight className="w-4 h-4" />
               </Button>
             </Link>
-            <Link to="/practice">
+            <Link to="/materials/dpp">
               <Button size="lg" variant="outline" className="gap-2 text-base px-6 h-13 border-slate-700">
                 <Layers className="w-5 h-5 text-emerald-400" />
-                Try Algorithmic DPP Test
+                Practice AI DPP Sets
               </Button>
             </Link>
           </div>
@@ -71,30 +71,30 @@ export default function LandingPage() {
             <div className="p-4 rounded-xl bg-slate-900/40 border border-slate-800 text-left">
               <div className="flex items-center gap-2 text-emerald-400 text-sm font-semibold mb-1">
                 <ShieldCheck className="w-4 h-4" />
-                100% Offline Core
+                Weightage-First
               </div>
-              <p className="text-xs text-slate-400">Zero cloud API dependency. Runs locally on student hardware.</p>
+              <p className="text-xs text-slate-400">Prioritizes high-impact chapters and school blueprints.</p>
             </div>
             <div className="p-4 rounded-xl bg-slate-900/40 border border-slate-800 text-left">
               <div className="flex items-center gap-2 text-emerald-400 text-sm font-semibold mb-1">
                 <GitFork className="w-4 h-4" />
-                DAG Graph Engine
+                Topic Dependencies
               </div>
-              <p className="text-xs text-slate-400">Detects root prerequisite gaps when questions fail.</p>
+              <p className="text-xs text-slate-400">Identifies prerequisite gaps when a concept feels hard.</p>
             </div>
             <div className="p-4 rounded-xl bg-slate-900/40 border border-slate-800 text-left">
               <div className="flex items-center gap-2 text-emerald-400 text-sm font-semibold mb-1">
                 <RefreshCw className="w-4 h-4" />
-                Genetic Healing
+                Auto-Recalibration
               </div>
-              <p className="text-xs text-slate-400">Auto-slots deferred concepts when days are skipped.</p>
+              <p className="text-xs text-slate-400">Rebalances Priority &amp; Importance after every test.</p>
             </div>
             <div className="p-4 rounded-xl bg-slate-900/40 border border-slate-800 text-left">
               <div className="flex items-center gap-2 text-emerald-400 text-sm font-semibold mb-1">
                 <Cpu className="w-4 h-4" />
-                C++ Crow Backend
+                Smart Grading
               </div>
-              <p className="text-xs text-slate-400">Microsecond schedule calculation & ANN scoring.</p>
+              <p className="text-xs text-slate-400">Evaluates conceptual short answers instantly.</p>
             </div>
           </div>
         </div>
@@ -199,13 +199,13 @@ export default function LandingPage() {
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
-              <Badge variant="glow">How The Engine Works</Badge>
+              <Badge variant="glow">How Studify Works</Badge>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                No Cloud. No Burnout. <br />
-                <span className="text-emerald-400">Pure Local Intelligence.</span>
+                Study Smarter. <br />
+                <span className="text-emerald-400">Zero Burnout.</span>
               </h2>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                When a student struggles with Rotational Dynamics, traditional apps simply repeat the same question. Studify’s C++ graph engine checks the DAG, isolates the weak prerequisite (e.g. Vectors or Work-Energy), tests that fundamental concept, and seamlessly reorders the upcoming study schedule.
+                When you struggle with Rotational Dynamics, static timetables keep pushing ahead. Studify spots the weak foundation (like Vectors or Work-Energy), gives you targeted practice, and reorders your upcoming days automatically.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -214,8 +214,8 @@ export default function LandingPage() {
                     1
                   </div>
                   <div>
-                    <h4 className="text-sm font-semibold text-slate-200">Syllabus DAG Mapping</h4>
-                    <p className="text-xs text-slate-400">Concepts are structured into dependency chains with topological sorting.</p>
+                    <h4 className="text-sm font-semibold text-slate-200">Syllabus &amp; Blueprint Mapping</h4>
+                    <p className="text-xs text-slate-400">Chapters and school blueprints are organized by exam weightage and prerequisites.</p>
                   </div>
                 </div>
 
@@ -224,8 +224,8 @@ export default function LandingPage() {
                     2
                   </div>
                   <div>
-                    <h4 className="text-sm font-semibold text-slate-200">Adaptive DPP & Micro-Assessments</h4>
-                    <p className="text-xs text-slate-400">Dynamically generated parameter variations test conceptual rigor.</p>
+                    <h4 className="text-sm font-semibold text-slate-200">Daily Practice &amp; Check-In Tests</h4>
+                    <p className="text-xs text-slate-400">Finish a day&apos;s plan to unlock custom conceptual tests and DPP problem sets.</p>
                   </div>
                 </div>
 
@@ -234,8 +234,8 @@ export default function LandingPage() {
                     3
                   </div>
                   <div>
-                    <h4 className="text-sm font-semibold text-slate-200">Bayesian Mastery Tracking (BKT)</h4>
-                    <p className="text-xs text-slate-400">Continuously updates knowledge probability P(L) and Elo skill metrics.</p>
+                    <h4 className="text-sm font-semibold text-slate-200">Mastery &amp; Retention Tracking</h4>
+                    <p className="text-xs text-slate-400">Continuously updates how strong you are in every topic and when to revise.</p>
                   </div>
                 </div>
 
@@ -244,8 +244,8 @@ export default function LandingPage() {
                     4
                   </div>
                   <div>
-                    <h4 className="text-sm font-semibold text-slate-200">Genetic Schedule Optimization</h4>
-                    <p className="text-xs text-slate-400">Heals missed hours without pushing students into dangerous fatigue zones.</p>
+                    <h4 className="text-sm font-semibold text-slate-200">Importance × Priority Scheduling</h4>
+                    <p className="text-xs text-slate-400">Balances exam importance with what you still need to learn, keeping daily hours realistic.</p>
                   </div>
                 </div>
               </div>
@@ -255,31 +255,63 @@ export default function LandingPage() {
               <div className="flex items-center justify-between border-b border-slate-800 pb-3">
                 <div className="flex items-center gap-2">
                   <Cpu className="w-4 h-4 text-emerald-400" />
-                  <span className="text-xs font-mono text-slate-200 font-semibold">C++ Diagnostic Telemetry</span>
+                  <span className="text-xs font-mono text-slate-200 font-semibold">Live Adaptation Preview</span>
                 </div>
-                <Badge variant="glow">Live Simulation</Badge>
+                <Badge variant="glow">Example</Badge>
               </div>
 
               <div className="space-y-3 font-mono text-xs">
                 <div className="p-3 rounded-lg bg-slate-900 border border-slate-800/80">
-                  <span className="text-slate-500">// Prerequisite Backtrack Detected</span>
-                  <p className="text-rose-400 mt-1">Target Skill: Rotational Dynamics (Deficit: 42% Mastery)</p>
-                  <p className="text-emerald-400">→ DAG Backtrack: Vectors & Trigonometry Identified</p>
+                  <span className="text-slate-500">// Weak Prerequisite Detected</span>
+                  <p className="text-rose-400 mt-1">Topic: Rotational Dynamics (Mastery: 42%)</p>
+                  <p className="text-emerald-400">→ Boosted Priority: Vectors &amp; Work-Energy</p>
                 </div>
 
                 <div className="p-3 rounded-lg bg-slate-900 border border-slate-800/80">
-                  <span className="text-slate-500">// Dynamic Schedule Adjustment</span>
+                  <span className="text-slate-500">// Next-Day Schedule Adjustment</span>
                   <p className="text-slate-300 mt-1">Original Day 4 Plan: 3h Modern Physics</p>
                   <p className="text-teal-300">Adapted Day 4 Plan: 1.5h Vector Foundation + 2h Modern Physics</p>
-                  <p className="text-slate-400 text-[11px] mt-1">Fatigue Coefficient: 28/100 (Safe Zone)</p>
+                  <p className="text-slate-400 text-[11px] mt-1">Daily Budget Respected • Completed Days Preserved</p>
                 </div>
 
                 <div className="flex items-center justify-between pt-2 text-[11px] text-slate-400">
-                  <span>Optimization Engine: Crow.cpp v1.2</span>
-                  <span className="text-emerald-400">Convergence: 4.2 ms</span>
+                  <span>Recalculated automatically after test</span>
+                  <span className="text-emerald-400">Updated in real time</span>
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center space-y-3 mb-8">
+          <Badge variant="purple">Under the Hood</Badge>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            Architecture &amp; Technology Stack
+          </h2>
+          <p className="text-slate-400 max-w-2xl mx-auto text-xs sm:text-sm">
+            Engineered by combining high-speed native C++ compute with modern cloud persistence and AI question generation.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="p-5 rounded-2xl border border-slate-800 bg-slate-900/60 space-y-1.5">
+            <div className="text-sm font-semibold text-emerald-400">Crow C++ &amp; Custom Scheduler</div>
+            <p className="text-xs text-slate-400">
+              C++20 HTTP backend running Beta mastery estimation, forgetting-curve retention, and Importance × Priority optimization.
+            </p>
+          </div>
+          <div className="p-5 rounded-2xl border border-slate-800 bg-slate-900/60 space-y-1.5">
+            <div className="text-sm font-semibold text-emerald-400">LibTorch C++ Neural Network (ANN)</div>
+            <p className="text-xs text-slate-400">
+              Locally trained 16-feature MLP trained on MohlerASAG to grade student short answers against reference answers without LLM calls.
+            </p>
+          </div>
+          <div className="p-5 rounded-2xl border border-slate-800 bg-slate-900/60 space-y-1.5">
+            <div className="text-sm font-semibold text-emerald-400">Firebase, Supabase &amp; Gemini AI</div>
+            <p className="text-xs text-slate-400">
+              Firebase Authentication &amp; Hosting, Supabase Postgres + Storage for profiles, blueprints, schedules, and leaderboards, plus Gemini AI for DPP &amp; test generation.
+            </p>
           </div>
         </div>
       </section>
@@ -292,11 +324,11 @@ export default function LandingPage() {
           <p className="text-slate-400 max-w-xl mx-auto text-sm">
             Set your target hours, select your course, and watch the offline intelligence construct your customized daily syllabus roadmap.
           </p>
-          <div className="flex justify-center gap-4">
-            <Link to="/auth">
+          <div className="flex flex-wrap justify-center gap-4">
+            <Link to="/auth/create-acc">
               <Button size="lg" variant="glow" className="gap-2">
                 <Brain className="w-5 h-5 fill-slate-950" />
-                Configure Student Profile
+                Create Student Profile
               </Button>
             </Link>
             <Link to="/timeline">

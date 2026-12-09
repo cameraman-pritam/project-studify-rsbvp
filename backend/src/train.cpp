@@ -44,6 +44,7 @@ struct TrainConfig {
   bool inspect_only = false;
   bool eval_only = false;
   bool include_quora = false;
+  size_t quora_cap = 20000;
 };
 
 fs::path resolveDefaultDatasetPath() {
@@ -94,6 +95,7 @@ void printUsage(const char *prog) {
       << "  --inspect-only             Validate datasets, check splits/leakage, print report and exit\n"
       << "  --eval-only                Evaluate existing --output checkpoint on val/test splits\n"
       << "  --include-quora            Include questions.csv paraphrase pairs if scanning root datasets/\n"
+      << "  --quora-cap <n>            Max Quora pairs when --include-quora is set (0 = all, default: 20000)\n"
       << "  --help                     Show this help\n";
 }
 
@@ -155,6 +157,8 @@ bool parseArgs(int argc, char *argv[], TrainConfig &cfg) {
       cfg.eval_only = true;
     } else if (arg == "--include-quora") {
       cfg.include_quora = true;
+    } else if (arg == "--quora-cap") {
+      cfg.quora_cap = static_cast<size_t>(std::stoul(needVal("--quora-cap")));
     } else {
       throw std::runtime_error("Unknown option: " + arg);
     }
@@ -373,7 +377,8 @@ int main(int argc, char *argv[]) {
   grader::dataset::DatasetSplits splits;
   try {
     splits = grader::dataset::loadAndPrepareDatasets(
-        cfg.dataset_path, cfg.feature_version, cfg.seed, cfg.include_quora);
+        cfg.dataset_path, cfg.feature_version, cfg.seed, cfg.include_quora,
+        cfg.quora_cap);
   } catch (const std::exception &ex) {
     std::cerr << "[ERROR] Dataset preparation failed: " << ex.what() << "\n";
     return 1;

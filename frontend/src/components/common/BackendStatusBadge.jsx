@@ -21,15 +21,15 @@ export function BackendStatusBadge() {
       {isCrowOnline ? (
         <span className="flex items-center gap-1.5 text-emerald-400 font-mono whitespace-nowrap">
           <Cpu className="w-3.5 h-3.5 shrink-0" />
-          <span>Crow C++ (8080)</span>
+          <span>Engine Ready</span>
           {!backendStatus.ann_ready && (
-            <span className="text-amber-300 text-[10px]">• ANN Off</span>
+            <span className="text-amber-300 text-[10px]">• Grader Off</span>
           )}
         </span>
       ) : (
         <span className="flex items-center gap-1.5 text-rose-400 font-mono whitespace-nowrap">
           <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
-          <span>Backend Offline</span>
+          <span>Engine Offline</span>
         </span>
       )}
     </div>

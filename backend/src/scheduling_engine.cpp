@@ -337,6 +337,19 @@ std::vector<ConceptAnalysis> SchedulingEngine::analyzeSyllabusConcepts(
     out.push_back(std::move(ca));
   }
 
+  // Normalize combined (importance, priority) across all concepts into [0, 1]
+  double max_raw = 1e-9;
+  for (const auto &ca : out) {
+    double raw = 0.45 * ca.academic_importance +
+                 0.55 * std::max(ca.learning_priority, ca.revision_priority);
+    max_raw = std::max(max_raw, raw);
+  }
+  for (auto &ca : out) {
+    double raw = 0.45 * ca.academic_importance +
+                 0.55 * std::max(ca.learning_priority, ca.revision_priority);
+    ca.normalized_priority_importance = std::clamp(raw / max_raw, 0.0, 1.0);
+  }
+
   return out;
 }
 
@@ -900,23 +913,35 @@ int SchedulingEngine::runLocalOptimization(
     day.hours_allocated = h;
   };
 
-  for (int iter = 0; iter < cfg_.max_local_opt_iterations; ++iter) {
+  int candidate_checks = 0;
+  constexpr int kMaxCandidateChecks = 2000;
+
+  for (int iter = 0; iter < cfg_.max_local_opt_iterations &&
+                     candidate_checks < kMaxCandidateChecks;
+       ++iter) {
     bool improved_this_pass = false;
 
     // Move uncompleted sessions from overloaded/fragmented days to underloaded valid days
     for (size_t d_from = static_cast<size_t>(min_day_index);
-         d_from < schedule.days.size() && !improved_this_pass; ++d_from) {
+         d_from < schedule.days.size() && !improved_this_pass &&
+         candidate_checks < kMaxCandidateChecks;
+         ++d_from) {
       if (schedule.days[d_from].is_rest_day || schedule.days[d_from].sessions.empty()) {
         continue;
       }
-      for (size_t si = 0; si < schedule.days[d_from].sessions.size() && !improved_this_pass; ++si) {
+      for (size_t si = 0;
+           si < schedule.days[d_from].sessions.size() && !improved_this_pass &&
+           candidate_checks < kMaxCandidateChecks;
+           ++si) {
         if (schedule.days[d_from].sessions[si].completed) {
           continue;
         }
         double dur = schedule.days[d_from].sessions[si].allocated_hours;
 
         for (size_t d_to = static_cast<size_t>(min_day_index);
-             d_to < schedule.days.size(); ++d_to) {
+             d_to < schedule.days.size() &&
+             candidate_checks < kMaxCandidateChecks;
+             ++d_to) {
           if (d_to == d_from || schedule.days[d_to].is_rest_day) {
             continue;
           }
@@ -925,24 +950,32 @@ int SchedulingEngine::runLocalOptimization(
             continue;
           }
 
-          StudySchedule candidate = schedule;
-          ScheduledSession moved = candidate.days[d_from].sessions[si];
-          candidate.days[d_from].sessions.erase(
-              candidate.days[d_from].sessions.begin() + static_cast<std::ptrdiff_t>(si));
-          candidate.days[d_to].sessions.push_back(moved);
-          recomputeDayTimes(candidate.days[d_from]);
-          recomputeDayTimes(candidate.days[d_to]);
+          ++candidate_checks;
+          auto orig_from = schedule.days[d_from];
+          auto orig_to = schedule.days[d_to];
 
-          if (!validateSchedule(candidate, avail).valid) {
-            continue;
+          ScheduledSession moved = schedule.days[d_from].sessions[si];
+          schedule.days[d_from].sessions.erase(
+              schedule.days[d_from].sessions.begin() + static_cast<std::ptrdiff_t>(si));
+          schedule.days[d_to].sessions.push_back(moved);
+          recomputeDayTimes(schedule.days[d_from]);
+          recomputeDayTimes(schedule.days[d_to]);
+
+          bool accepted = false;
+          if (validateSchedule(schedule, avail).valid) {
+            ObjectiveBreakdown cand_obj =
+                evaluateObjective(schedule, avail, analysis_map);
+            if (cand_obj.total_score > current_obj.total_score + 1e-5) {
+              current_obj = cand_obj;
+              ++improvements;
+              improved_this_pass = true;
+              accepted = true;
+            }
           }
-          ObjectiveBreakdown cand_obj =
-              evaluateObjective(candidate, avail, analysis_map);
-          if (cand_obj.total_score > current_obj.total_score + 1e-5) {
-            schedule = std::move(candidate);
-            current_obj = cand_obj;
-            ++improvements;
-            improved_this_pass = true;
+          if (!accepted) {
+            schedule.days[d_from] = std::move(orig_from);
+            schedule.days[d_to] = std::move(orig_to);
+          } else {
             break;
           }
         }
